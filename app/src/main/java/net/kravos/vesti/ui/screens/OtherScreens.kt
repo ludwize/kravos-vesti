@@ -184,7 +184,7 @@ fun SettingsScreen(pad: PaddingValues, release: Release?, onCheck: () -> Unit) {
             item("upd") {
                 Group("Verzija")
                 Column(Modifier.padding(horizontal = 18.dp, vertical = 6.dp)) {
-                    Text("Kravos Vesti 1.0.${BuildConfig.BUILD_NUMBER}", style = MaterialTheme.typography.bodyMedium)
+                    Text("Vesti 1.0.${BuildConfig.BUILD_NUMBER}", style = MaterialTheme.typography.bodyMedium)
                     val r = release
                     Spacer(Modifier.height(8.dp))
                     when {

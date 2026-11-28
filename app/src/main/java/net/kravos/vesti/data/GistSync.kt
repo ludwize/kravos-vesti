@@ -116,7 +116,7 @@ class GistSync(private val prefs: Prefs, private val saved: Saved) {
             if (arr.length() < 100) break
         }
         val doc = JSONObject()
-            .put("description", "Kravos Vesti – sačuvani članci (sinhronizacija aplikacije i weba)")
+            .put("description", "Vesti – sačuvani članci (sinhronizacija aplikacije i weba)")
             .put("public", false)
             .put("files", JSONObject().put(FILE, JSONObject().put("content", saved.snapshot().toString(1))))
         val (code, body) = call(token, "POST", "https://api.github.com/gists", doc)

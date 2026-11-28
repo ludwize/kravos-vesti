@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
-<title>Kravos Vesti</title>
+<title>Vesti</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B3261E'/%3E%3Crect x='14' y='12' width='36' height='42' rx='3' fill='%23FBFAF6'/%3E%3Crect x='19' y='18' width='26' height='5' fill='%2316161A'/%3E%3Crect x='19' y='27' width='11' height='10' fill='%23B3261E'/%3E%3Crect x='33' y='27' width='12' height='2' fill='%236B6B70'/%3E%3Crect x='33' y='31' width='12' height='2' fill='%236B6B70'/%3E%3Crect x='19' y='41' width='26' height='2' fill='%236B6B70'/%3E%3Crect x='19' y='45' width='20' height='2' fill='%236B6B70'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -183,7 +183,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 <div class="wrap">
   <header class="mast">
     <div class="date" id="date"></div>
-    <h1>Kravos Vesti</h1>
+    <h1>Vesti</h1>
     <div class="rule2"></div>
   </header>
   <div class="bar">
@@ -585,7 +585,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
         if (g) return g.id;
         if (!list || list.length < 100) break;
       }
-      const g = await call("POST", "/gists", { description: "Kravos Vesti – sačuvani članci (sinhronizacija aplikacije i weba)", public: false, files: { [FILE]: { content: JSON.stringify({ v: 1, items: saved, removed }, null, 1) } } });
+      const g = await call("POST", "/gists", { description: "Vesti – sačuvani članci (sinhronizacija aplikacije i weba)", public: false, files: { [FILE]: { content: JSON.stringify({ v: 1, items: saved, removed }, null, 1) } } });
       return g.id;
     }
     async function run() {

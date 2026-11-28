@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Kravos Vesti for the web: fetch every RSS source, group stories, assign categories, write data.json.
+Vesti for the web: fetch every RSS source, group stories, assign categories, write data.json.
 
 Sources and categories are read straight from the Android app's Kotlin files
 (Sources.kt, Categories.kt), so the app and the site always agree. The grouping
