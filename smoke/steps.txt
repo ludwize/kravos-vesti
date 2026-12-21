@@ -81,7 +81,7 @@ shot 56f-zdravlje
 tapped Kategorija
 shot 56g-zdravlje-menu
 tapped Više
-NOT FOUND: Zabava
+tapped Zabava
 shot 56h-zabava
 shot 56i-zabava-scroll
 NOT FOUND: Kategorija
