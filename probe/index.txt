@@ -1,120 +1,75 @@
-JSON www.reddit.com ua=app: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
-RSS  www.reddit.com ua=app: 404 entries=0 '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"'
-JSON www.reddit.com ua=browser: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
-RSS  www.reddit.com ua=browser: 429 entries=0 ''
-JSON old.reddit.com ua=app: 403 '<!doctype html>\n     <html>\n  <head>\n    <title>Blocked</title>\n    <style>\n      body {\n          font: small verdana, '
-RSS  old.reddit.com ua=app: 200 entries=0 '\n    <!DOCTYPE html>\n    <html lang="en-US" class="theme-beta" dir="ltr" device='
-JSON old.reddit.com ua=browser: 403 '<!doctype html>\n     <html>\n  <head>\n    <title>Blocked</title>\n    <style>\n      body {\n          font: small verdana, '
-RSS  old.reddit.com ua=browser: 200 entries=0 '\n    <!DOCTYPE html>\n    <html lang="en-US" class="theme-beta" dir="ltr" device='
-JSON api.reddit.com ua=app: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
-RSS  api.reddit.com ua=app: 429 entries=0 ''
-JSON api.reddit.com ua=browser: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
-RSS  api.reddit.com ua=browser: 429 entries=0 ''
-  r/funny: 403
-  r/MadeMeSmile: 403
-  r/BeAmazed: 403
-  r/interestingasfuck: 403
-  r/Unexpected: 403
-  r/videos: 403
-  r/memes: 403
-  r/aww: 403
 
-https://www.boredpanda.com/feed/: 200 items=10
-    18 Mini Beauty Kits That Pack A Whole Routine Into A Stocking
-    62 History Memes That Show Just How Weird And Wonderful The Past Could Be (New Pics)
-    59 Times The Office Christmas Party Gave Employees Something To Gossip About For Years
-    97 Hilariously Tasteless Christmas Decorations That Are So Bad, They’re Actually Kind Of G
+https://lemmy.world/api/v3/post/list?community_name=funny@lemmy.world&sort=TopDay&limit=8: 200
+    345 nsfw=False url=https://lemmy.world/pictrs/image/15b4603f-9e77-4131-9761-b04a037e0c8c. thumb=y | Crimestoppers
 
-https://laughingsquid.com/feed/: 200 items=20
-    Laughing Squid
-    How to Tell Whether a Glass Christmas Ornament Was Made by Hand or by Machine
-    A Gothic Low Bass Cover of &#8216;You&#8217;re a Mean One, Mr. Grinch&#8217; From &#8216;H
-    &#8216;Santacon&#8217; Documentary Now Available to Stream Online
+https://lemmy.world/api/v3/post/list?community_name=memes@lemmy.world&sort=TopDay&limit=8: 200
+    822 nsfw=False url=https://lemmy.world/pictrs/image/a3baa328-bc8e-4f49-b43a-30ccf7c38074. thumb=y | Been a wild ride in recent times.
+    556 nsfw=False url=https://lemmy.world/pictrs/image/e67535d9-2b9e-4556-a817-49929303aef9. thumb=y | Red dye #40
+    414 nsfw=False url=https://media.piefed.ca/posts/1H/AW/1HAWm285PsA1EW1.webp thumb=y | Jesus is coming
+    353 nsfw=False url=https://lemmy.world/pictrs/image/6de21cee-fd49-483a-ac4f-fba65d0c6861. thumb=y | Tree Graph
+    319 nsfw=False url=https://lemmy.world/pictrs/image/c7615572-65a0-462e-b7f5-fd458da1621c. thumb=y | Better than nothing
+    316 nsfw=False url=https://lemmy.world/pictrs/image/4b2de848-bb13-4f02-a0f4-af7393433463. thumb=y | 18/f/cali
+    185 nsfw=False url=https://lemmy.world/pictrs/image/ba70456a-5ad1-41b1-aef6-7ccb38b6074a. thumb=y | Two in the bush, innit
+    102 nsfw=False url=https://media.piefed.social/posts/sj/8c/sj8cUP6nNHYjj1r.png thumb=y | derriere
 
-https://www.telegraf.rs/rss/zanimljivosti: 200 items=100
-    Maja pronašla račun sa bakine svadbe iz 1963. godine: Ukupan trošak danas deluje neverovat
-    Da li su Vikinzi stigli na Kubu 500 godina pre Kolumba? Na plaži u Havani krije se velika 
-    Besplatna ukrštenica - mozgalica na dohvat ruke!
-    Sudoku za ponedeljak 21.12.2026.
+https://lemmy.world/api/v3/post/list?community_name=interestingasfuck@lemmy.world&sort=TopDay&limit=5: 200
+    205 nsfw=False url=https://files.mastodon.social/media_attachments/files/117/812/622/416/ thumb=n | POV: You're collecting lava in a bucket
+      5 nsfw=False url=https://www.discovermagazine.com/are-humans-brighter-than-the-sun-1213 thumb=n | Are humans brighter than the Sun?
 
-https://www.telegraf.rs/rss/zabava: 200 items=100
-    Ako niste videli kako izgleda retki beli bernardinac, pogledajte snimak: Liči na najmekši 
-    Pas čekao, pa se uzmuvao, uzeo povodac i izašao napolje: Zlatni retriver sam sebe izveo u 
-    Pas sam sebi spremio doručak, jer nije dobio obrok kakav voli: Granule i voda su tu, ali š
-    Mačak poželeo da bude živi ukras na jelki: Ukipio se i balansirao, a onda izabrao najkraći
+https://lemmy.world/api/v3/post/list?community_name=nextfuckinglevel@lemmy.world&sort=TopDay&limit=5: 200
 
-https://www.telegraf.rs/rss/zivot-i-stil: 200 items=100
-    AstraZeneka povlači vakcinu nekoliko meseci nakon priznanja o nuspojavama
-    Šta sve nude bolje snabdevene farbare
-    Dioptrijske naočare i kontaktna sočiva koja su u ponudi optičarskih radnji
-    Vreme je darivanja - Pravi moment da obradujete nekoga poklonom
+https://lemmy.world/api/v3/post/list?community_name=mademesmile@lemmy.world&sort=TopDay&limit=5: 200
 
-https://www.blic.rs/rss/Zabava: 200 items=70
-    Blic.rs - Zabava
-    Pevačica raskinula veridbu posle 12 godina, sad prvi put PROGOVORILA O SVEMU: "Htela sam d
-    "Tamo se resetujem za dva sata" Ovo je kuća naše voditeljke u Velikoj Moštanici: "Nije lak
-    "BRAVO, ANELI" Grofica burno reagovala nakon pomirenja svoje ćerke i Cara: "Je'l ovo jada 
+https://lemmy.world/api/v3/post/list?community_name=videos@lemmy.world&sort=TopDay&limit=5: 200
+     58 nsfw=False url=https://www.pbs.org/video/is-private-equity-ruining-everything-aqlg88/ thumb=y | Two Cents | Is Private Equity Ruining Everything? | Season 9
+     18 nsfw=False url=https://www.youtube.com/watch?v=Dcfc4CezDy0 thumb=n | 'Riding a Lawnmower from Reno to Vegas ft. C90adventures' - Michael Re
+      8 nsfw=False url=https://youtu.be/4jSMgEoVTsY thumb=n | Jellies | NO BONE ZONE
+      6 nsfw=False url=https://www.youtube.com/watch?v=I3MJhvnrhGY thumb=n | RAMageddon - Why RAM is so expensive
+      3 nsfw=False url=https://youtube.com/watch?v=o_TlE_U_X3c thumb=n | Leap Technology (demonstration of the Canon Cat’s idiosyncratic user i
 
-https://www.blic.rs/rss/Zabava/Vesti: 200 items=3
-    Blic.rs - Zabava - Vesti
-    Kardašijanove upoređuju: Ko ima veću guzi Kloi ili Kim?
-    Verio se sin Karoline od Monaka
-    Na brzaka, ali kvalitetno
-
-https://www.blic.rs/rss/Zabava/Zanimljivosti: 200 items=70
-    Blic.rs - Današnje vesti
-    Irena (20) kupila kuću na selu za samo 9.000 evra, a onda je usledio HLADAN TUŠ: Kad je st
-    NUCCI POKORIO AMERIKU! Rasprodao osam koncerata zaredom, u Čikagu i Sent Luisu na njegovim
-    Željko Mitrović odao počast Milici Tešić, žandarmki koja je život dala štiteći svoje sinov
-
-https://www.kurir.rs/rss/zanimljivosti: 404 items=0
-
-https://www.kurir.rs/rss/stars: 200 items=100
-    OVE POZNATE DAME SU SE UDAVALE NEKOLIKO PUTA Jedna je "kraljica novih ljubavi", a druga ap
-    TEI BILANOVIĆ RAZBIJENA ŠOFERŠAJBNA NA DŽIPU: Pokazala šta je zatekla u garaži, pa ostavil
-    "JA VEĆ 15 GODINA NEMAM LUKSUZ DA POZOVEM NEKOGA NA KAFU" Emina Jahović o životu van grani
-    "SETE SE BIVŠE KAD SHVATE ŠTA SU IZGUBILI" Prva izjava Aleks Korać posle zatvora i ucenjiv
-
-https://nova.rs/magazin/zanimljivosti/feed/: 404 items=0
-
-https://nova.rs/magazin/feed/: 200 items=20
-    Umetnik je dobio neobičan zadatak - da predstavi Beograd kroz priče ljudi koji u njemu živ
-    Najbolji ženski parfemi: 5 linija koje vredi probati
-    Mihailo Pupin je imao dva Idvora, jedan u Srbiji, a drugi u Americi: Veliki naučnik bio je
-    Ukoliko dete ne prerasta garderobu to može ukazivati na problem sa rastom
-
-https://www.b92.net/info/rss/zivot.xml: 200 items=20
-    Retka pojava na nebu pred praznike: Stiže &quot;super-supermesec&quot;, evo kada će biti n
-    Preminuo Lens Henriksen
-    Preminuo pevač jedne od najpopularnijih muzičkih grupa
-    Čarli Šin želi da se pomiri sa Džonom Krajerom: &quot;Ne mogu da dođem do njega&quot;
-
-https://www.b92.net/rss/zivot: 404 items=0
-
-https://mondo.rs/rss/644/Zabava: 200 items=100
-    Leo Mesi je božanstvo u Argentini: Ceo stadion je ustao, njemu se prašta rivalstvo
-    Katastrofa za Janika Sinera: Crne prognoze za 2027. godinu, nikom nije jasno šta se dešava
-    Spuštena rampa za Alberta Rijeru: U Sloveniji mu ne daju igrače koje je pikirao
-    Crvena zvezda se oprostila od Batlera: "Džarede, zadovoljstvo je bilo obostrano"
-
-https://noizz.rs/rss: 404 items=0
-
-https://www.espreso.co.rs/rss/zanimljivosti: 404 items=0
-
-https://www.mondo.rs/rss/Zanimljivosti: 404 items=0
-
-https://www.alo.rs/rss/zanimljivosti: 404 items=0
-
-https://www.b92.net/rss/zanimljivosti: 404 items=0
-
-https://trends.google.com/trending/rss?geo=RS: 200 items=10
-    uhapsen milos vucevic
-    душан алимпијевић
-    021
-    нападач
-
-https://www.youtube.com/feeds/videos.xml?chart=mostPopular: 400 items=0
-
-https://9gag.com/rss: 404 items=0
-
-https://www.reddit.com/r/serbia/top.json?t=day&limit=5: 403 items=0
+TRENDS raw:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ht="https://trends.google.com/trending/rss" version="2.0">
+	<channel>
+		<title>Daily Search Trends</title>
+		<description>Recent searches</description>
+		<link>https://trends.google.com/trending/rss?geo=RS</link>
+		<atom:link href="https://trends.google.com/trending/rss?geo=RS" rel="self" type="application/rss+xml"/>
+		<item>
+			<title>uhapsen milos vucevic</title>
+			<ht:approx_traffic>10000+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=RS</link>
+			<pubDate>Sun, 20 Dec 2026 23:40:00 -0800</pubDate>
+			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdiUsPXdqkVMPaspiUp_0srEFONYnheVJOdM35YV4RTJzMhMnPSgTlbARv_Gc</ht:picture>
+			<ht:picture_source>Danas</ht:picture_source>
+			<ht:news_item>
+				<ht:news_item_title>Uhapšen Miloš Vučević</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.danas.rs/vesti/drustvo/uhapsen-milos-vucevic/</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdiUsPXdqkVMPaspiUp_0srEFONYnheVJOdM35YV4RTJzMhMnPSgTlbARv_Gc</ht:news_item_picture>
+				<ht:news_item_source>Danas</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Uhapšeni Miloš Vučević i Slobodan Milić Bocara</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.021.rs/novi-sad/vesti/465389/uhapseni-milos-vucevic-i-slobodan-milic-bocara</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnQuoGxAZO4sNMIxXh4N3t8giJ6G_Mpzo-Ob5YwbpLa0q0V43gE4ZxUvvqo1o</ht:news_item_picture>
+				<ht:news_item_source>021.rs</ht:news_item_source>
+			</ht:news_item>
+			<ht:news_item>
+				<ht:news_item_title>Udarno! Vučević se neće pozivati na imunitet</ht:news_item_title>
+				<ht:news_item_snippet/>
+				<ht:news_item_url>https://www.alo.rs/vesti/politika/17107084/udarno-vucevic-se-nece-pozivati-na-imunitet.html</ht:news_item_url>
+				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrsceKZt9HDxnvoVmv0-9mA8_kxG4MR00N2b_Uri5pDb6fCYJX-jD1KgDvQso</ht:news_item_picture>
+				<ht:news_item_source>Alo!</ht:news_item_source>
+			</ht:news_item>
+		</item>
+		<item>
+			<title>душан алимпијевић</title>
+			<ht:approx_traffic>200+</ht:approx_traffic>
+			<description/>
+			<link>https://trends.google.com/trending/rss?geo=RS</link>
+			<pubD
+https://www.reddit.com/r/funny/top/.rss?t=day&limit=5: 404 '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n<updated>2026-12-2'
+https://www.reddit.com/r/funny.rss: 429 ''
