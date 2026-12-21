@@ -43,7 +43,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew --no-daemon --stacktrace assembleRelease 2>&1 | tee build.log
+          ./gradlew --no-daemon --stacktrace assembleRelease testReleaseUnitTest 2>&1 | tee build.log
 
       - name: Publish build log on failure
         if: failure()
