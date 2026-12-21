@@ -1,52 +1,120 @@
-93 sources, 55 categories
-1655 articles -> 995 stories; failed: []; data.json 669 KB
+JSON www.reddit.com ua=app: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
+RSS  www.reddit.com ua=app: 404 entries=0 '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"'
+JSON www.reddit.com ua=browser: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
+RSS  www.reddit.com ua=browser: 429 entries=0 ''
+JSON old.reddit.com ua=app: 403 '<!doctype html>\n     <html>\n  <head>\n    <title>Blocked</title>\n    <style>\n      body {\n          font: small verdana, '
+RSS  old.reddit.com ua=app: 200 entries=0 '\n    <!DOCTYPE html>\n    <html lang="en-US" class="theme-beta" dir="ltr" device='
+JSON old.reddit.com ua=browser: 403 '<!doctype html>\n     <html>\n  <head>\n    <title>Blocked</title>\n    <style>\n      body {\n          font: small verdana, '
+RSS  old.reddit.com ua=browser: 200 entries=0 '\n    <!DOCTYPE html>\n    <html lang="en-US" class="theme-beta" dir="ltr" device='
+JSON api.reddit.com ua=app: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
+RSS  api.reddit.com ua=app: 429 entries=0 ''
+JSON api.reddit.com ua=browser: 403 '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem'
+RSS  api.reddit.com ua=browser: 429 entries=0 ''
+  r/funny: 403
+  r/MadeMeSmile: 403
+  r/BeAmazed: 403
+  r/interestingasfuck: 403
+  r/Unexpected: 403
+  r/videos: 403
+  r/memes: 403
+  r/aww: 403
 
+https://www.boredpanda.com/feed/: 200 items=10
+    18 Mini Beauty Kits That Pack A Whole Routine Into A Stocking
+    62 History Memes That Show Just How Weird And Wonderful The Past Could Be (New Pics)
+    59 Times The Office Christmas Party Gave Employees Something To Gossip About For Years
+    97 Hilariously Tasteless Christmas Decorations That Are So Bad, They’re Actually Kind Of G
 
-ZDRAVLJE: 151 stories; cats {'bolesti': 53, 'sistem': 33, 'istrazivanja_z': 42, 'ishrana': 33, 'mentalno': 14}; sources {'N1': 1, 'Nova Zdravlje': 11, 'BBC Health': 19, 'Guardian Health': 20, 'Kurir Zdravlje': 45, 'NYT Health': 9, 'Nova': 1, 'ScienceDaily Health': 19, 'NPR Health': 9, 'N1 Zdravlje': 19, 'New Scientist Health': 7}
-   [bolesti] N1: Neurolog otkrio pet stvari koje nikada ne bi radio nakon hiljada pregleda mozga i slučajev
-   [sistem] BBC Health: NHS, schools and police forces hit by Microsoft outage
-   [] BBC Health: 'I felt awful wearing my school uniform because of how I looked'
-   [bolesti,istrazivanja_z] Kurir Zdravlje: Lupus zbunjuje imunski sistem: Naučnici otkrili neočekivani okidač zbog kojeg telo napada 
-   [sistem] NYT Health: Kennedy’s Future: Will Democrats Try to Impeach Him, or Actually Work With Him?
-   [ishrana] Kurir Zdravlje: Šta je organizmu najpotrebnije u novembru? Nutricionista otkriva 8 važnih nutrijenata i gd
-   [] BBC Health: Are you affected by the Microsoft outage?
-   [] Kurir Zdravlje: Fibromi na koži: Zašto nastaju i kada bi ih trebalo ukloniti?
-   [ishrana,sistem] Nova: Ako pijete svaki dan čašicu maslinovog ulja, u organizmu mogu da se dogode važne promene, 
-   [istrazivanja_z] ScienceDaily Health: Scientists discover a hidden danger of viral infections that vaccines may prevent
-   [istrazivanja_z] ScienceDaily Health: Study of 750,000 pregnancies reveals a surprising twist about Ozempic and Wegovy
-   [] Kurir Zdravlje: Nova injekcija protiv masne jetre daje obećavajuće rezultate: Kod 63% pacijenata povukla s
-   [bolesti,istrazivanja_z] ScienceDaily Health: Stopping statins after 70 may be safer than expected, but there's a catch
-   [] NPR Health: Happy World Kindness Day! Check out our kind photos of kindness to humans -- and cats
-   [bolesti,istrazivanja_z] N1 Zdravlje: Otkriće naučnika: Krvno-moždana barijera ima ulogu za koju se ranije nije znalo
-   [bolesti,mentalno] Kurir Zdravlje: Može li stres da poveća nivo holesterola? Dugotrajna napetost ostavlja trag i na krvnim su
-   [bolesti] Kurir Zdravlje: 200.000 KILOMETARA ZA VELIKI CILJ: „OTVORI PLAVI KRUG“ POKREĆE NOVI IZAZOV ZA PODRŠKU DECI
-   [mentalno] NPR Health: Kratom and 7-OH can feel like 'a miracle.' They can also be addictive
-   [ishrana,bolesti] Guardian Health: ‘Never thought I’d eat that’: how vegetable prescriptions are helping Britons with diabete
-   [bolesti] NPR Health: Fed up with the healthcare industry, this red state capped insulin prices for patients
-   [bolesti] Kurir Zdravlje: Upala tinja u telu i bez simptoma: Može da ugrozi srce, metabolizam i zglobove
-   [ishrana,istrazivanja_z] N1 Zdravlje: Namirnice koje mnogi svakodnevno jedu povezane su sa izraženijim simptomima PMS-a
-   [bolesti] Kurir Zdravlje: Teška astma vezala je Svetlanu za krevet: Biološka terapija joj vratila život – nisam mogl
-   [ishrana,bolesti] N1 Zdravlje: Od problema sa srcem do nesanice: Sedam rizika čestog konzumiranja energetskih pića
-   [bolesti] Kurir Zdravlje: Srce, bubrezi i jetra povezani su više nego što mislimo: Pet stadijuma od zdravlja do ozbi
-   [] Nova Zdravlje: Ako se ne osećate dobro od ranog jutra postoji razlog - evo šta se događa u vazduhu u Srbi
-   [sistem] BBC Health: Trouble at the top - the crisis of confidence in Scotland's NHS leaders
-   [] BBC Health: My physical deformity left me feeling invisible - but one surgeon saw me
-   [bolesti] Nova Zdravlje: Kardiolog moli ljude da prestanu da jedu ovu popularnu grickalicu - u Srbiji je najprodava
-   [bolesti] N1 Zdravlje: Jaja ili ovsena kaša: Koji doručak je bolji za zdravlje srca?
-   [istrazivanja_z] N1 Zdravlje: Tetovaže utiču na imuni sistem na načine koje naučnici tek počinju da razumeju
-   [bolesti,istrazivanja_z] Nova Zdravlje: Studija otkrila: Ovo je najjači bol koji čovek može da doživi
-   [ishrana,istrazivanja_z] ScienceDaily Health: Without this protein, damaged muscle fills with fat and scar tissue
-   [mentalno] BBC Health: Doctor burnout putting maternity patients at risk, says regulator
-   [ishrana,istrazivanja_z] ScienceDaily Health: Animal vs. plant protein reveals a surprising testosterone divide
-   [] N1 Zdravlje: Kako doživotno izlaganje fluoridu u vodi za piće utiče na kognitivne sposobnosti
-   [sistem] N1 Zdravlje: "Vakcinacija je jedini sigurni oblik zaštite": Dragan Janković iz SZO o epidemiji malih bo
-   [sistem] Guardian Health: Sadiq Khan joins Labour figures urging PM not to water down electric vehicle targets – as 
-   [bolesti,sistem] Kurir Zdravlje: Nestale metastaze kod prvog pacijenta koji je primio rusku vakcinu protiv raka: Objavljeni
-   [ishrana,sistem] Kurir Zdravlje: Dom zdravlja Niš organizuje besplatnu akciju: Sutra bez zakazivanja provera šećera u krvi
-   [] BBC Health: "A mammogram can save your life."
-   [sistem] NYT Health: Hospitals Brace for Medicaid Work Rules and Deep Funding Cuts
-   [] Kurir Zdravlje: Kompot od suvih šljiva nije samo bakin eliksir za zatvor: Pomaže radu creva, a sadrži i va
-   [ishrana,bolesti,istrazivanja_z] New Scientist Health: Pink noise played during sleep shows promise for Alzheimer’s memory loss
-   [] BBC Health: Toilets: Are you a squatter or a sitter?
-pip: 0 
-page errors: []
+https://laughingsquid.com/feed/: 200 items=20
+    Laughing Squid
+    How to Tell Whether a Glass Christmas Ornament Was Made by Hand or by Machine
+    A Gothic Low Bass Cover of &#8216;You&#8217;re a Mean One, Mr. Grinch&#8217; From &#8216;H
+    &#8216;Santacon&#8217; Documentary Now Available to Stream Online
+
+https://www.telegraf.rs/rss/zanimljivosti: 200 items=100
+    Maja pronašla račun sa bakine svadbe iz 1963. godine: Ukupan trošak danas deluje neverovat
+    Da li su Vikinzi stigli na Kubu 500 godina pre Kolumba? Na plaži u Havani krije se velika 
+    Besplatna ukrštenica - mozgalica na dohvat ruke!
+    Sudoku za ponedeljak 21.12.2026.
+
+https://www.telegraf.rs/rss/zabava: 200 items=100
+    Ako niste videli kako izgleda retki beli bernardinac, pogledajte snimak: Liči na najmekši 
+    Pas čekao, pa se uzmuvao, uzeo povodac i izašao napolje: Zlatni retriver sam sebe izveo u 
+    Pas sam sebi spremio doručak, jer nije dobio obrok kakav voli: Granule i voda su tu, ali š
+    Mačak poželeo da bude živi ukras na jelki: Ukipio se i balansirao, a onda izabrao najkraći
+
+https://www.telegraf.rs/rss/zivot-i-stil: 200 items=100
+    AstraZeneka povlači vakcinu nekoliko meseci nakon priznanja o nuspojavama
+    Šta sve nude bolje snabdevene farbare
+    Dioptrijske naočare i kontaktna sočiva koja su u ponudi optičarskih radnji
+    Vreme je darivanja - Pravi moment da obradujete nekoga poklonom
+
+https://www.blic.rs/rss/Zabava: 200 items=70
+    Blic.rs - Zabava
+    Pevačica raskinula veridbu posle 12 godina, sad prvi put PROGOVORILA O SVEMU: "Htela sam d
+    "Tamo se resetujem za dva sata" Ovo je kuća naše voditeljke u Velikoj Moštanici: "Nije lak
+    "BRAVO, ANELI" Grofica burno reagovala nakon pomirenja svoje ćerke i Cara: "Je'l ovo jada 
+
+https://www.blic.rs/rss/Zabava/Vesti: 200 items=3
+    Blic.rs - Zabava - Vesti
+    Kardašijanove upoređuju: Ko ima veću guzi Kloi ili Kim?
+    Verio se sin Karoline od Monaka
+    Na brzaka, ali kvalitetno
+
+https://www.blic.rs/rss/Zabava/Zanimljivosti: 200 items=70
+    Blic.rs - Današnje vesti
+    Irena (20) kupila kuću na selu za samo 9.000 evra, a onda je usledio HLADAN TUŠ: Kad je st
+    NUCCI POKORIO AMERIKU! Rasprodao osam koncerata zaredom, u Čikagu i Sent Luisu na njegovim
+    Željko Mitrović odao počast Milici Tešić, žandarmki koja je život dala štiteći svoje sinov
+
+https://www.kurir.rs/rss/zanimljivosti: 404 items=0
+
+https://www.kurir.rs/rss/stars: 200 items=100
+    OVE POZNATE DAME SU SE UDAVALE NEKOLIKO PUTA Jedna je "kraljica novih ljubavi", a druga ap
+    TEI BILANOVIĆ RAZBIJENA ŠOFERŠAJBNA NA DŽIPU: Pokazala šta je zatekla u garaži, pa ostavil
+    "JA VEĆ 15 GODINA NEMAM LUKSUZ DA POZOVEM NEKOGA NA KAFU" Emina Jahović o životu van grani
+    "SETE SE BIVŠE KAD SHVATE ŠTA SU IZGUBILI" Prva izjava Aleks Korać posle zatvora i ucenjiv
+
+https://nova.rs/magazin/zanimljivosti/feed/: 404 items=0
+
+https://nova.rs/magazin/feed/: 200 items=20
+    Umetnik je dobio neobičan zadatak - da predstavi Beograd kroz priče ljudi koji u njemu živ
+    Najbolji ženski parfemi: 5 linija koje vredi probati
+    Mihailo Pupin je imao dva Idvora, jedan u Srbiji, a drugi u Americi: Veliki naučnik bio je
+    Ukoliko dete ne prerasta garderobu to može ukazivati na problem sa rastom
+
+https://www.b92.net/info/rss/zivot.xml: 200 items=20
+    Retka pojava na nebu pred praznike: Stiže &quot;super-supermesec&quot;, evo kada će biti n
+    Preminuo Lens Henriksen
+    Preminuo pevač jedne od najpopularnijih muzičkih grupa
+    Čarli Šin želi da se pomiri sa Džonom Krajerom: &quot;Ne mogu da dođem do njega&quot;
+
+https://www.b92.net/rss/zivot: 404 items=0
+
+https://mondo.rs/rss/644/Zabava: 200 items=100
+    Leo Mesi je božanstvo u Argentini: Ceo stadion je ustao, njemu se prašta rivalstvo
+    Katastrofa za Janika Sinera: Crne prognoze za 2027. godinu, nikom nije jasno šta se dešava
+    Spuštena rampa za Alberta Rijeru: U Sloveniji mu ne daju igrače koje je pikirao
+    Crvena zvezda se oprostila od Batlera: "Džarede, zadovoljstvo je bilo obostrano"
+
+https://noizz.rs/rss: 404 items=0
+
+https://www.espreso.co.rs/rss/zanimljivosti: 404 items=0
+
+https://www.mondo.rs/rss/Zanimljivosti: 404 items=0
+
+https://www.alo.rs/rss/zanimljivosti: 404 items=0
+
+https://www.b92.net/rss/zanimljivosti: 404 items=0
+
+https://trends.google.com/trending/rss?geo=RS: 200 items=10
+    uhapsen milos vucevic
+    душан алимпијевић
+    021
+    нападач
+
+https://www.youtube.com/feeds/videos.xml?chart=mostPopular: 400 items=0
+
+https://9gag.com/rss: 404 items=0
+
+https://www.reddit.com/r/serbia/top.json?t=day&limit=5: 403 items=0
