@@ -548,8 +548,8 @@ def main():
     for a in fun:
         streams.setdefault(a["src"], []).append(a)
     order, i = [], 0
-    groups = sorted(streams.values(), key=lambda l: -l[0]["ts"])
-    while len(order) < len(fun):
+    groups = sorted((l[:25] for l in streams.values()), key=lambda l: -l[0]["ts"])  # Kurir alone posts ~100 a day
+    while len(order) < sum(len(g) for g in groups):
         order += [g[i] for g in groups if i < len(g)]
         i += 1
     stories += [dict(id="ZABAVA:" + a["id"], section="ZABAVA", articles=[a]) for a in order]
