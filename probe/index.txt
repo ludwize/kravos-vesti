@@ -1,75 +1,45 @@
+98 sources, 60 categories
+1524 articles -> 962 stories; failed: []; data.json 667 KB
 
-https://lemmy.world/api/v3/post/list?community_name=funny@lemmy.world&sort=TopDay&limit=8: 200
-    345 nsfw=False url=https://lemmy.world/pictrs/image/15b4603f-9e77-4131-9761-b04a037e0c8c. thumb=y | Crimestoppers
+reddit source entry: {"name": "Reddit", "section": "ZABAVA", "lang": "en", "w": 1.0, "k": "reddit", "f": ["https://www.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw_json=1", "https://old.reddit.com/r/funny+MadeMeSmile+
 
-https://lemmy.world/api/v3/post/list?community_name=memes@lemmy.world&sort=TopDay&limit=8: 200
-    822 nsfw=False url=https://lemmy.world/pictrs/image/a3baa328-bc8e-4f49-b43a-30ccf7c38074. thumb=y | Been a wild ride in recent times.
-    556 nsfw=False url=https://lemmy.world/pictrs/image/e67535d9-2b9e-4556-a817-49929303aef9. thumb=y | Red dye #40
-    414 nsfw=False url=https://media.piefed.ca/posts/1H/AW/1HAWm285PsA1EW1.webp thumb=y | Jesus is coming
-    353 nsfw=False url=https://lemmy.world/pictrs/image/6de21cee-fd49-483a-ac4f-fba65d0c6861. thumb=y | Tree Graph
-    319 nsfw=False url=https://lemmy.world/pictrs/image/c7615572-65a0-462e-b7f5-fd458da1621c. thumb=y | Better than nothing
-    316 nsfw=False url=https://lemmy.world/pictrs/image/4b2de848-bb13-4f02-a0f4-af7393433463. thumb=y | 18/f/cali
-    185 nsfw=False url=https://lemmy.world/pictrs/image/ba70456a-5ad1-41b1-aef6-7ccb38b6074a. thumb=y | Two in the bush, innit
-    102 nsfw=False url=https://media.piefed.social/posts/sj/8c/sj8cUP6nNHYjj1r.png thumb=y | derriere
-
-https://lemmy.world/api/v3/post/list?community_name=interestingasfuck@lemmy.world&sort=TopDay&limit=5: 200
-    205 nsfw=False url=https://files.mastodon.social/media_attachments/files/117/812/622/416/ thumb=n | POV: You're collecting lava in a bucket
-      5 nsfw=False url=https://www.discovermagazine.com/are-humans-brighter-than-the-sun-1213 thumb=n | Are humans brighter than the Sun?
-
-https://lemmy.world/api/v3/post/list?community_name=nextfuckinglevel@lemmy.world&sort=TopDay&limit=5: 200
-
-https://lemmy.world/api/v3/post/list?community_name=mademesmile@lemmy.world&sort=TopDay&limit=5: 200
-
-https://lemmy.world/api/v3/post/list?community_name=videos@lemmy.world&sort=TopDay&limit=5: 200
-     58 nsfw=False url=https://www.pbs.org/video/is-private-equity-ruining-everything-aqlg88/ thumb=y | Two Cents | Is Private Equity Ruining Everything? | Season 9
-     18 nsfw=False url=https://www.youtube.com/watch?v=Dcfc4CezDy0 thumb=n | 'Riding a Lawnmower from Reno to Vegas ft. C90adventures' - Michael Re
-      8 nsfw=False url=https://youtu.be/4jSMgEoVTsY thumb=n | Jellies | NO BONE ZONE
-      6 nsfw=False url=https://www.youtube.com/watch?v=I3MJhvnrhGY thumb=n | RAMageddon - Why RAM is so expensive
-      3 nsfw=False url=https://youtube.com/watch?v=o_TlE_U_X3c thumb=n | Leap Technology (demonstration of the Canon Cat’s idiosyncratic user i
-
-TRENDS raw:
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ht="https://trends.google.com/trending/rss" version="2.0">
-	<channel>
-		<title>Daily Search Trends</title>
-		<description>Recent searches</description>
-		<link>https://trends.google.com/trending/rss?geo=RS</link>
-		<atom:link href="https://trends.google.com/trending/rss?geo=RS" rel="self" type="application/rss+xml"/>
-		<item>
-			<title>uhapsen milos vucevic</title>
-			<ht:approx_traffic>10000+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=RS</link>
-			<pubDate>Sun, 20 Dec 2026 23:40:00 -0800</pubDate>
-			<ht:picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdiUsPXdqkVMPaspiUp_0srEFONYnheVJOdM35YV4RTJzMhMnPSgTlbARv_Gc</ht:picture>
-			<ht:picture_source>Danas</ht:picture_source>
-			<ht:news_item>
-				<ht:news_item_title>Uhapšen Miloš Vučević</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.danas.rs/vesti/drustvo/uhapsen-milos-vucevic/</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdiUsPXdqkVMPaspiUp_0srEFONYnheVJOdM35YV4RTJzMhMnPSgTlbARv_Gc</ht:news_item_picture>
-				<ht:news_item_source>Danas</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Uhapšeni Miloš Vučević i Slobodan Milić Bocara</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.021.rs/novi-sad/vesti/465389/uhapseni-milos-vucevic-i-slobodan-milic-bocara</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnQuoGxAZO4sNMIxXh4N3t8giJ6G_Mpzo-Ob5YwbpLa0q0V43gE4ZxUvvqo1o</ht:news_item_picture>
-				<ht:news_item_source>021.rs</ht:news_item_source>
-			</ht:news_item>
-			<ht:news_item>
-				<ht:news_item_title>Udarno! Vučević se neće pozivati na imunitet</ht:news_item_title>
-				<ht:news_item_snippet/>
-				<ht:news_item_url>https://www.alo.rs/vesti/politika/17107084/udarno-vucevic-se-nece-pozivati-na-imunitet.html</ht:news_item_url>
-				<ht:news_item_picture>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrsceKZt9HDxnvoVmv0-9mA8_kxG4MR00N2b_Uri5pDb6fCYJX-jD1KgDvQso</ht:news_item_picture>
-				<ht:news_item_source>Alo!</ht:news_item_source>
-			</ht:news_item>
-		</item>
-		<item>
-			<title>душан алимпијевић</title>
-			<ht:approx_traffic>200+</ht:approx_traffic>
-			<description/>
-			<link>https://trends.google.com/trending/rss?geo=RS</link>
-			<pubD
-https://www.reddit.com/r/funny/top/.rss?t=day&limit=5: 404 '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n<updated>2026-12-2'
-https://www.reddit.com/r/funny.rss: 429 ''
+ZABAVA: 31 posts, 18 with image; cats {'domace_z': 14, 'fore': 17, 'video_z': 1, 'zivotinje_z': 1}; sources {'Telegraf Zanimljivosti': 13, 'Bored Panda': 10, 'Laughing Squid': 7, 'Telegraf Zabava': 1}
+   [domace_z] Telegraf Zanimljivosti: Maja pronašla račun sa bakine svadbe iz 1963. godine: Ukupan trošak danas deluje neverovat
+   [fore] Bored Panda: 18 Mini Beauty Kits That Pack A Whole Routine Into A Stocking
+   [fore] Laughing Squid: How to Tell Whether a Glass Christmas Ornament Was Made by Hand or by Machine
+   [video_z,domace_z] Telegraf Zabava: Ako niste videli kako izgleda retki beli bernardinac, pogledajte snimak: Liči na najmekši 
+   [domace_z] Telegraf Zanimljivosti: Da li su Vikinzi stigli na Kubu 500 godina pre Kolumba? Na plaži u Havani krije se velika 
+   [fore] Bored Panda: 62 History Memes That Show Just How Weird And Wonderful The Past Could Be (New Pics)
+   [fore] Laughing Squid: A Gothic Low Bass Cover of ‘You’re a Mean One, Mr. Grinch’ From ‘How the Grinch Stole Chri
+   [domace_z] Telegraf Zanimljivosti: Razbojnik predao radnici u banci papirić sa porukom "Ovo je pljačka": Ona napisala 2 reči 
+   [fore] Bored Panda: 89 Memes For People Who Like Their Humor Weird And Their Internet Even Weirder
+   [fore] Laughing Squid: ‘Santacon’ Documentary Now Available to Stream Online
+   [domace_z] Telegraf Zanimljivosti: "Ja bih mu sve naplatio, pa neka nosi kući": U Hrvatskoj snimljena legendarna vrsta, "pipa
+   [fore] Bored Panda: 59 Times The Office Christmas Party Gave Employees Something To Gossip About For Years
+   [fore] Laughing Squid: A Stunning Acoustic Cover of ‘Dance of the Sugar Plum Fairy’ Played on Harp Guitar
+   [domace_z] Telegraf Zanimljivosti: Kupila torbu za 35 dolara na buvljaku, pa u njoj pronašla četiri crvene koverte pune keša
+   [fore] Bored Panda: 97 Hilariously Tasteless Christmas Decorations That Are So Bad, They’re Actually Kind Of G
+   [fore] Laughing Squid: The Whisky War, A Lighthearted Land Dispute Between Canada and Denmark Over a Tiny Arctic 
+   [domace_z] Telegraf Zanimljivosti: Policiji se troje putnika u autobusu učinilo sumnjivim: Na slikama se vidi šta su krili u 
+   [fore] Bored Panda: 97 Brilliant Ways People Cheated The System That You Might Wish That You Had Thought Of Fi
+   [fore] Laughing Squid: Ohio Farmer Gets Out All Her Cuteness Aggression on Her Very Patient Pet Cow
+   [domace_z] Telegraf Zanimljivosti: Grčka ima najstarije automobile u EU: Stari u proseku 18 godina, kamioni još stariji
+   [fore] Bored Panda: 89 People Share Side-By-Side Photos Showing Just How Much A Facelift Changed Their Appeara
+   [zivotinje_z,fore] Laughing Squid: Bronx Zoo Staff Wear a Realistic Mother Gull Hand Puppet to Feed an Abandoned Baby Gull
+   [domace_z] Telegraf Zanimljivosti: Ova podzemna crkva u Jajcu stara je više od 600 godina: U njoj su se skrivali i Titovi par
+   [fore] Bored Panda: 62 Christmas Moments That Are Equal Parts Heartwarming And Hilarious
+   [domace_z] Telegraf Zanimljivosti: STARA VIŠE OD 13 MILIJARDI GODINA Ova zvezda možda čuva tragove ranog Mlečnog puta, a njen
+   [fore] Bored Panda: 81 Family Texts That Might Make You Understand Why Some People Never Answer Their Phones
+   [domace_z] Telegraf Zanimljivosti: U Istanbulu pronašli bronzani novčić star 1.800 godina: Postoje samo dva poznata primerka 
+   [fore] Bored Panda: 61 People Who Gave The Internet A Perfectly Good Reason To Facepalm
+   [domace_z] Telegraf Zanimljivosti: Kroz tunele koje su iskopali pljačkaši stigli do netaknutih grobnica Maja: Unutra ih saček
+   [domace_z] Telegraf Zanimljivosti: Naučnici izračunali koliko su teške sve zgrade na svetu: Jedna zemlja se posebno izdvaja
+   [domace_z] Telegraf Zanimljivosti: Foto-zamke snimile albino pandu: Prvi put u istoriji zabeležena potpuno bela odrasla jedin
+LJUBIMCI from zabava: 0
+desk: 37 cards; reddit cards 6
+desk live foot: Ažurirano u 09:52 (upravo) · osvežava se samo · trenutno ne odgovaraju: Reddit
+Naslovi i kratki opisi iz javnih RSS kanala izdavača; svaki članak vodi na originalni sajt.
+mob: 37 cards; reddit cards 6
+mob live foot: Ažurirano u 09:52 (upravo) · osvežava se samo · trenutno ne odgovaraju: Reddit
+Naslovi i kratki opisi iz javnih RSS kanala izdavača; svaki članak vodi na originalni sajt.
+page errors: []
