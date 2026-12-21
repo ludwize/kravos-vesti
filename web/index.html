@@ -149,8 +149,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .foot { color: var(--dim); font-size: 12px; padding: 26px 0 50px; border-top: 1px solid var(--rule); margin-top: 20px; }
 .empty { color: var(--dim); text-align: center; padding: 70px 20px; }
 /* Zabava: picture cards in columns, each picture at its own shape */
-.fun { columns: 3 300px; column-gap: 32px; padding: 18px 0 20px; }
-.fun .post { break-inside: avoid; display: block; padding: 0 0 22px; margin-bottom: 22px; border-bottom: 1px solid var(--rule); cursor: pointer; }
+.fun { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 0 32px; padding: 18px 0 20px; align-items: start; }
+.fun .post { display: block; padding: 0 0 22px; margin-bottom: 22px; border-bottom: 1px solid var(--rule); cursor: pointer; }
 .fun .post:hover .hl { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .fun .top { display: flex; gap: 8px; align-items: baseline; font-size: 12px; color: var(--dim); }
 .fun .top b { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
@@ -440,7 +440,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   function funFeed(list) {
     if (state.mode === "new") list = [...list].sort((x, y) => y.a[0].ts - x.a[0].ts);
     if (!list.length) return `<div class="empty">${state.cat ? "Trenutno nema ničeg u ovoj kategoriji." : "Nema objava."}</div>`;
-    return `<section class="fun">${list.slice(0, 150).map((st) => {
+    // posts go into columns left to right, so the most popular ones fill the first row (masonry without gaps)
+    const cols = funCols();
+    const html = list.slice(0, 150).map((st) => {
       const a = st.a[0];
       const r = a.r ? Math.min(2.2, Math.max(0.62, a.r)) : 16 / 9;
       return `<article class="post" data-u="${esc(a.u)}">
@@ -449,8 +451,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
         ${a.i ? `<div class="pic" style="aspect-ratio:${r.toFixed(3)}"><img src="${esc(a.i)}" loading="lazy" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">${a.v ? '<span class="play"></span>' : ""}</div>` : ""}
         ${a.sc ? `<div class="votes">▲ ${esc(votes(a.sc))}</div>` : a.d ? `<p class="dek">${esc(a.d)}</p>` : ""}
       </article>`;
-    }).join("")}</section>`;
+    });
+    return `<section class="fun" style="--cols:${cols}">${[...Array(cols).keys()].map((c) => `<div>${html.filter((_, i) => i % cols === c).join("")}</div>`).join("")}</section>`;
   }
+  const funCols = () => (innerWidth >= 1000 ? 3 : innerWidth >= 680 ? 2 : 1);
+  let lastCols = funCols();
+  addEventListener("resize", () => { const c = funCols(); if (c !== lastCols) { lastCols = c; if (state.tab === "zabava") render(); } });
 
   function render() {
     if (!data && state.tab !== "sacuvano") return;

@@ -128,9 +128,11 @@ object Sources {
             lang = "en", reader = false, kind = "reddit",
         ),
         Source("boredpanda", "Bored Panda", ZABAVA, listOf("https://www.boredpanda.com/feed/"), lang = "en"),
-        Source("telegrafzab", "Telegraf Zabava", ZABAVA, listOf("https://www.telegraf.rs/rss/zabava")),
-        Source("telegrafzan", "Telegraf Zanimljivosti", ZABAVA, listOf("https://www.telegraf.rs/rss/zanimljivosti")),
+        Source("dailydot", "Daily Dot", ZABAVA, listOf("https://www.dailydot.com/feed/"), lang = "en"),
         Source("laughingsquid", "Laughing Squid", ZABAVA, listOf("https://laughingsquid.com/feed/"), lang = "en"),
+        Source("kurirzab", "Kurir Zabava", ZABAVA, listOf("https://www.kurir.rs/rss/zabava")),
+        Source("telegrafzab", "Telegraf Zabava", ZABAVA, listOf("https://www.telegraf.rs/rss/zabava")),
+        Source("telegrafzan", "Telegraf Zanimljivosti", ZABAVA, listOf("https://www.telegraf.rs/rss/zanimljivosti"), defaultOn = false),
         // Sport (N1, Nova, Danas, BBC, Al Jazeera... also feed their sport pieces into this tab)
         Source("sportklub", "Sport Klub", SPORT, listOf("https://sportklub.n1info.rs/feed/")),
         Source("b92sport", "B92 Sport", SPORT, listOf("https://www.b92.net/rss/sport")),

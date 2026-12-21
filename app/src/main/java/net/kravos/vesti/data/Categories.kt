@@ -130,8 +130,8 @@ object Categories {
         Cat("video_z", "Video", ZABAVA, setOf("video"), "snimak snimku snimci snimio snimila =video videu"),
         Cat("zivotinje_z", "Životinje", ZABAVA, setOf("r/animalsbeingderps"),
             "=pas =psa =psi =psu =pse psima kucenc mack =mace macor ljubim zivotinj =dog =dogs puppy pupp =cat =cats kitten animal"),
-        Cat("fore", "Fore i viralno", ZABAVA, emptySet(), "", setOf("boredpanda", "laughingsquid")),
-        Cat("domace_z", "Domaće", ZABAVA, emptySet(), "", setOf("telegrafzab", "telegrafzan")),
+        Cat("fore", "Fore i viralno", ZABAVA, emptySet(), "", setOf("boredpanda", "laughingsquid", "dailydot")),
+        Cat("domace_z", "Domaće", ZABAVA, emptySet(), "", setOf("telegrafzab", "telegrafzan", "kurirzab")),
         // Sport
         Cat("fudbal", "Fudbal", SPORT, setOf("fudbal", "football", "soccer", "superliga", "domaći fudbal", "lige petice", "premier league", "champions league", "liga šampiona"),
             "fudbal football soccer =fk uefa fifa premier superlig =gol =golova =goal champions manchester arsenal liverpool chelsea barcelon =real bayern juventus =milan =inter =psg tottenham"),

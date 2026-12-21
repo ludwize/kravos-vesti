@@ -510,7 +510,7 @@ def main():
             is_health = s["section"] == "ZDRAVLJE" or bool(a["tags"] & health_tags)
             if a["tags"] & s["skip"] or (a["tags"] & ent_tags and not is_auto and not is_health and s["section"] not in ("LJUBIMCI", "ZABAVA")):
                 continue
-            max_age = 4 * 86400 if s["section"] in ("NAUKA", "BEOGRAD", "ZDRAVLJE") else 3 * 86400
+            max_age = 4 * 86400 if s["section"] in ("NAUKA", "BEOGRAD", "ZDRAVLJE", "ZABAVA") else 3 * 86400
             if now - a["ts"] > max_age:
                 continue
             if s["section"] in ("SPORT", "NAUKA", "BEOGRAD", "AUTO", "LJUBIMCI", "ZDRAVLJE", "ZABAVA"):

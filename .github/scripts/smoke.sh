@@ -150,6 +150,7 @@ tap_text "Zdravlje"; sleep 4; shot 56f-zdravlje
 tap_text "Kategorija"; sleep 2; shot 56g-zdravlje-menu
 adb shell input keyevent KEYCODE_BACK; sleep 1
 tap_text "Više"; sleep 2
+scroll
 tap_text "Zabava"; sleep 5; shot 56h-zabava
 scroll; shot 56i-zabava-scroll
 tap_text "Kategorija"; sleep 2; shot 56j-zabava-menu

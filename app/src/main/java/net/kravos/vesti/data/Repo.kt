@@ -94,7 +94,7 @@ class Repo(context: Context, private val prefs: Prefs, private val saved: Saved)
                 val isAuto = src.section == Section.AUTO || a0.tags.any { it in Sources.AUTO_TAGS }
                 val isHealth = src.section == Section.ZDRAVLJE || a0.tags.any { it in Sources.HEALTH_TAGS }
                 if (hideEnt && !isAuto && !isHealth && src.section != Section.LJUBIMCI && src.section != Section.ZABAVA && a0.tags.any { it in Sources.ENT_TAGS }) continue
-                val maxAge = if (src.section == Section.NAUKA || src.section == Section.BEOGRAD || src.section == Section.ZDRAVLJE) 4 * 86400_000L else 3 * 86400_000L
+                val maxAge = if (src.section == Section.NAUKA || src.section == Section.BEOGRAD || src.section == Section.ZDRAVLJE || src.section == Section.ZABAVA) 4 * 86400_000L else 3 * 86400_000L
                 if (now - a0.published > maxAge) continue
                 val section = when {
                     src.section == Section.SPORT || src.section == Section.NAUKA || src.section == Section.BEOGRAD ||
