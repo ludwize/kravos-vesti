@@ -23,6 +23,8 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.filled.ArrowDropDown
+import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -109,7 +111,11 @@ fun FeedScreen(tab: Tab, pad: PaddingValues) {
             item("strip") { SectionStrip(tab) }
             // Danas: Pregled (by section) / Najaktuelnije (most covered right now) / Najnovije (chronological).
             // Section tabs: Najaktuelnije / Najnovije.
-            val modes = if (tab == Tab.DANAS) listOf("Pregled", "Najaktuelnije", "Najnovije") else listOf("Najaktuelnije", "Najnovije")
+            val modes = when (tab) {
+                Tab.DANAS -> listOf("Pregled", "Najaktuelnije", "Najnovije")
+                Tab.ZABAVA -> listOf("Popularno", "Najnovije")
+                else -> listOf("Najaktuelnije", "Najnovije")
+            }
             val kind = modes[mode.coerceIn(0, modes.lastIndex)]
             item("mode") { ModeSwitch(modes, mode) { mode = it; scope.launch { listState.scrollToItem(0) } } }
             when {
@@ -118,6 +124,7 @@ fun FeedScreen(tab: Tab, pad: PaddingValues) {
                     if (refreshing) Spinner()
                     else ErrorBox(if (f.failed.isNotEmpty()) "Ne odgovaraju: " + f.failed.joinToString(", ") else null) { scope.launch { app.repo.refresh(force = true) } }
                 }
+                tab == Tab.ZABAVA -> funFeed(f, cat, kind == "Najnovije", open)
                 kind == "Najnovije" -> latest(f, tab.section, cat, open)
                 tab == Tab.DANAS && kind == "Najaktuelnije" -> hot(f, openStory)
                 tab == Tab.DANAS -> digest(f, openStory, open) { nav.tab(it) }
@@ -221,7 +228,7 @@ private fun LazyListScope.digest(f: Feed, openStory: (Story) -> Unit, open: (Art
     val plan = listOf(
         Triple(Section.SRBIJA, Tab.SRBIJA, 6), Triple(Section.BEOGRAD, Tab.BEOGRAD, 4), Triple(Section.SVET, Tab.SVET, 5),
         Triple(Section.NAUKA, Tab.NAUKA, 5), Triple(Section.ZDRAVLJE, Tab.ZDRAVLJE, 3), Triple(Section.SPORT, Tab.SPORT, 4),
-        Triple(Section.AUTO, Tab.AUTO, 3), Triple(Section.LJUBIMCI, Tab.LJUBIMCI, 3),
+        Triple(Section.AUTO, Tab.AUTO, 3), Triple(Section.LJUBIMCI, Tab.LJUBIMCI, 3), Triple(Section.ZABAVA, Tab.ZABAVA, 3),
     )
     for ((sec, tab, n) in plan) {
         val list = f.stories[sec].orEmpty().take(n)
@@ -229,7 +236,7 @@ private fun LazyListScope.digest(f: Feed, openStory: (Story) -> Unit, open: (Art
         item("h-${sec.name}") { SectionHeader(sec.label) { goTab(tab) } }
         list.forEachIndexed { i, s ->
             item("d-${sec.name}-${s.id}") {
-                if (i == 0 && sec != Section.ZDRAVLJE && sec != Section.AUTO && sec != Section.LJUBIMCI) StoryHero(s) { openStory(s) } else StoryRow(s) { openStory(s) }
+                if (i == 0 && sec != Section.ZDRAVLJE && sec != Section.AUTO && sec != Section.LJUBIMCI && sec != Section.ZABAVA) StoryHero(s) { openStory(s) } else StoryRow(s) { openStory(s) }
                 if (i < list.lastIndex) Rule(Modifier.padding(horizontal = 18.dp))
             }
         }
@@ -302,10 +309,63 @@ private fun LazyListScope.section(f: Feed, sec: Section, cat: String?, openStory
 private fun LazyListScope.latest(f: Feed, sec: Section?, cat: String?, open: (Article) -> Unit) {
     val coverage = HashMap<String, Int>()
     f.stories.values.forEach { l -> l.forEach { s -> val n = s.sources.size - 1; if (n > 0) s.articles.forEach { coverage[it.id] = n } } }
-    val list = f.articles.filter { (sec == null || it.section == sec) && (cat == null || cat in it.cats) }.take(200)
+    // Danas › Najnovije is news only; Zabava has its own feed
+    val list = f.articles.filter { (if (sec == null) it.section != Section.ZABAVA else it.section == sec) && (cat == null || cat in it.cats) }.take(200)
     items(list, key = { "n-" + it.id }) { a ->
         ArticleRow(a, coverage[a.id] ?: 0) { open(a) }
         Rule(Modifier.padding(horizontal = 18.dp))
+    }
+}
+
+/** Zabava: one card per post, picture at its own shape; "Najnovije" is the same cards newest first. */
+private fun LazyListScope.funFeed(f: Feed, cat: String?, newest: Boolean, open: (Article) -> Unit) {
+    val all = f.stories[Section.ZABAVA].orEmpty().map { it.lead }.filter { cat == null || cat in it.cats }
+    val list = (if (newest) all.sortedByDescending { it.published } else all).take(150)
+    if (list.isEmpty()) {
+        item("none") { net.kravos.vesti.ui.components.Empty(if (cat != null) "Trenutno nema ničeg u ovoj kategoriji." else "Nema objava iz uključenih izvora.") }
+        return
+    }
+    items(list, key = { "z-" + it.id }) { a ->
+        FunCard(a) { open(a) }
+        Rule(Modifier.padding(horizontal = 18.dp))
+    }
+}
+
+@Composable
+private fun FunCard(a: Article, onClick: () -> Unit) {
+    val p = LocalPalette.current
+    val sub = a.tags.firstOrNull { it.startsWith("r/") }
+    val video = "video" in a.tags
+    Column(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 18.dp, vertical = 14.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(
+                (if (sub != null) "r/" + a.summary.substringAfter("r/").substringBefore(" ") else net.kravos.vesti.data.Sources.name(a.sourceId)).uppercase(),
+                style = MaterialTheme.typography.labelSmall, color = p.accent, maxLines = 1,
+            )
+            Text(Fmt.ago(a.published), style = MaterialTheme.typography.labelMedium, color = p.dim, maxLines = 1)
+            if (video) Text("· VIDEO", style = MaterialTheme.typography.labelSmall, color = p.ink, maxLines = 1)
+        }
+        Spacer(Modifier.height(5.dp))
+        Text(net.kravos.vesti.ui.components.lat(a.title), style = MaterialTheme.typography.titleLarge.copy(fontSize = 19.sp, lineHeight = 25.sp), maxLines = 5, overflow = TextOverflow.Ellipsis)
+        val img = a.image
+        if (img != null) {
+            Spacer(Modifier.height(10.dp))
+            val r = if (a.ratio > 0f) a.ratio.coerceIn(0.62f, 2.2f) else 16f / 9f
+            Box(contentAlignment = Alignment.Center) {
+                net.kravos.vesti.ui.components.NetImage(img, Modifier.fillMaxWidth().aspectRatio(r).clip(RoundedCornerShape(6.dp)))
+                if (video) Box(
+                    Modifier.size(54.dp).clip(androidx.compose.foundation.shape.CircleShape).background(androidx.compose.ui.graphics.Color.Black.copy(alpha = 0.55f)),
+                    contentAlignment = Alignment.Center,
+                ) { Icon(Icons.Filled.PlayArrow, "Video", Modifier.size(34.dp), tint = androidx.compose.ui.graphics.Color.White) }
+            }
+        }
+        if (sub != null) {
+            Spacer(Modifier.height(8.dp))
+            Text("▲ " + a.summary.substringAfter(" · "), style = MaterialTheme.typography.labelMedium, color = p.dim)
+        } else if (a.summary.isNotBlank()) {
+            Spacer(Modifier.height(6.dp))
+            Text(net.kravos.vesti.ui.components.lat(a.summary), style = MaterialTheme.typography.bodyMedium, color = p.dim, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        }
     }
 }
 

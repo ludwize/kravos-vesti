@@ -19,6 +19,7 @@ enum class Tab(val label: String, val section: Section?, val short: String = lab
     SPORT("Sport", Section.SPORT),
     AUTO("Automobili", Section.AUTO, "Auto"),
     LJUBIMCI("Ljubimci", Section.LJUBIMCI),
+    ZABAVA("Zabava", Section.ZABAVA),
     VISE("Više", null);
 
     companion object {

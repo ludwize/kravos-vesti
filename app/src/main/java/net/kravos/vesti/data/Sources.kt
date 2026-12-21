@@ -8,6 +8,7 @@ import net.kravos.vesti.data.Section.ZDRAVLJE
 import net.kravos.vesti.data.Section.SPORT
 import net.kravos.vesti.data.Section.SRBIJA
 import net.kravos.vesti.data.Section.SVET
+import net.kravos.vesti.data.Section.ZABAVA
 
 /** All outlets, verified from a GitHub runner on 26 Oct 2026 (.github/probe). */
 object Sources {
@@ -116,6 +117,20 @@ object Sources {
         // Ljubimci (few dedicated feeds; pet stories from every other source are copied here by PET_* words)
         Source("n1ljub", "N1", LJUBIMCI, listOf("https://n1info.rs/tag/ljubimci/feed/")),
         Source("guardianpets", "Guardian", LJUBIMCI, listOf("https://www.theguardian.com/lifeandstyle/pets/rss", "https://www.theguardian.com/world/animals/rss"), lang = "en"),
+        // Zabava: what is going viral today. Reddit is read from the phone (it blocks GitHub's servers);
+        // the web edition fetches it in the visitor's browser. One "top of the day" listing over several subreddits.
+        Source(
+            "reddit", "Reddit", ZABAVA,
+            listOf(
+                "https://www.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw_json=1",
+                "https://old.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw_json=1",
+            ),
+            lang = "en", reader = false, kind = "reddit",
+        ),
+        Source("boredpanda", "Bored Panda", ZABAVA, listOf("https://www.boredpanda.com/feed/"), lang = "en"),
+        Source("telegrafzab", "Telegraf Zabava", ZABAVA, listOf("https://www.telegraf.rs/rss/zabava")),
+        Source("telegrafzan", "Telegraf Zanimljivosti", ZABAVA, listOf("https://www.telegraf.rs/rss/zanimljivosti")),
+        Source("laughingsquid", "Laughing Squid", ZABAVA, listOf("https://laughingsquid.com/feed/"), lang = "en"),
         // Sport (N1, Nova, Danas, BBC, Al Jazeera... also feed their sport pieces into this tab)
         Source("sportklub", "Sport Klub", SPORT, listOf("https://sportklub.n1info.rs/feed/")),
         Source("b92sport", "B92 Sport", SPORT, listOf("https://www.b92.net/rss/sport")),
@@ -154,7 +169,7 @@ object Sources {
 
     /** Titles that are shopping/listing filler rather than news (deal and coupon posts, daily funeral lists...). */
     val JUNK_TITLE = Regex(
-        "(coupon|promo code|discount code|black friday deal|best .{0,40} deals?\\b|% off|deals? to shop|sahrane i kremacije)",
+        "(coupon|promo code|discount code|black friday deal|best .{0,40} deals?\\b|% off|deals? to shop|sahrane i kremacije|sudoku|ukrštenic|ukrstenic|osmosmerk|horoskop|kviz:)",
         RegexOption.IGNORE_CASE,
     )
 

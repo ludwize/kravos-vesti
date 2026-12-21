@@ -13,6 +13,7 @@ import java.util.Locale
 /** RSS 2.0 / RDF / Atom → [Article]s. Uses jsoup's lenient XML parser so broken entities don't kill a feed. */
 object Rss {
     fun parse(xml: String, src: Source): List<Article> {
+        if (src.kind == "reddit") return Social.reddit(xml, src)
         val doc = Jsoup.parse(xml, "", Parser.xmlParser())
         val items = doc.getElementsByTag("item").ifEmpty { doc.getElementsByTag("entry") }
         val now = System.currentTimeMillis()

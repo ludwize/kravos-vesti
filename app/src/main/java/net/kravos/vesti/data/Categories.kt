@@ -8,6 +8,7 @@ import net.kravos.vesti.data.Section.ZDRAVLJE
 import net.kravos.vesti.data.Section.SPORT
 import net.kravos.vesti.data.Section.SRBIJA
 import net.kravos.vesti.data.Section.SVET
+import net.kravos.vesti.data.Section.ZABAVA
 
 /**
  * A topic inside a section. An article belongs to it when one of its RSS categories / URL
@@ -124,6 +125,13 @@ object Categories {
         Cat("zdravlje_lj", "Zdravlje i nega", LJUBIMCI, emptySet(), "veterin =vet =vets zdravlj bolest vakcin ishran hran health disease vaccin food"),
         Cat("divlje", "Divlje životinje", LJUBIMCI, setOf("animals", "wildlife"), "divlj medved =vuk vukov ptic orao =zoo wild bird whale =bear wolf species"),
         Cat("zastita", "Zaštita i udomljavanje", LJUBIMCI, emptySet(), "udomlj udomi azil napusten zlostavlj zastit welfare rescue shelter adopt abuse cruelty"),
+        // Zabava
+        Cat("mreze", "Sa mreža", ZABAVA, emptySet(), "", setOf("reddit")),
+        Cat("video_z", "Video", ZABAVA, setOf("video"), "snimak snimku snimci snimio snimila =video videu"),
+        Cat("zivotinje_z", "Životinje", ZABAVA, setOf("r/animalsbeingderps"),
+            "=pas =psa =psi =psu =pse psima kucenc mack =mace macor ljubim zivotinj =dog =dogs puppy pupp =cat =cats kitten animal"),
+        Cat("fore", "Fore i viralno", ZABAVA, emptySet(), "", setOf("boredpanda", "laughingsquid")),
+        Cat("domace_z", "Domaće", ZABAVA, emptySet(), "", setOf("telegrafzab", "telegrafzan")),
         // Sport
         Cat("fudbal", "Fudbal", SPORT, setOf("fudbal", "football", "soccer", "superliga", "domaći fudbal", "lige petice", "premier league", "champions league", "liga šampiona"),
             "fudbal football soccer =fk uefa fifa premier superlig =gol =golova =goal champions manchester arsenal liverpool chelsea barcelon =real bayern juventus =milan =inter =psg tottenham"),

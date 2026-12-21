@@ -1,6 +1,6 @@
 package net.kravos.vesti.data
 
-enum class Section(val label: String) { SRBIJA("Srbija"), BEOGRAD("Beograd"), SVET("Svet"), NAUKA("Nauka i tehnologija"), ZDRAVLJE("Zdravlje"), SPORT("Sport"), AUTO("Automobili"), LJUBIMCI("Ljubimci") }
+enum class Section(val label: String) { SRBIJA("Srbija"), BEOGRAD("Beograd"), SVET("Svet"), NAUKA("Nauka i tehnologija"), ZDRAVLJE("Zdravlje"), SPORT("Sport"), AUTO("Automobili"), LJUBIMCI("Ljubimci"), ZABAVA("Zabava") }
 
 /**
  * A news outlet. [reader] = false means the in-app reader can't get the text (e.g. Google News
@@ -20,6 +20,8 @@ data class Source(
     val only: Set<String> = emptySet(),
     /** If set, keep only articles whose title or summary mentions one of these (normalized, prefix match): "beograd", venues... */
     val mention: Set<String> = emptySet(),
+    /** "rss" (default) or "reddit" (JSON listing; [feeds] are alternatives, the first that answers is used). */
+    val kind: String = "rss",
 )
 
 data class Article(
@@ -38,6 +40,10 @@ data class Article(
     val tags: Set<String>,
     /** Category ids from [Categories], assigned when the feed is rebuilt. */
     val cats: Set<String> = emptySet(),
+    /** Upvotes, for posts from social networks (Zabava). */
+    val score: Int = 0,
+    /** Picture width / height when the feed says it (social posts), so cards can reserve the space. */
+    val ratio: Float = 0f,
 )
 
 data class Story(val id: String, val section: Section, val articles: List<Article>) {

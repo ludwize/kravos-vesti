@@ -130,7 +130,8 @@ def load_sources():
         if len(pos) < 4:
             continue
         res.append(dict(id=pos[0], name=pos[1], section=pos[2], feeds=pos[3], lang=kw.get("lang", "sr"),
-                        on=kw.get("defaultOn", True), reader=kw.get("reader", True), skip=set(kw.get("skip", [])), only=set(kw.get("only", [])), mention=kw.get("mention", [])))
+                        on=kw.get("defaultOn", True), reader=kw.get("reader", True), skip=set(kw.get("skip", [])), only=set(kw.get("only", [])), mention=kw.get("mention", []),
+                        kind=kw.get("kind", "rss")))
     return res
 
 
@@ -466,7 +467,8 @@ def main():
     print(f"{len(sources)} sources, {len(cats)} categories")
     now = time.time()
     rank = {s["id"]: i for i, s in enumerate(sources)}
-    on = [s for s in sources if s["on"]]
+    # Reddit blocks GitHub's servers: the page fetches it in the visitor's browser instead
+    on = [s for s in sources if s["on"] and s["kind"] == "rss"]
 
     def get_src(s):
         arts, ok = [], False
@@ -506,12 +508,12 @@ def main():
                 continue
             is_auto = s["section"] == "AUTO" or bool(a["tags"] & auto_tags)
             is_health = s["section"] == "ZDRAVLJE" or bool(a["tags"] & health_tags)
-            if a["tags"] & s["skip"] or (a["tags"] & ent_tags and not is_auto and not is_health and s["section"] != "LJUBIMCI"):
+            if a["tags"] & s["skip"] or (a["tags"] & ent_tags and not is_auto and not is_health and s["section"] not in ("LJUBIMCI", "ZABAVA")):
                 continue
             max_age = 4 * 86400 if s["section"] in ("NAUKA", "BEOGRAD", "ZDRAVLJE") else 3 * 86400
             if now - a["ts"] > max_age:
                 continue
-            if s["section"] in ("SPORT", "NAUKA", "BEOGRAD", "AUTO", "LJUBIMCI", "ZDRAVLJE"):
+            if s["section"] in ("SPORT", "NAUKA", "BEOGRAD", "AUTO", "LJUBIMCI", "ZDRAVLJE", "ZABAVA"):
                 sec = s["section"]
             elif is_auto:
                 sec = "AUTO"
@@ -539,12 +541,24 @@ def main():
                 pet["cats"] = assign(pet, cats)
                 arts.append(pet)
     arts.sort(key=lambda a: -a["ts"])
-    stories = cluster(arts, rank)
+    # Zabava isn't grouped into stories; outlets take turns, newest first within each (like Fun.kt)
+    fun = [a for a in arts if a["section"] == "ZABAVA"]
+    stories = cluster([a for a in arts if a["section"] != "ZABAVA"], rank)
+    streams = {}
+    for a in fun:
+        streams.setdefault(a["src"], []).append(a)
+    order, i = [], 0
+    groups = sorted(streams.values(), key=lambda l: -l[0]["ts"])
+    while len(order) < len(fun):
+        order += [g[i] for g in groups if i < len(g)]
+        i += 1
+    stories += [dict(id="ZABAVA:" + a["id"], section="ZABAVA", articles=[a]) for a in order]
     by_sec = {}
     for st in stories:
         by_sec.setdefault(st["section"], []).append(st)
     for sec in by_sec:
-        by_sec[sec].sort(key=lambda st: -score(st, now))
+        if sec != "ZABAVA":
+            by_sec[sec].sort(key=lambda st: -score(st, now))
         by_sec[sec] = by_sec[sec][:160]
 
     # bigger pictures for the stories that get a wide card
@@ -568,7 +582,8 @@ def main():
 
     data = dict(
         generated=int(now),
-        sources={s["id"]: dict(name=s["name"], section=s["section"], lang=s["lang"], w=weight(s["id"])) for s in sources},
+        sources={s["id"]: dict(name=s["name"], section=s["section"], lang=s["lang"], w=weight(s["id"]),
+                               **({"k": s["kind"], "f": s["feeds"], "on": s["on"]} if s["kind"] != "rss" else {})) for s in sources},
         categories=[dict(id=c["id"], label=c["label"], section=c["section"]) for c in cats],
         sections={sec: [dict(id=st["id"], a=[pack(a) for a in st["articles"]]) for st in lst] for sec, lst in by_sec.items()},
         failed=sorted(failed),

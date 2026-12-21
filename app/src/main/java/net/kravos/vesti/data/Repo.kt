@@ -62,6 +62,7 @@ class Repo(context: Context, private val prefs: Prefs, private val saved: Saved)
                 val xml = net.get(url, ttl)
                 all += withContext(Dispatchers.Default) { Rss.parse(xml, s) }
                 ok = true
+                if (s.kind != "rss") break // alternative addresses of the same listing
             } catch (e: Exception) {
                 Log.w(Http.TAG, "feed ${s.id} failed: ${e.message}")
             }
@@ -92,12 +93,13 @@ class Repo(context: Context, private val prefs: Prefs, private val saved: Saved)
                 }
                 val isAuto = src.section == Section.AUTO || a0.tags.any { it in Sources.AUTO_TAGS }
                 val isHealth = src.section == Section.ZDRAVLJE || a0.tags.any { it in Sources.HEALTH_TAGS }
-                if (hideEnt && !isAuto && !isHealth && src.section != Section.LJUBIMCI && a0.tags.any { it in Sources.ENT_TAGS }) continue
+                if (hideEnt && !isAuto && !isHealth && src.section != Section.LJUBIMCI && src.section != Section.ZABAVA && a0.tags.any { it in Sources.ENT_TAGS }) continue
                 val maxAge = if (src.section == Section.NAUKA || src.section == Section.BEOGRAD || src.section == Section.ZDRAVLJE) 4 * 86400_000L else 3 * 86400_000L
                 if (now - a0.published > maxAge) continue
                 val section = when {
                     src.section == Section.SPORT || src.section == Section.NAUKA || src.section == Section.BEOGRAD ||
-                        src.section == Section.AUTO || src.section == Section.LJUBIMCI || src.section == Section.ZDRAVLJE -> src.section
+                        src.section == Section.AUTO || src.section == Section.LJUBIMCI || src.section == Section.ZDRAVLJE ||
+                        src.section == Section.ZABAVA -> src.section
                     isAuto -> Section.AUTO
                     isHealth && src.section == Section.SRBIJA -> Section.ZDRAVLJE
                     a0.tags.any { it in Sources.SPORT_TAGS } -> Section.SPORT
@@ -111,16 +113,20 @@ class Repo(context: Context, private val prefs: Prefs, private val saved: Saved)
                 if (!seenTitle.add(sid + "|" + Text.norm(a.title))) continue
                 arts += a
                 // pet stories from any section are also listed under Ljubimci
-                if (a.section != Section.LJUBIMCI && isPet(a.title) && seen.add(Section.LJUBIMCI.name + a.id)) {
+                if (a.section != Section.LJUBIMCI && src.kind == "rss" && isPet(a.title) && seen.add(Section.LJUBIMCI.name + a.id)) {
                     val pet = a.copy(section = Section.LJUBIMCI)
                     arts += pet.copy(cats = Categories.assign(pet))
                 }
             }
         }
         arts.sortByDescending { it.published }
-        val stories = Cluster.build(arts)
+        // Zabava isn't grouped into stories: every post stands alone, in "popular" order
+        val (fun_, news) = arts.partition { it.section == Section.ZABAVA }
+        val stories = Cluster.build(news)
             .groupBy { it.section }
             .mapValues { (_, l) -> l.sortedByDescending { Cluster.score(it, now) } }
+            .toMutableMap()
+        if (fun_.isNotEmpty()) stories[Section.ZABAVA] = Fun.order(fun_).map { Story(Section.ZABAVA.name + ":" + it.id, Section.ZABAVA, listOf(it)) }
         _feed.value = Feed(arts, stories, failed.mapNotNull { Sources.of(it)?.name }.sorted(), now)
     }
 

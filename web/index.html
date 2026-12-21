@@ -148,6 +148,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .syncbox .err { color: var(--live); }
 .foot { color: var(--dim); font-size: 12px; padding: 26px 0 50px; border-top: 1px solid var(--rule); margin-top: 20px; }
 .empty { color: var(--dim); text-align: center; padding: 70px 20px; }
+/* Zabava: picture cards in columns, each picture at its own shape */
+.fun { columns: 3 300px; column-gap: 32px; padding: 18px 0 20px; }
+.fun .post { break-inside: avoid; display: block; padding: 0 0 22px; margin-bottom: 22px; border-bottom: 1px solid var(--rule); cursor: pointer; }
+.fun .post:hover .hl { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.fun .top { display: flex; gap: 8px; align-items: baseline; font-size: 12px; color: var(--dim); }
+.fun .top b { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.fun .top i { font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: .1em; color: var(--ink); }
+.fun .hl { font-size: 20px; line-height: 1.25; margin: 6px 0 0; }
+.fun .pic { position: relative; margin-top: 12px; border-radius: 6px; overflow: hidden; background: var(--ph); }
+.fun .pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.fun .pic .play { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: rgba(0, 0, 0, .55); display: grid; place-items: center; }
+.fun .pic .play::after { content: ""; border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent #fff; margin-left: 5px; }
+.fun .votes { font-size: 12px; color: var(--dim); margin-top: 8px; }
+.fun .dek { -webkit-line-clamp: 2; font-size: 14px; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: var(--paper); padding: 9px 16px; border-radius: 8px; font-size: 13px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 70; }
 .toast.on { opacity: 1; }
 
@@ -212,6 +226,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     { id: "sport", label: "Sport", sec: "SPORT" },
     { id: "auto", label: "Automobili", short: "Auto", sec: "AUTO" },
     { id: "ljubimci", label: "Ljubimci", sec: "LJUBIMCI" },
+    { id: "zabava", label: "Zabava", sec: "ZABAVA" },
   ];
   const DAYS = ["nedelja", "ponedeljak", "utorak", "sreda", "četvrtak", "petak", "subota"];
   const MONTHS = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"];
@@ -310,6 +325,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
       byId = {}; artIndex = {};
       for (const lst of Object.values(data.sections)) for (const st of lst) { byId[st.id] = st; for (const a of st.a) artIndex[a.id] = { a, st }; }
       render(!first);
+      loadReddit();
     } catch (e) {
       if (first) $("#main").innerHTML = `<div class="empty">Vesti trenutno ne mogu da se učitaju.<br>${esc(e.message)}</div>`;
     }
@@ -342,7 +358,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     return `<div class="shead">
       <div><div class="kicker" ${cat ? "" : 'style="color:var(--dim)"'}>${cat ? esc(tab.label) : "Sve kategorije"}</div>
         <button class="catbtn" id="catbtn" aria-haspopup="true"><h2>${esc(cat ? cat.label : tab.label)}</h2>${ICON_DD}</button></div>
-      <div class="modes"><button data-m="top" class="${state.mode !== "new" ? "on" : ""}">Najaktuelnije</button><button data-m="new" class="${state.mode === "new" ? "on" : ""}">Najnovije</button></div>
+      <div class="modes"><button data-m="top" class="${state.mode !== "new" ? "on" : ""}">${tab.sec === "ZABAVA" ? "Popularno" : "Najaktuelnije"}</button><button data-m="new" class="${state.mode === "new" ? "on" : ""}">Najnovije</button></div>
     </div>`;
   }
 
@@ -358,6 +374,84 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
       ${a.i ? img(a.i) : "<div></div>"}</div>`).join("")}</section>`;
   }
 
+  // ---------------- Zabava
+  // Reddit refuses GitHub's servers, so its "top of the day" is read here, in the visitor's browser.
+  const reddit = { items: [], at: 0, err: false, busy: false };
+  function votes(n) {
+    if (n >= 1e6) return (n / 1e6).toFixed(1).replace(".", ",") + " mil. glasova";
+    if (n >= 1000) return (n / 1000).toFixed(1).replace(".", ",").replace(/,0$/, "") + " hilj. glasova";
+    if (n % 10 === 1 && n % 100 !== 11) return n + " glas";
+    if (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) return n + " glasa";
+    return n + " glasova";
+  }
+  function redditPost(d) {
+    if (!d || d.over_18 || d.stickied || d.spoiler || !d.title || !d.permalink) return null;
+    const hint = d.post_hint || "", dom = d.domain || "";
+    const video = !!d.is_video || hint.includes("video") || /youtube|youtu\.be|v\.redd\.it|streamable/.test(dom);
+    let i = null, r = 0;
+    const im = d.preview && d.preview.images && d.preview.images[0];
+    if (im) {
+      const pick = (im.resolutions || []).filter((x) => x.width <= 1000).pop() || im.source;
+      if (pick) { i = pick.url; if (pick.width && pick.height) r = pick.width / pick.height; }
+    }
+    if (!i && d.is_gallery && d.media_metadata) {
+      const first = d.gallery_data && d.gallery_data.items && d.gallery_data.items[0] && d.gallery_data.items[0].media_id;
+      const m = d.media_metadata[first] || Object.values(d.media_metadata)[0];
+      if (m && m.s) { i = m.s.u || m.s.gif || null; if (m.s.x && m.s.y) r = m.s.x / m.s.y; }
+    }
+    if (!i && /\.(jpe?g|png|gif|webp)(\?|$)/i.test(d.url || "")) i = d.url;
+    if (!i && /^http/.test(d.thumbnail || "")) i = d.thumbnail;
+    const sub = d.subreddit || "";
+    const c = ["mreze"];
+    if (video) c.push("video_z");
+    if (/^animalsbeingderps$/i.test(sub) || /\b(dogs?|cats?|pupp(y|ies)|kittens?|animals?)\b/i.test(d.title)) c.push("zivotinje_z");
+    return { id: "rd-" + d.id, s: "reddit", t: d.title, u: "https://www.reddit.com" + d.permalink, d: `r/${sub} · ${votes(d.score || 0)}`, i, ts: Math.floor(d.created_utc || now()), l: false, c, sc: d.score || 0, sub, v: video, r };
+  }
+  async function loadReddit() {
+    const src = data && data.sources.reddit;
+    if (!src || src.on === false || reddit.busy || Date.now() - reddit.at < 10 * 60 * 1000) return;
+    reddit.busy = true;
+    let ok = false;
+    for (const u of src.f || []) {
+      try {
+        const r = await fetch(u, { cache: "no-store" });
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        const j = await r.json();
+        reddit.items = (j.data.children || []).map((x) => redditPost(x.data)).filter(Boolean);
+        ok = true; break;
+      } catch (e) { /* try the next address */ }
+    }
+    reddit.busy = false; reddit.at = Date.now(); reddit.err = !ok;
+    if (ok) for (const a of reddit.items) { const st = { id: "ZABAVA:" + a.id, a: [a] }; byId[st.id] = st; artIndex[a.id] = { a, st }; }
+    if (state.tab === "zabava" || state.tab === "danas") render(); else renderFoot();
+  }
+  // Popularno: one stream per subreddit / outlet (posts by votes, articles newest first), taken in turns (like Fun.kt)
+  function secStories(sec) {
+    const base = (data.sections[sec] || []);
+    if (sec !== "ZABAVA") return base;
+    const streams = {};
+    for (const a of [...reddit.items, ...base.map((st) => st.a[0])]) (streams[a.sub ? "r/" + a.sub : a.s] ||= []).push(a);
+    const groups = Object.values(streams).map((l) => l[0].sc ? l.sort((x, y) => y.sc - x.sc) : l.sort((x, y) => y.ts - x.ts))
+      .sort((x, y) => (y[0].sc || 0) - (x[0].sc || 0) || y[0].ts - x[0].ts);
+    const out = [];
+    for (let i = 0; out.length < groups.reduce((n, g) => n + g.length, 0); i++) for (const g of groups) if (i < g.length) out.push(g[i]);
+    return out.map((a) => ({ id: "ZABAVA:" + a.id, a: [a] }));
+  }
+  function funFeed(list) {
+    if (state.mode === "new") list = [...list].sort((x, y) => y.a[0].ts - x.a[0].ts);
+    if (!list.length) return `<div class="empty">${state.cat ? "Trenutno nema ničeg u ovoj kategoriji." : "Nema objava."}</div>`;
+    return `<section class="fun">${list.slice(0, 150).map((st) => {
+      const a = st.a[0];
+      const r = a.r ? Math.min(2.2, Math.max(0.62, a.r)) : 16 / 9;
+      return `<article class="post" data-u="${esc(a.u)}">
+        <div class="top"><b>${esc(a.sub ? "r/" + a.sub : srcName(a.s))}</b><span>${ago(a.ts)}</span>${a.v ? "<i>VIDEO</i>" : ""}</div>
+        <h3 class="hl">${esc(a.t)}</h3>
+        ${a.i ? `<div class="pic" style="aspect-ratio:${r.toFixed(3)}"><img src="${esc(a.i)}" loading="lazy" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">${a.v ? '<span class="play"></span>' : ""}</div>` : ""}
+        ${a.sc ? `<div class="votes">▲ ${esc(votes(a.sc))}</div>` : a.d ? `<p class="dek">${esc(a.d)}</p>` : ""}
+      </article>`;
+    }).join("")}</section>`;
+  }
+
   function render() {
     if (!data && state.tab !== "sacuvano") return;
     document.querySelectorAll("#nav a").forEach((a) => a.classList.toggle("on", a.dataset.t === state.tab));
@@ -366,12 +460,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     const main = $("#main");
     let html = "";
     if (state.tab === "sacuvano") html = renderSaved();
-    else if (state.tab === "danas") html = danasHead() + (state.mode === "new" ? wire(Object.values(data.sections).flat()) : state.mode === "hot" ? renderHot() : renderDanas());
+    else if (state.tab === "danas") html = danasHead() + (state.mode === "new" ? wire(Object.entries(data.sections).filter(([k]) => k !== "ZABAVA").flatMap(([, v]) => v)) : state.mode === "hot" ? renderHot() : renderDanas());
     else {
       const tab = TABS.find((t) => t.id === state.tab);
-      let list = data.sections[tab.sec] || [];
+      let list = secStories(tab.sec);
       if (state.cat) list = list.filter((st) => storyCats(st).has(state.cat));
-      html = sectionHead(tab) + (state.mode === "new" ? wire(list) : list.length ? frontPage(list.slice(0, 160)) : `<div class="empty">Trenutno nema vesti u ovoj kategoriji.</div>`);
+      if (tab.sec === "ZABAVA") html = sectionHead(tab) + funFeed(list);
+      else html = sectionHead(tab) + (state.mode === "new" ? wire(list) : list.length ? frontPage(list.slice(0, 160)) : `<div class="empty">Trenutno nema vesti u ovoj kategoriji.</div>`);
     }
     main.innerHTML = html;
     renderFoot();
@@ -400,12 +495,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     let html = "";
     const live = (data.sections.SRBIJA || []).flatMap((st) => st.a).filter((a) => a.l && now() - a.ts < 12 * 3600).sort((x, y) => y.ts - x.ts).slice(0, 2);
     if (live.length) html += `<div class="livebar">${live.map((a) => `<a href="${esc(a.u)}" target="_blank" rel="noopener"><span class="live">UŽIVO</span><span>${esc(a.t)}</span></a>`).join("")}</div>`;
-    for (const [sec, tabId, n] of [["SRBIJA", "srbija", 9], ["BEOGRAD", "beograd", 5], ["SVET", "svet", 7], ["NAUKA", "nauka", 7], ["ZDRAVLJE", "zdravlje", 4], ["SPORT", "sport", 5], ["AUTO", "auto", 3], ["LJUBIMCI", "ljubimci", 3]]) {
-      const list = (data.sections[sec] || []).slice(0, n);
+    for (const [sec, tabId, n] of [["SRBIJA", "srbija", 9], ["BEOGRAD", "beograd", 5], ["SVET", "svet", 7], ["NAUKA", "nauka", 7], ["ZDRAVLJE", "zdravlje", 4], ["SPORT", "sport", 5], ["AUTO", "auto", 3], ["LJUBIMCI", "ljubimci", 3], ["ZABAVA", "zabava", 3]]) {
+      const list = secStories(sec).slice(0, n);
       if (!list.length) continue;
       const tab = TABS.find((t) => t.id === tabId);
       html += `<section class="block"><div class="bh"><span class="kicker">${esc(tab.label)}</span><a href="#/${tabId}">Sve ›</a></div>`;
-      if (sec === "ZDRAVLJE" || sec === "AUTO" || sec === "LJUBIMCI") html += `<section class="grid" style="border-top:0;margin-top:0">${list.map(card).join("")}</section>`;
+      if (sec === "ZDRAVLJE" || sec === "AUTO" || sec === "LJUBIMCI" || sec === "ZABAVA") html += `<section class="grid" style="border-top:0;margin-top:0">${list.map(card).join("")}</section>`;
       else html += frontPage(list);
       html += `</section>`;
     }
@@ -433,7 +528,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   }
 
   function renderFoot() {
-    const f = data ? `Ažurirano u ${clock(data.generated)} (${ago(data.generated)}) · osvežava se samo` + (data.failed.length ? ` · trenutno ne odgovaraju: ${esc(data.failed.join(", "))}` : "") : "";
+    const f = data ? `Ažurirano u ${clock(data.generated)} (${ago(data.generated)}) · osvežava se samo` + ([...data.failed, ...(reddit.err ? ["Reddit"] : [])].length ? ` · trenutno ne odgovaraju: ${esc([...data.failed, ...(reddit.err ? ["Reddit"] : [])].join(", "))}` : "") : "";
     $("#foot").innerHTML = `${f}<br>Naslovi i kratki opisi iz javnih RSS kanala izdavača; svaki članak vodi na originalni sajt.`;
     if (!data) $("#foot").innerHTML = "";
     $("#savedCount").hidden = !saved.length;
@@ -464,11 +559,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     closeMenu();
     const tab = TABS.find((t) => t.id === state.tab);
     const counts = {};
-    for (const st of data.sections[tab.sec] || []) for (const c of storyCats(st)) counts[c] = (counts[c] || 0) + 1;
+    for (const st of secStories(tab.sec)) for (const c of storyCats(st)) counts[c] = (counts[c] || 0) + 1;
     const cats = data.categories.filter((c) => c.section === tab.sec && counts[c.id]);
     const m = document.createElement("div");
     m.className = "menu";
-    m.innerHTML = `<button data-c="" class="${state.cat ? "" : "on"}">Sve vesti<span>${(data.sections[tab.sec] || []).length}</span></button><hr>` +
+    m.innerHTML = `<button data-c="" class="${state.cat ? "" : "on"}">${tab.sec === "ZABAVA" ? "Sve" : "Sve vesti"}<span>${secStories(tab.sec).length}</span></button><hr>` +
       cats.map((c) => `<button data-c="${c.id}" class="${state.cat === c.id ? "on" : ""}">${esc(c.label)}<span>${counts[c.id]}</span></button>`).join("");
     const r = anchor.getBoundingClientRect();
     m.style.left = r.left + window.scrollX + "px";
@@ -625,7 +720,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   applyTheme();
   state = readHash();
   load(true);
-  setInterval(() => { if (!document.hidden) { load(false); sync.run(); } }, 3 * 60 * 1000);
+  setInterval(() => { if (!document.hidden) { load(false); loadReddit(); sync.run(); } }, 3 * 60 * 1000);
   sync.run();
   document.addEventListener("visibilitychange", () => { if (!document.hidden) load(false); });
   setInterval(() => { if (data && !openMenu) renderFoot(); }, 60 * 1000);

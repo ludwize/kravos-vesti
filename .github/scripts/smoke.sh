@@ -149,6 +149,12 @@ tap_text "Više"; sleep 2
 tap_text "Zdravlje"; sleep 4; shot 56f-zdravlje
 tap_text "Kategorija"; sleep 2; shot 56g-zdravlje-menu
 adb shell input keyevent KEYCODE_BACK; sleep 1
+tap_text "Više"; sleep 2
+tap_text "Zabava"; sleep 5; shot 56h-zabava
+scroll; shot 56i-zabava-scroll
+tap_text "Kategorija"; sleep 2; shot 56j-zabava-menu
+adb shell input keyevent KEYCODE_BACK; sleep 1
+tap_text "Najnovije"; sleep 3; shot 56k-zabava-najnovije
 tap_text "Sačuvano"; sleep 3; shot 60-sacuvano
 tap_regex 'NOVA.*|N1.*|DANAS.*|[A-Z ]+ · .*'; sleep 6; shot 61-saved-reader
 back
