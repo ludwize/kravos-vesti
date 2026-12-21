@@ -1,45 +1,124 @@
-98 sources, 60 categories
-1524 articles -> 962 stories; failed: []; data.json 667 KB
 
-reddit source entry: {"name": "Reddit", "section": "ZABAVA", "lang": "en", "w": 1.0, "k": "reddit", "f": ["https://www.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw_json=1", "https://old.reddit.com/r/funny+MadeMeSmile+
+https://www.telegraf.rs/rss/zabava: 200 items=100
+    18 Dec 2026 15:12 Ako niste videli kako izgleda retki beli bernardinac, pogledajte snimak: Liči na najm
+    17 Dec 2026 10:32 Pas čekao, pa se uzmuvao, uzeo povodac i izašao napolje: Zlatni retriver sam sebe izv
+    10 Dec 2026 13:22 Pas sam sebi spremio doručak, jer nije dobio obrok kakav voli: Granule i voda su tu, 
+    10 Dec 2026 10:42 Mačak poželeo da bude živi ukras na jelki: Ukipio se i balansirao, a onda izabrao naj
+    08 Dec 2026 09:12 Zlatni retriver se sprijateljio sa muvom: Društvene mreže u neverici zbog nežne scene
 
-ZABAVA: 31 posts, 18 with image; cats {'domace_z': 14, 'fore': 17, 'video_z': 1, 'zivotinje_z': 1}; sources {'Telegraf Zanimljivosti': 13, 'Bored Panda': 10, 'Laughing Squid': 7, 'Telegraf Zabava': 1}
-   [domace_z] Telegraf Zanimljivosti: Maja pronašla račun sa bakine svadbe iz 1963. godine: Ukupan trošak danas deluje neverovat
-   [fore] Bored Panda: 18 Mini Beauty Kits That Pack A Whole Routine Into A Stocking
-   [fore] Laughing Squid: How to Tell Whether a Glass Christmas Ornament Was Made by Hand or by Machine
-   [video_z,domace_z] Telegraf Zabava: Ako niste videli kako izgleda retki beli bernardinac, pogledajte snimak: Liči na najmekši 
-   [domace_z] Telegraf Zanimljivosti: Da li su Vikinzi stigli na Kubu 500 godina pre Kolumba? Na plaži u Havani krije se velika 
-   [fore] Bored Panda: 62 History Memes That Show Just How Weird And Wonderful The Past Could Be (New Pics)
-   [fore] Laughing Squid: A Gothic Low Bass Cover of ‘You’re a Mean One, Mr. Grinch’ From ‘How the Grinch Stole Chri
-   [domace_z] Telegraf Zanimljivosti: Razbojnik predao radnici u banci papirić sa porukom "Ovo je pljačka": Ona napisala 2 reči 
-   [fore] Bored Panda: 89 Memes For People Who Like Their Humor Weird And Their Internet Even Weirder
-   [fore] Laughing Squid: ‘Santacon’ Documentary Now Available to Stream Online
-   [domace_z] Telegraf Zanimljivosti: "Ja bih mu sve naplatio, pa neka nosi kući": U Hrvatskoj snimljena legendarna vrsta, "pipa
-   [fore] Bored Panda: 59 Times The Office Christmas Party Gave Employees Something To Gossip About For Years
-   [fore] Laughing Squid: A Stunning Acoustic Cover of ‘Dance of the Sugar Plum Fairy’ Played on Harp Guitar
-   [domace_z] Telegraf Zanimljivosti: Kupila torbu za 35 dolara na buvljaku, pa u njoj pronašla četiri crvene koverte pune keša
-   [fore] Bored Panda: 97 Hilariously Tasteless Christmas Decorations That Are So Bad, They’re Actually Kind Of G
-   [fore] Laughing Squid: The Whisky War, A Lighthearted Land Dispute Between Canada and Denmark Over a Tiny Arctic 
-   [domace_z] Telegraf Zanimljivosti: Policiji se troje putnika u autobusu učinilo sumnjivim: Na slikama se vidi šta su krili u 
-   [fore] Bored Panda: 97 Brilliant Ways People Cheated The System That You Might Wish That You Had Thought Of Fi
-   [fore] Laughing Squid: Ohio Farmer Gets Out All Her Cuteness Aggression on Her Very Patient Pet Cow
-   [domace_z] Telegraf Zanimljivosti: Grčka ima najstarije automobile u EU: Stari u proseku 18 godina, kamioni još stariji
-   [fore] Bored Panda: 89 People Share Side-By-Side Photos Showing Just How Much A Facelift Changed Their Appeara
-   [zivotinje_z,fore] Laughing Squid: Bronx Zoo Staff Wear a Realistic Mother Gull Hand Puppet to Feed an Abandoned Baby Gull
-   [domace_z] Telegraf Zanimljivosti: Ova podzemna crkva u Jajcu stara je više od 600 godina: U njoj su se skrivali i Titovi par
-   [fore] Bored Panda: 62 Christmas Moments That Are Equal Parts Heartwarming And Hilarious
-   [domace_z] Telegraf Zanimljivosti: STARA VIŠE OD 13 MILIJARDI GODINA Ova zvezda možda čuva tragove ranog Mlečnog puta, a njen
-   [fore] Bored Panda: 81 Family Texts That Might Make You Understand Why Some People Never Answer Their Phones
-   [domace_z] Telegraf Zanimljivosti: U Istanbulu pronašli bronzani novčić star 1.800 godina: Postoje samo dva poznata primerka 
-   [fore] Bored Panda: 61 People Who Gave The Internet A Perfectly Good Reason To Facepalm
-   [domace_z] Telegraf Zanimljivosti: Kroz tunele koje su iskopali pljačkaši stigli do netaknutih grobnica Maja: Unutra ih saček
-   [domace_z] Telegraf Zanimljivosti: Naučnici izračunali koliko su teške sve zgrade na svetu: Jedna zemlja se posebno izdvaja
-   [domace_z] Telegraf Zanimljivosti: Foto-zamke snimile albino pandu: Prvi put u istoriji zabeležena potpuno bela odrasla jedin
-LJUBIMCI from zabava: 0
-desk: 37 cards; reddit cards 6
-desk live foot: Ažurirano u 09:52 (upravo) · osvežava se samo · trenutno ne odgovaraju: Reddit
-Naslovi i kratki opisi iz javnih RSS kanala izdavača; svaki članak vodi na originalni sajt.
-mob: 37 cards; reddit cards 6
-mob live foot: Ažurirano u 09:52 (upravo) · osvežava se samo · trenutno ne odgovaraju: Reddit
-Naslovi i kratki opisi iz javnih RSS kanala izdavača; svaki članak vodi na originalni sajt.
-page errors: []
+https://www.telegraf.rs/rss/zabava/viralno: 404 items=0
+
+https://www.telegraf.rs/rss/viralno: 404 items=0
+
+https://www.telegraf.rs/rss/zabava/zanimljivosti: 404 items=0
+
+https://www.blic.rs/rss/Zabava/Viralno: 200 items=70
+    21 Dec 2026 10:50 Spas za dizelaše i benzince: Ne idu na otpad 2035. godine, evo kako će moći da se pro
+    21 Dec 2026 10:50 O NJENOM ODNOSU SA NEMANJOM STEVANOVIĆEM BRUJALA CELA NACIJA Milena Ćeranić ljubila j
+    21 Dec 2026 10:46 "Izmakli su kontroli": Tramp ponovo doveo u pitanje regularnost izbora za Kongres
+    21 Dec 2026 10:41 "Nije se pozvao na imunitet, ovo je tragično, pretresaju mu stan" Vučić se oglasio o 
+    21 Dec 2026 10:41 Irena (20) kupila kuću na selu za samo 9.000 evra, a onda je usledio HLADAN TUŠ: Kad 
+
+https://www.blic.rs/rss/Viralno: 200 items=70
+    21 Dec 2026 10:50 Spas za dizelaše i benzince: Ne idu na otpad 2035. godine, evo kako će moći da se pro
+    21 Dec 2026 10:50 O NJENOM ODNOSU SA NEMANJOM STEVANOVIĆEM BRUJALA CELA NACIJA Milena Ćeranić ljubila j
+    21 Dec 2026 10:46 "Izmakli su kontroli": Tramp ponovo doveo u pitanje regularnost izbora za Kongres
+    21 Dec 2026 10:41 "Nije se pozvao na imunitet, ovo je tragično, pretresaju mu stan" Vučić se oglasio o 
+    21 Dec 2026 10:41 Irena (20) kupila kuću na selu za samo 9.000 evra, a onda je usledio HLADAN TUŠ: Kad 
+
+https://www.espreso.rs/rss/zabava: 404 items=0
+
+https://www.espreso.rs/rss/viralno: 200 items=2
+    23 Nov 2026 08:06 MANDY JE ZALUDELA INTERNET, GTA 6 IMA NOVU MILJENICU: Otvoreno flertuje, traži majsto
+    13 Nov 2026 02:00 Nije imala dokaz da je dečko vara, a onda mu je postavila zamku: Napravila lažni prof
+
+https://www.espreso.co.rs/rss/viralno: 200 items=2
+    23 Nov 2026 08:06 MANDY JE ZALUDELA INTERNET, GTA 6 IMA NOVU MILJENICU: Otvoreno flertuje, traži majsto
+    13 Nov 2026 02:00 Nije imala dokaz da je dečko vara, a onda mu je postavila zamku: Napravila lažni prof
+
+https://www.kurir.rs/rss/zabava: 200 items=100
+    21 Dec 2026 09:33 Novinarki ukrali telefon pred očima gledalaca: Ono što je kamera potom zabeležila je 
+    21 Dec 2026 09:11 Eksplozija u Bariču razorila mu porodični dom, majka jedva preživela: Kolege Peđe Dam
+    21 Dec 2026 08:44 Kupila torbu za 3800 dinara na buvljaku, pa u njoj pronašla 400 $: Šokirala se kada j
+    21 Dec 2026 08:23 Incident ispred hotela: Obožavatelj prišao čuvenom pevaču, susret se završio guranjem
+    21 Dec 2026 07:54 Ovako izgleda praznično izdanje čuvene kuće Balaševića: Olivera okitila džinovsku jel
+
+https://www.kurir.rs/rss/zanimljivosti/viralno: 404 items=0
+
+https://www.kurir.rs/rss/stars/viralno: 404 items=0
+
+https://mondo.rs/rss/Zabava/Viralno: 404 items=0
+
+https://mondo.rs/rss/viralno: 404 items=0
+
+https://www.b92.net/info/rss/zivot.xml: 200 items=20
+    21 Dec 2026 09:29 Retka pojava na nebu pred praznike: Stiže &quot;super-supermesec&quot;, evo kada će b
+    21 Dec 2026 07:54 Preminuo Lens Henriksen
+    21 Dec 2026 06:30 Preminuo pevač jedne od najpopularnijih muzičkih grupa
+    20 Dec 2026 20:02 Čarli Šin želi da se pomiri sa Džonom Krajerom: &quot;Ne mogu da dođem do njega&quot;
+    20 Dec 2026 19:34 Glumica progovorila o neprijatnom iskustvu u Holivudu: &quot;Nisam smela da pokažem n
+
+https://nova.rs/tag/viralno/feed/: 200 items=2
+    24 Oct 2024 11:15 Strancima pokazali fotku Beograda na vodi i pitali gde se ovo nalazi: Odgovori najbol
+    15 Apr 2024 08:33 Prišao joj sa leđa i zgrabio torbu, ona počela da vrišti: Naša pevačica doživela dram
+
+https://nova.rs/magazin/viralno/feed/: 404 items=0
+
+https://n1info.rs/tag/viralno/feed/: 404 items=0
+
+https://www.danas.rs/tag/viralno/feed/: 200 items=2
+    20 Dec 2025 09:05 Italijanske bake sa Instagrama koje svi obožavaju: Recepti, ples i pečenje u peći na 
+    31 Aug 2023 12:14 Otkrijte sjajan trik: Da li ste znali da rende ima i drugu namenu?
+
+https://www.alo.rs/rss/zabava: 404 items=0
+
+https://www.alo.rs/rss/viralno: 404 items=0
+
+https://www.informer.rs/rss/zabava: 200 items=7
+    21 Dec 2026 10:35 Umro poznati pevač: Život mu obeležile brojne tragedije, njegov hit peva ceo svet
+    21 Dec 2026 10:23 Hari Poter ponovo zaludeo svet: Prve reakcije na seriju oduševile fanove, ali jedan d
+    21 Dec 2026 09:41 Ljubiša Ristić razrešen dužnosti v.d. direktora Ateljea 212: Evo ko je došao na njego
+    21 Dec 2026 09:10 Uhapšen Kasper: Policija upala u stan i privela bivšeg dečka poznate pevačice
+    21 Dec 2026 08:49 Umro Lens Henriksen: Zvezda filmova "Terminator" i "Osmi putnik"
+
+https://www.24sata.hr/feeds/fun.xml: 200 items=20
+    19 Dec 2026 20:59 FOTO Radila na superjahti po Mediteranu pa otkrila mračne tajne bogataša: Oženjeni? U
+    19 Dec 2026 13:23 FOTO Njoj nije hladno! Starleta Soraja objavila fotku u badiću
+    19 Dec 2026 12:31 FOTO Sjećate se srpskih kraljica silikona? Šokirale su regiju, a danas su neprepoznat
+    17 Dec 2026 11:51 FOTO Mini krpice i glazba. Ovu zgodnu Nijemicu prati više od dva mil. ljudi: 'Slatkic
+    16 Dec 2026 08:20 Pojeli su puding koji je pokojna baka napravila 1974. godine! Što je uslijedilo nisu 
+
+https://www.index.hr/rss/magazin: 200 items=150
+    21 Dec 2026 10:23 Otkazala vjenčanje nakon što joj je kuma otkrila što je mjesecima zapisivala
+    21 Dec 2026 09:53 Dron pogodio slavnog DJ-a u glavu, njegova reakcija je hit
+    21 Dec 2026 08:57 Carmen Electra (54) želi se vratiti u Spasilačku službu
+    21 Dec 2026 08:07 Isplati li se svaki dan otvarati digitalni adventski kalendar? Provjerili smo
+    21 Dec 2026 08:03 Gosti dolaze za dva sata, a ništa nije spremno. Zvuči poznato?
+
+https://www.dailydot.com/feed/: 200 items=10
+    20 Dec 2026 13:00 &#8216;Why Are You Dating This Person?’: Man’s Plan to Cut His Girlfriend’s Daughter 
+    20 Dec 2026 12:30 ‘Family Wreath’: Woman Discovers Her Mother Is Expecting a Baby With an ‘Uncomfortabl
+    20 Dec 2026 12:00 ‘The GOAT’: Bride Was Days Away From Saying ‘I Do’ When Her Maid of Honor’s Secret No
+    20 Dec 2026 11:36 ‘You’re Not His Girlfriend, You’re His…’: Woman Reveals What Boyfriend of 4 Months Ex
+    20 Dec 2026 11:30 ‘I Genuinely Love It’: Remote Worker Reveals They&#8217;ve Stopped Putting in Extra E
+
+https://www.upworthy.com/feeds/feed.rss: 200 items=10
+    20 Dec 2026 20:06 Awkward, grainy video of high school in 1989 is flooding Gen Xers with the happiest m
+    20 Dec 2026 20:06 American English includes one of the rarest sounds on Earth, but we use it all the ti
+    20 Dec 2026 20:04 Motivation expert explains how two simple words can free you from taking things so pe
+    20 Dec 2026 20:03 How embracing the &#8216;Empty Boat Theory&#8217; can help you keep anger and anxiety
+    20 Dec 2026 20:02 A professor&#8217;s students gave him 152 pages of wisdom they&#8217;d learned from h
+
+https://knowyourmeme.com/newsfeed.rss: 200 items=3
+    18 Dec 2026 16:47 10 Years Ago Today, The 'H3 Podcast' Launched, Resulting In An Insane Cheating Scanda
+    18 Dec 2026 13:57 The Guy Who Said 'Damn Daniel' Got Nothing
+    18 Dec 2026 14:59 Eight Years Ago Today, The 'Reject Modernity, Embrace Tradition' Meme Appeared Online
+
+https://www.thechive.com/feed/: 200 items=20
+    21 Dec 2026 08:22 Daily Morning Awesomeness
+    21 Dec 2026 02:30 GIFs that kept GIF-ing all damn week
+    21 Dec 2026 00:30 You Laugh, You Lose. Let&#8217;s Play!
+    20 Dec 2026 22:01 Weekend Afternoon Randomness
+    20 Dec 2026 21:00 Wholesome Christmas Moments To Get You In The Holiday Spirit!
+
+https://www.someecards.com/rss/: 403 items=0
