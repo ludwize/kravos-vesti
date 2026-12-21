@@ -1,500 +1,500 @@
-32306:11-28 20:41:39.679  5859  5944 I KravosVesti: GET https://www.telegraf.rs/rss/hi-tech -> 200 (463697 b)
-32309:11-28 20:41:39.687  5859  5957 I KravosVesti: GET https://n1info.rs/magazin/scitech/feed/ -> 200 (28024 b)
-32311:11-28 20:41:39.700  5859  5957 I KravosVesti: GET https://www.beobuild.rs/feed -> 200 (25797 b)
-32329:11-28 20:41:39.747  5859  5924 I KravosVesti: GET https://therecord.media/feed -> 200 (5087 b)
-32342:11-28 20:41:39.808  5859  5931 I KravosVesti: GET https://www.lightreading.com/rss.xml -> 200 (75786 b)
-32345:11-28 20:41:39.815  5859  5957 I KravosVesti: GET https://www.kurir.rs/rss/zdravlje -> 200 (80324 b)
-32361:11-28 20:41:39.857  5859  5944 I KravosVesti: GET https://www.danas.rs/tag/beograd/feed/ -> 200 (118043 b)
-32371:11-28 20:41:39.876  5859  5954 I KravosVesti: GET https://www.telecoms.com/rss.xml -> 200 (74906 b)
-32377:11-28 20:41:39.902  5859  5954 I KravosVesti: GET https://rss.nytimes.com/services/xml/rss/nyt/Health.xml -> 200 (41365 b)
-32380:11-28 20:41:39.912  5859  5957 W KravosVesti: GET https://www.theguardian.com/society/health/rss -> 403 Forbidden
-32383:11-28 20:41:39.915  5859  5859 W KravosVesti: feed guardianhealth failed: HTTP 403: Forbidden
-32489:11-28 20:41:39.984  5859  5903 I KravosVesti: GET https://feeds.bbci.co.uk/news/health/rss.xml -> 200 (41567 b)
-32492:11-28 20:41:39.987  5859  5944 I KravosVesti: GET https://www.sciencedaily.com/rss/health_medicine.xml -> 200 (45443 b)
-32500:11-28 20:41:40.006  5859  5957 W KravosVesti: GET https://www.newscientist.com/subject/health/feed/ -> 406 
-32504:11-28 20:41:40.008  5859  5859 W KravosVesti: feed nshealth failed: HTTP 406: 
-32585:11-28 20:41:40.122  5859  5936 I KravosVesti: GET https://n1info.rs/magazin/zdravlje/feed/ -> 200 (27554 b)
-32622:11-28 20:41:40.193  5859  5939 I KravosVesti: GET https://nova.rs/tag/beograd/feed/ -> 200 (28703 b)
-32637:11-28 20:41:40.227  5859  5946 I KravosVesti: GET https://www.rts.rs/page/magazine/sr/rss/510/nauka.html -> 200 (123020 b)
-32640:11-28 20:41:40.235  5859  5936 I KravosVesti: GET https://sajam.rs/feed/ -> 200 (81643 b)
-32643:11-28 20:41:40.245  5859  5954 I KravosVesti: GET https://feeds.npr.org/1128/rss.xml -> 200 (14451 b)
-32704:11-28 20:41:40.401  5859  5946 I KravosVesti: GET https://news.google.com/rss/search?q=Beograd+(koncert+OR+izlo%C5%BEba+OR+festival+OR+predstava+OR+sajam)+when:2d&hl=sr&gl=RS&ceid=RS:sr-Latn -> 200 (37039 b)
-32722:11-28 20:41:40.450  5859  5940 I KravosVesti: GET https://n1info.rs/tag/koncert/feed/ -> 200 (26339 b)
-32727:11-28 20:41:40.457  5859  5923 I KravosVesti: GET https://www.kurir.rs/rss/auto -> 200 (80085 b)
-32736:11-28 20:41:40.494  5859  5911 I KravosVesti: GET https://n1info.rs/tag/beograd/feed/ -> 200 (28453 b)
-32740:11-28 20:41:40.503  5859  5911 I KravosVesti: GET https://electrek.co/feed/ -> 200 (286910 b)
-32751:11-28 20:41:40.529  5859  5957 I KravosVesti: GET https://nova.rs/tag/koncert/feed/ -> 200 (27338 b)
-32774:11-28 20:41:40.557  5859  5924 I KravosVesti: GET https://nova.rs/magazin/zdravlje/feed/ -> 200 (27530 b)
-32791:11-28 20:41:40.602  5859  5923 I KravosVesti: GET https://insideevs.com/rss/news/all/ -> 200 (13478 b)
-32833:11-28 20:41:40.633  5859  5939 I KravosVesti: GET https://www.autocar.co.uk/rss -> 200 (321184 b)
-32839:11-28 20:41:40.644  5859  5936 I KravosVesti: GET https://stillinbelgrade.com/feed/ -> 200 (12028 b)
-32849:11-28 20:41:40.653  5859  5911 I KravosVesti: GET https://www.motor1.com/rss/news/all/ -> 200 (13829 b)
-32875:11-28 20:41:40.690  5859  5940 W KravosVesti: GET https://www.theguardian.com/lifeandstyle/pets/rss -> 403 Forbidden
-32877:11-28 20:41:40.692  5859  5859 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
-32977:11-28 20:41:40.810  5859  5903 I KravosVesti: GET https://www.danubeogradu.rs/feed/ -> 200 (135226 b)
-32979:11-28 20:41:40.811  5859  5946 I KravosVesti: GET https://n1info.rs/magazin/auto/feed/ -> 200 (27572 b)
-32980:11-28 20:41:40.813  5859  5939 I KravosVesti: GET https://meridiansport.rs/feed/ -> 200 (11856 b)
-33025:11-28 20:41:40.901  5859  5944 I KravosVesti: GET https://headliner.rs/feed/ -> 200 (70853 b)
-33033:11-28 20:41:40.923  5859  5924 I KravosVesti: GET https://n1info.rs/tag/ljubimci/feed/ -> 200 (27077 b)
-33108:11-28 20:41:41.004  5859  5954 I KravosVesti: GET https://www.b92.net/info/rss/automobili.xml -> 200 (16615 b)
-33129:11-28 20:41:41.023  5859  5949 W KravosVesti: GET https://www.theguardian.com/sport/rss -> 403 Forbidden
-33130:11-28 20:41:41.024  5859  5859 W KravosVesti: feed guardiansport failed: HTTP 403: Forbidden
-33155:11-28 20:41:41.055  5859  5903 I KravosVesti: GET https://feeds.bbci.co.uk/sport/rss.xml -> 200 (44489 b)
-33208:11-28 20:41:41.155  5859  5946 I KravosVesti: GET https://www.motorsport.com/rss/f1/news/ -> 200 (71216 b)
-33224:11-28 20:41:41.195  5859  5949 I KravosVesti: GET https://feeds.bbci.co.uk/news/world/europe/rss.xml -> 200 (18093 b)
-33229:11-28 20:41:41.206  5859  5923 I KravosVesti: GET https://www.b92.net/rss/sport -> 200 (16321 b)
-33235:11-28 20:41:41.221  5859  5954 W KravosVesti: GET https://www.theguardian.com/world/animals/rss -> 403 Forbidden
-33236:11-28 20:41:41.222  5859  5859 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
-33372:11-28 20:41:41.486  5859  5957 I KravosVesti: GET https://sportklub.n1info.rs/feed/ -> 200 (69512 b)
-33389:11-28 20:41:41.530  5859  5940 I KravosVesti: GET https://www.zurnal.rs/rss -> 200 (14366 b)
-33413:11-28 20:41:41.617  5859  5939 I KravosVesti: GET https://www.sportske.net/rss -> 200 (32786 b)
-33657:11-28 20:41:41.785  5859  5911 I KravosVesti: GET https://www.rts.rs/page/sport/ci/rss.html -> 200 (62551 b)
-33662:11-28 20:41:41.821  5859  5941 I KravosVesti: GET https://www.eurohoops.net/en/feed/ -> 200 (96635 b)
-33670:11-28 20:41:42.058  6264  6264 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-33674:11-28 20:41:42.074  6264  6264 I AndroidRuntime: Using default boot image
-33675:11-28 20:41:42.074  6264  6264 I AndroidRuntime: Leaving lock profiling enabled
-33758:11-28 20:41:42.282  6264  6264 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-34228:11-28 20:41:43.365  6264  6264 D AndroidRuntime: Shutting down VM
-46354:11-28 20:41:58.783  6398  6398 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-46355:11-28 20:41:58.787  6398  6398 I AndroidRuntime: Using default boot image
-46356:11-28 20:41:58.787  6398  6398 I AndroidRuntime: Leaving lock profiling enabled
-46377:11-28 20:41:58.856  6398  6398 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-46500:11-28 20:41:59.898  6398  6398 D AndroidRuntime: Shutting down VM
-47070:11-28 20:42:01.288  6448  6448 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-47071:11-28 20:42:01.293  6448  6448 I AndroidRuntime: Using default boot image
-47072:11-28 20:42:01.293  6448  6448 I AndroidRuntime: Leaving lock profiling enabled
-47123:11-28 20:42:01.481  6448  6448 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-47193:11-28 20:42:02.526  6448  6448 D AndroidRuntime: Shutting down VM
-47322:11-28 20:42:10.546   831   876 V WindowManagerShell: Transition requested: android.os.BinderProxy@e2f508c TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=0 lastActiveTime=73857 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@cf823d5} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-47338:11-28 20:42:10.617   519   537 V WindowManager: Sent Transition #8 createdAt=11-28 20:42:10.545 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=0 lastActiveTime=73857 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{236c4bc Task{6128848 #9 type=standard A=10192:net.kravos.vesti}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-47345:11-28 20:42:10.617   519   537 V WindowManager:     info={id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{236c4bc Task{6128848 #9 type=standard A=10192:net.kravos.vesti}}} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0xa953f90 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{bf57f2e token=android.os.Binder@c500da9})/@0x8030440 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-47391:11-28 20:42:10.723   519   534 D CoreBackPreview: Window{2ce53d8 u0 net.kravos.vesti/net.kravos.vesti.ui.MainActivity}: Setting back callback null
-47392:11-28 20:42:10.723   519   534 W InputManager-JNI: Input channel object '2ce53d8 net.kravos.vesti/net.kravos.vesti.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-47404:11-28 20:42:13.595  6487  6487 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-47405:11-28 20:42:13.597  6487  6487 I AndroidRuntime: Using default boot image
-47406:11-28 20:42:13.597  6487  6487 I AndroidRuntime: Leaving lock profiling enabled
-47419:11-28 20:42:13.651  6487  6487 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-47469:11-28 20:42:14.676  6487  6487 D AndroidRuntime: Shutting down VM
-47557:11-28 20:42:15.745  6513  6513 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-47558:11-28 20:42:15.747  6513  6513 I AndroidRuntime: Using default boot image
-47559:11-28 20:42:15.747  6513  6513 I AndroidRuntime: Leaving lock profiling enabled
-47572:11-28 20:42:15.800  6513  6513 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-47634:11-28 20:42:16.822  6513  6513 D AndroidRuntime: Shutting down VM
-47733:11-28 20:42:20.677   519   605 D ActivityManager: freezing 5859 net.kravos.vesti
-47734:11-28 20:42:22.714  6533  6533 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-47735:11-28 20:42:22.717  6533  6533 I AndroidRuntime: Using default boot image
-47736:11-28 20:42:22.717  6533  6533 I AndroidRuntime: Leaving lock profiling enabled
-47750:11-28 20:42:22.778  6533  6533 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-47801:11-28 20:42:23.791  6533  6533 D AndroidRuntime: Shutting down VM
-48517:11-28 20:42:30.900  6622  6622 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-48519:11-28 20:42:30.910  6622  6622 I AndroidRuntime: Using default boot image
-48520:11-28 20:42:30.910  6622  6622 I AndroidRuntime: Leaving lock profiling enabled
-48534:11-28 20:42:30.970  6622  6622 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-48600:11-28 20:42:32.001  6622  6622 D AndroidRuntime: Shutting down VM
-48714:11-28 20:42:39.056  6652  6652 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-48715:11-28 20:42:39.058  6652  6652 I AndroidRuntime: Using default boot image
-48716:11-28 20:42:39.058  6652  6652 I AndroidRuntime: Leaving lock profiling enabled
-48729:11-28 20:42:39.116  6652  6652 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-48785:11-28 20:42:40.137  6652  6652 D AndroidRuntime: Shutting down VM
-49157:11-28 20:42:48.661  6694  6694 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-49158:11-28 20:42:48.664  6694  6694 I AndroidRuntime: Using default boot image
-49159:11-28 20:42:48.664  6694  6694 I AndroidRuntime: Leaving lock profiling enabled
-49172:11-28 20:42:48.719  6694  6694 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-49292:11-28 20:42:49.740  6694  6694 D AndroidRuntime: Shutting down VM
-49403:11-28 20:42:59.237  6737  6737 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-49404:11-28 20:42:59.240  6737  6737 I AndroidRuntime: Using default boot image
-49405:11-28 20:42:59.240  6737  6737 I AndroidRuntime: Leaving lock profiling enabled
-49419:11-28 20:42:59.301  6737  6737 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-49633:11-28 20:43:00.341  6737  6737 D AndroidRuntime: Shutting down VM
-49783:11-28 20:43:20.439  6795  6795 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-49784:11-28 20:43:20.441  6795  6795 I AndroidRuntime: Using default boot image
-49785:11-28 20:43:20.441  6795  6795 I AndroidRuntime: Leaving lock profiling enabled
-49798:11-28 20:43:20.497  6795  6795 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-49851:11-28 20:43:21.522  6795  6795 D AndroidRuntime: Shutting down VM
-50049:11-28 20:43:29.523   519  1827 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.vesti (target sdk:35) -> false
-50051:11-28 20:43:29.525   519  1827 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
-50052:11-28 20:43:29.525   831   876 V WindowManagerShell: Transition requested: android.os.BinderProxy@deab902 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} topActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=1 lastActiveTime=190889 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@adb9213} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{3b12c50 net.kravos.vesti.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-50060:11-28 20:43:29.556   519  1823 D CoreBackPreview: Window{dbe3f6c u0 Splash Screen net.kravos.vesti}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@36311ca, mPriority=0, mIsAnimationCallback=false}
-50061:11-28 20:43:29.557   519   540 D ActivityManager: sync unfroze 5859 net.kravos.vesti for 1
-50081:11-28 20:43:29.589   519   537 V WindowManager: Sent Transition #9 createdAt=11-28 20:43:29.521 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} topActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=1 lastActiveTime=190889 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cc213b1 Task{c916f40 #10 type=standard A=10192:net.kravos.vesti}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{c888096 net.kravos.vesti.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-50083:11-28 20:43:29.589   519   537 V WindowManager:     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{cc213b1 Task{c916f40 #10 type=standard A=10192:net.kravos.vesti}}} m=OPEN f=NONE leash=Surface(name=Task=10)/@0xcd64f3b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-50090:11-28 20:43:29.624   519   590 D CoreBackPreview: Window{1f1004 u0 net.kravos.vesti/net.kravos.vesti.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ac41022, mPriority=0, mIsAnimationCallback=false}
-50096:11-28 20:43:30.188   519   537 I ActivityTaskManager: Displayed net.kravos.vesti/.ui.MainActivity for user 0: +667ms
-50103:11-28 20:43:30.204   519  1166 D CoreBackPreview: Window{dbe3f6c u0 Splash Screen net.kravos.vesti EXITING}: Setting back callback null
-50104:11-28 20:43:30.204   519  1166 W InputManager-JNI: Input channel object 'dbe3f6c Splash Screen net.kravos.vesti (client)' was disposed without first being removed with the input manager!
-50135:11-28 20:43:30.245   519  1813 I ImeTracker: net.kravos.vesti:fbcb32e5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-50136:11-28 20:43:30.245   519  1813 I ImeTracker: net.kravos.vesti:fbcb32e5: onCancelled at PHASE_SERVER_SHOULD_HIDE
-50139:11-28 20:43:30.252  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-50189:11-28 20:43:30.336  5859  6853 W KravosVesti: GET https://www.newscientist.com/feed/home/ -> 406 
-50190:11-28 20:43:30.336  5859  6870 W KravosVesti: GET https://www.newscientist.com/subject/health/feed/ -> 406 
-50191:11-28 20:43:30.339  5859  5859 W KravosVesti: feed newscientist failed: HTTP 406: 
-50193:11-28 20:43:30.341  5859  5859 W KravosVesti: feed nshealth failed: HTTP 406: 
-50196:11-28 20:43:30.384  5859  6849 W KravosVesti: GET https://www.theguardian.com/technology/rss -> 403 Forbidden
-50197:11-28 20:43:30.386  5859  5859 W KravosVesti: feed space failed: CLEARTEXT communication to www.space.com not permitted by network security policy
-50198:11-28 20:43:30.387  5859  5859 W KravosVesti: feed guardiantech failed: HTTP 403: Forbidden
-50210:11-28 20:43:30.417  5859  6850 W KravosVesti: GET https://www.theguardian.com/world/rss -> 403 Forbidden
-50213:11-28 20:43:30.424  5859  5859 W KravosVesti: feed guardian failed: HTTP 403: Forbidden
-50223:11-28 20:43:30.448  5859  6871 W KravosVesti: GET https://www.theguardian.com/society/health/rss -> 403 Forbidden
-50224:11-28 20:43:30.449  5859  5859 W KravosVesti: feed guardianhealth failed: HTTP 403: Forbidden
-50226:11-28 20:43:30.466  5859  6872 W KravosVesti: GET https://www.theguardian.com/lifeandstyle/pets/rss -> 403 Forbidden
-50228:11-28 20:43:30.467  5859  5859 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
-50231:11-28 20:43:30.505  5859  6852 W KravosVesti: GET https://www.theguardian.com/science/rss -> 403 Forbidden
-50234:11-28 20:43:30.507  5859  5859 W KravosVesti: feed guardiansci failed: HTTP 403: Forbidden
-50246:11-28 20:43:30.554  5859  6871 W KravosVesti: GET https://www.theguardian.com/world/animals/rss -> 403 Forbidden
-50247:11-28 20:43:30.559  5859  5859 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
-50259:11-28 20:43:30.905  5859  6870 W KravosVesti: GET https://www.theguardian.com/sport/rss -> 403 Forbidden
-50260:11-28 20:43:30.907  5859  5859 W KravosVesti: feed guardiansport failed: HTTP 403: Forbidden
-50270:11-28 20:43:36.212   831   876 V WindowManagerShell: Transition requested: android.os.BinderProxy@599d06b TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=0 lastActiveTime=190892 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@dc087c8} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-50286:11-28 20:43:36.277   519   537 V WindowManager: Sent Transition #10 createdAt=11-28 20:43:36.211 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=0 lastActiveTime=190892 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cc213b1 Task{c916f40 #10 type=standard A=10192:net.kravos.vesti}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-50298:11-28 20:43:36.280   519   537 V WindowManager:     info={id=10 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{cc213b1 Task{c916f40 #10 type=standard A=10192:net.kravos.vesti}}} m=CLOSE f=NONE leash=Surface(name=Task=10)/@0xcd64f3b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{bf57f2e token=android.os.Binder@c500da9})/@0x8030440 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-50336:11-28 20:43:36.494   519  1184 D CoreBackPreview: Window{1f1004 u0 net.kravos.vesti/net.kravos.vesti.ui.MainActivity}: Setting back callback null
-50337:11-28 20:43:36.495   519  1184 W InputManager-JNI: Input channel object '1f1004 net.kravos.vesti/net.kravos.vesti.ui.MainActivity (client)' was disposed without first being removed with the input manager!
-50342:11-28 20:43:38.252   519   990 V SplashScreenExceptionList: SplashScreen checking exception for package net.kravos.vesti (target sdk:35) -> false
-50346:11-28 20:43:38.255   831   876 V WindowManagerShell: Transition requested: android.os.BinderProxy@75ec6a4 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} topActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=1 lastActiveTime=199620 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@ab8bc0d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{90237c2 net.kravos.vesti.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-50347:11-28 20:43:38.256   519   990 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
-50350:11-28 20:43:38.270   519  1822 D CoreBackPreview: Window{9615a33 u0 Splash Screen net.kravos.vesti}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@44b2d25, mPriority=0, mIsAnimationCallback=false}
-50370:11-28 20:43:38.281   519  1166 D CoreBackPreview: Window{8cd668f u0 net.kravos.vesti/net.kravos.vesti.ui.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@633f08, mPriority=0, mIsAnimationCallback=false}
-50371:11-28 20:43:38.281   519   537 V WindowManager: Sent Transition #11 createdAt=11-28 20:43:38.251 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=net.kravos.vesti/.ui.MainActivity } baseActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} topActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} origActivity=null realActivity=ComponentInfo{net.kravos.vesti/net.kravos.vesti.ui.MainActivity} numActivities=1 lastActiveTime=199620 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{38bc0c6 net.kravos.vesti.ui.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-50373:11-28 20:43:38.281   519   537 V WindowManager:     info={id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=OPEN f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-50381:11-28 20:43:38.884   519   537 I ActivityTaskManager: Displayed net.kravos.vesti/.ui.MainActivity for user 0: +633ms
-50406:11-28 20:43:38.908   519  1823 D CoreBackPreview: Window{9615a33 u0 Splash Screen net.kravos.vesti EXITING}: Setting back callback null
-50407:11-28 20:43:38.908   519   990 W InputManager-JNI: Input channel object '9615a33 Splash Screen net.kravos.vesti (client)' was disposed without first being removed with the input manager!
-50427:11-28 20:43:38.919  5859  6850 W KravosVesti: GET https://www.newscientist.com/subject/health/feed/ -> 406 
-50429:11-28 20:43:38.924  5859  6886 W KravosVesti: GET https://www.newscientist.com/feed/home/ -> 406 
-50436:11-28 20:43:38.933   519  1802 I ImeTracker: net.kravos.vesti:4960d5df: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-50437:11-28 20:43:38.933   519  1802 I ImeTracker: net.kravos.vesti:4960d5df: onCancelled at PHASE_SERVER_SHOULD_HIDE
-50439:11-28 20:43:38.937  5859  5859 W KravosVesti: feed newscientist failed: HTTP 406: 
-50441:11-28 20:43:38.941  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-50443:11-28 20:43:38.941  5859  5859 W KravosVesti: feed nshealth failed: HTTP 406: 
-50453:11-28 20:43:38.976  5859  5859 W KravosVesti: feed space failed: CLEARTEXT communication to www.space.com not permitted by network security policy
-50454:11-28 20:43:39.007  5859  6849 W KravosVesti: GET https://www.theguardian.com/society/health/rss -> 403 Forbidden
-50456:11-28 20:43:39.008  5859  5859 W KravosVesti: feed guardianhealth failed: HTTP 403: Forbidden
-50461:11-28 20:43:39.014  5859  5859 W KravosVesti: feed guardianpets failed: Failed to connect to www.theguardian.com/[2a04:4e42:8a::367]:443
-50462:11-28 20:43:39.014  5859  5859 W KravosVesti: feed guardian failed: Failed to connect to www.theguardian.com/[2a04:4e42:8a::367]:443
-50463:11-28 20:43:39.014  5859  5859 W KravosVesti: feed guardiansci failed: Failed to connect to www.theguardian.com/[2a04:4e42:8a::367]:443
-50464:11-28 20:43:39.014  5859  5859 W KravosVesti: feed guardiantech failed: Failed to connect to www.theguardian.com/[2a04:4e42:8a::367]:443
-50466:11-28 20:43:39.057  5859  6850 W KravosVesti: GET https://www.theguardian.com/sport/rss -> 403 Forbidden
-50468:11-28 20:43:39.058  5859  5859 W KravosVesti: feed guardiansport failed: HTTP 403: Forbidden
-50473:11-28 20:43:39.590  5859  5936 W KravosVesti: GET https://www.theguardian.com/world/animals/rss -> 403 Forbidden
-50474:11-28 20:43:39.591  5859  5859 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
-50485:11-28 20:43:44.939  6944  6944 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-50486:11-28 20:43:44.942  6944  6944 I AndroidRuntime: Using default boot image
-50487:11-28 20:43:44.942  6944  6944 I AndroidRuntime: Leaving lock profiling enabled
-50500:11-28 20:43:45.000  6944  6944 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-50547:11-28 20:43:46.039  6944  6944 D AndroidRuntime: Shutting down VM
-50638:11-28 20:43:53.064  6971  6971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-50639:11-28 20:43:53.066  6971  6971 I AndroidRuntime: Using default boot image
-50640:11-28 20:43:53.066  6971  6971 I AndroidRuntime: Leaving lock profiling enabled
-50653:11-28 20:43:53.124  6971  6971 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-50710:11-28 20:43:54.154  6971  6971 D AndroidRuntime: Shutting down VM
-50813:11-28 20:44:01.169  7009  7009 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-50814:11-28 20:44:01.172  7009  7009 I AndroidRuntime: Using default boot image
-50815:11-28 20:44:01.172  7009  7009 I AndroidRuntime: Leaving lock profiling enabled
-50829:11-28 20:44:01.237  7009  7009 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-50895:11-28 20:44:02.265  7009  7009 D AndroidRuntime: Shutting down VM
-50954:11-28 20:44:03.645  5859  6870 I KravosVesti: GET https://n1info.rs/vesti/rts-izvestaj-o-ekspu-sledece-nedelje-pred-poslanicima/ -> 200 (432060 b)
-50972:11-28 20:44:19.330  7043  7043 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-50973:11-28 20:44:19.332  7043  7043 I AndroidRuntime: Using default boot image
-50974:11-28 20:44:19.332  7043  7043 I AndroidRuntime: Leaving lock profiling enabled
-50987:11-28 20:44:19.390  7043  7043 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-51037:11-28 20:44:20.413  7043  7043 D AndroidRuntime: Shutting down VM
-51167:11-28 20:44:26.330  7066  7066 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-51168:11-28 20:44:26.333  7066  7066 I AndroidRuntime: Using default boot image
-51169:11-28 20:44:26.333  7066  7066 I AndroidRuntime: Leaving lock profiling enabled
-51182:11-28 20:44:26.390  7066  7066 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-51228:11-28 20:44:27.412  7066  7066 D AndroidRuntime: Shutting down VM
-51311:11-28 20:44:28.372   519  1822 I ImeTracker: net.kravos.vesti:1b2792b5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-51312:11-28 20:44:28.372   519  1822 I ImeTracker: net.kravos.vesti:1b2792b5: onCancelled at PHASE_SERVER_SHOULD_HIDE
-51315:11-28 20:44:28.374  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-51335:11-28 20:44:33.421  7102  7102 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-51336:11-28 20:44:33.423  7102  7102 I AndroidRuntime: Using default boot image
-51337:11-28 20:44:33.423  7102  7102 I AndroidRuntime: Leaving lock profiling enabled
-51350:11-28 20:44:33.479  7102  7102 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-51396:11-28 20:44:34.498  7102  7102 D AndroidRuntime: Shutting down VM
-51479:11-28 20:44:35.416   519  1826 I ImeTracker: net.kravos.vesti:291ef312: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-51480:11-28 20:44:35.417   519  1826 I ImeTracker: net.kravos.vesti:291ef312: onCancelled at PHASE_SERVER_SHOULD_HIDE
-51483:11-28 20:44:35.419  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-51497:11-28 20:44:41.517  7127  7127 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-51498:11-28 20:44:41.519  7127  7127 I AndroidRuntime: Using default boot image
-51499:11-28 20:44:41.519  7127  7127 I AndroidRuntime: Leaving lock profiling enabled
-51512:11-28 20:44:41.579  7127  7127 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-51558:11-28 20:44:42.605  7127  7127 D AndroidRuntime: Shutting down VM
-51639:11-28 20:44:43.536   519  1826 I ImeTracker: net.kravos.vesti:7c3cd35e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-51640:11-28 20:44:43.536   519  1826 I ImeTracker: net.kravos.vesti:7c3cd35e: onCancelled at PHASE_SERVER_SHOULD_HIDE
-51643:11-28 20:44:43.537  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-51648:11-28 20:44:48.521  7150  7150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-51649:11-28 20:44:48.523  7150  7150 I AndroidRuntime: Using default boot image
-51650:11-28 20:44:48.523  7150  7150 I AndroidRuntime: Leaving lock profiling enabled
-51663:11-28 20:44:48.582  7150  7150 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-51713:11-28 20:44:49.605  7150  7150 D AndroidRuntime: Shutting down VM
-51793:11-28 20:44:50.516   519  1625 I ImeTracker: net.kravos.vesti:32f8c3cc: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-51794:11-28 20:44:50.517   519  1625 I ImeTracker: net.kravos.vesti:32f8c3cc: onCancelled at PHASE_SERVER_SHOULD_HIDE
-51797:11-28 20:44:50.519  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-51801:11-28 20:44:55.513  7172  7172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-51802:11-28 20:44:55.516  7172  7172 I AndroidRuntime: Using default boot image
-51803:11-28 20:44:55.516  7172  7172 I AndroidRuntime: Leaving lock profiling enabled
-51816:11-28 20:44:55.573  7172  7172 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-51861:11-28 20:44:56.597  7172  7172 D AndroidRuntime: Shutting down VM
-51971:11-28 20:45:06.127  7215  7215 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-51972:11-28 20:45:06.129  7215  7215 I AndroidRuntime: Using default boot image
-51973:11-28 20:45:06.129  7215  7215 I AndroidRuntime: Leaving lock profiling enabled
-51986:11-28 20:45:06.183  7215  7215 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-52035:11-28 20:45:07.203  7215  7215 D AndroidRuntime: Shutting down VM
-52165:11-28 20:45:13.099  7232  7232 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-52166:11-28 20:45:13.102  7232  7232 I AndroidRuntime: Using default boot image
-52167:11-28 20:45:13.102  7232  7232 I AndroidRuntime: Leaving lock profiling enabled
-52180:11-28 20:45:13.157  7232  7232 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-52231:11-28 20:45:14.182  7232  7232 D AndroidRuntime: Shutting down VM
-52314:11-28 20:45:21.174  7257  7257 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-52315:11-28 20:45:21.176  7257  7257 I AndroidRuntime: Using default boot image
-52316:11-28 20:45:21.176  7257  7257 I AndroidRuntime: Leaving lock profiling enabled
-52329:11-28 20:45:21.230  7257  7257 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-52375:11-28 20:45:22.251  7257  7257 D AndroidRuntime: Shutting down VM
-52492:11-28 20:45:31.685  7299  7299 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-52493:11-28 20:45:31.687  7299  7299 I AndroidRuntime: Using default boot image
-52494:11-28 20:45:31.687  7299  7299 I AndroidRuntime: Leaving lock profiling enabled
-52507:11-28 20:45:31.742  7299  7299 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-52554:11-28 20:45:32.763  7299  7299 D AndroidRuntime: Shutting down VM
-52705:11-28 20:45:43.189  7336  7336 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-52706:11-28 20:45:43.191  7336  7336 I AndroidRuntime: Using default boot image
-52707:11-28 20:45:43.191  7336  7336 I AndroidRuntime: Leaving lock profiling enabled
-52720:11-28 20:45:43.250  7336  7336 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-52777:11-28 20:45:44.268  7336  7336 D AndroidRuntime: Shutting down VM
-53022:11-28 20:45:45.556   519   537 V WindowManager:     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{542f470 Task{a38274f #12 type=standard A=10150:com.android.chrome}}} m=OPEN f=NONE leash=Surface(name=Task=12)/@0xdd355ed sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-54583:11-28 20:46:01.811   519   537 V WindowManager:     info={id=13 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=TO_FRONT f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{542f470 Task{a38274f #12 type=standard A=10150:com.android.chrome}}} m=CLOSE f=NONE leash=Surface(name=Task=12)/@0xdd355ed sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-54604:11-28 20:46:01.822   519   533 I ImeTracker: net.kravos.vesti:f9d11747: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-54605:11-28 20:46:01.822   519   533 I ImeTracker: net.kravos.vesti:f9d11747: onCancelled at PHASE_SERVER_SHOULD_HIDE
-54610:11-28 20:46:01.823  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-54626:11-28 20:46:05.889  7614  7614 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54627:11-28 20:46:05.893  7614  7614 I AndroidRuntime: Using default boot image
-54628:11-28 20:46:05.893  7614  7614 I AndroidRuntime: Leaving lock profiling enabled
-54641:11-28 20:46:05.991  7614  7614 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54689:11-28 20:46:07.014  7614  7614 D AndroidRuntime: Shutting down VM
-54777:11-28 20:46:14.006  7634  7634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54778:11-28 20:46:14.008  7634  7634 I AndroidRuntime: Using default boot image
-54779:11-28 20:46:14.008  7634  7634 I AndroidRuntime: Leaving lock profiling enabled
-54792:11-28 20:46:14.066  7634  7634 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-54841:11-28 20:46:15.089  7634  7634 D AndroidRuntime: Shutting down VM
-54946:11-28 20:46:34.638  7679  7679 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-54947:11-28 20:46:34.640  7679  7679 I AndroidRuntime: Using default boot image
-54948:11-28 20:46:34.640  7679  7679 I AndroidRuntime: Leaving lock profiling enabled
-54961:11-28 20:46:34.695  7679  7679 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-55007:11-28 20:46:35.717  7679  7679 D AndroidRuntime: Shutting down VM
-55126:11-28 20:46:36.628   519   537 V WindowManager:     info={id=14 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{bf57f2e token=android.os.Binder@c500da9})/@0x8030440 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-57217:11-28 20:46:45.247  7834  7834 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-57218:11-28 20:46:45.249  7834  7834 I AndroidRuntime: Using default boot image
-57219:11-28 20:46:45.249  7834  7834 I AndroidRuntime: Leaving lock profiling enabled
-57232:11-28 20:46:45.304  7834  7834 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-57473:11-28 20:46:46.333  7834  7834 D AndroidRuntime: Shutting down VM
-57652:11-28 20:46:47.243   519   537 V WindowManager:     info={id=15 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{bf57f2e token=android.os.Binder@c500da9})/@0x8030440 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-57777:11-28 20:46:52.244  7964  7964 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-57778:11-28 20:46:52.246  7964  7964 I AndroidRuntime: Using default boot image
-57779:11-28 20:46:52.246  7964  7964 I AndroidRuntime: Leaving lock profiling enabled
-57792:11-28 20:46:52.302  7964  7964 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-57903:11-28 20:46:53.337  7964  7964 D AndroidRuntime: Shutting down VM
-57920:11-28 20:46:54.270   519  1166 I ImeTracker: net.kravos.vesti:63dfc925: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-57921:11-28 20:46:54.270   519  1166 I ImeTracker: net.kravos.vesti:63dfc925: onCancelled at PHASE_SERVER_SHOULD_HIDE
-57924:11-28 20:46:54.271  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-57934:11-28 20:46:59.354  7991  7991 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-57935:11-28 20:46:59.356  7991  7991 I AndroidRuntime: Using default boot image
-57936:11-28 20:46:59.356  7991  7991 I AndroidRuntime: Leaving lock profiling enabled
-57949:11-28 20:46:59.411  7991  7991 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58012:11-28 20:47:00.431  7991  7991 D AndroidRuntime: Shutting down VM
-58086:11-28 20:47:01.367   519  1166 I ImeTracker: net.kravos.vesti:dce1af0c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-58087:11-28 20:47:01.367   519  1166 I ImeTracker: net.kravos.vesti:dce1af0c: onCancelled at PHASE_SERVER_SHOULD_HIDE
-58090:11-28 20:47:01.370  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-58101:11-28 20:47:07.439  8017  8017 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58102:11-28 20:47:07.441  8017  8017 I AndroidRuntime: Using default boot image
-58103:11-28 20:47:07.441  8017  8017 I AndroidRuntime: Leaving lock profiling enabled
-58116:11-28 20:47:07.494  8017  8017 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58173:11-28 20:47:08.516  8017  8017 D AndroidRuntime: Shutting down VM
-58253:11-28 20:47:25.556  8051  8051 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58254:11-28 20:47:25.558  8051  8051 I AndroidRuntime: Using default boot image
-58255:11-28 20:47:25.558  8051  8051 I AndroidRuntime: Leaving lock profiling enabled
-58268:11-28 20:47:25.612  8051  8051 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58315:11-28 20:47:26.633  8051  8051 D AndroidRuntime: Shutting down VM
-58479:11-28 20:47:27.555   519   537 V WindowManager:     info={id=16 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{bf57f2e token=android.os.Binder@c500da9})/@0x8030440 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-58534:11-28 20:47:33.629  8083  8083 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58535:11-28 20:47:33.631  8083  8083 I AndroidRuntime: Using default boot image
-58536:11-28 20:47:33.632  8083  8083 I AndroidRuntime: Leaving lock profiling enabled
-58549:11-28 20:47:33.685  8083  8083 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58594:11-28 20:47:34.705  8083  8083 D AndroidRuntime: Shutting down VM
-58708:11-28 20:47:42.711  8114  8114 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58709:11-28 20:47:42.714  8114  8114 I AndroidRuntime: Using default boot image
-58710:11-28 20:47:42.714  8114  8114 I AndroidRuntime: Leaving lock profiling enabled
-58723:11-28 20:47:42.773  8114  8114 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58768:11-28 20:47:43.791  8114  8114 D AndroidRuntime: Shutting down VM
-58851:11-28 20:47:44.703   519  1813 I ImeTracker: net.kravos.vesti:828018e9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-58852:11-28 20:47:44.703   519  1813 I ImeTracker: net.kravos.vesti:828018e9: onCancelled at PHASE_SERVER_SHOULD_HIDE
-58855:11-28 20:47:44.705  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-58871:11-28 20:47:49.818   519  1856 I ImeTracker: net.kravos.vesti:da74b688: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-58872:11-28 20:47:49.818   519  1856 I ImeTracker: net.kravos.vesti:da74b688: onCancelled at PHASE_SERVER_SHOULD_HIDE
-58875:11-28 20:47:49.819  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-58879:11-28 20:47:50.810  8146  8146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-58880:11-28 20:47:50.812  8146  8146 I AndroidRuntime: Using default boot image
-58881:11-28 20:47:50.812  8146  8146 I AndroidRuntime: Leaving lock profiling enabled
-58894:11-28 20:47:50.868  8146  8146 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-58940:11-28 20:47:51.893  8146  8146 D AndroidRuntime: Shutting down VM
-59055:11-28 20:48:08.921  8182  8182 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-59056:11-28 20:48:08.923  8182  8182 I AndroidRuntime: Using default boot image
-59057:11-28 20:48:08.923  8182  8182 I AndroidRuntime: Leaving lock profiling enabled
-59070:11-28 20:48:08.981  8182  8182 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-59119:11-28 20:48:10.001  8182  8182 D AndroidRuntime: Shutting down VM
-59263:11-28 20:48:18.005  8211  8211 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-59264:11-28 20:48:18.007  8211  8211 I AndroidRuntime: Using default boot image
-59265:11-28 20:48:18.007  8211  8211 I AndroidRuntime: Leaving lock profiling enabled
-59278:11-28 20:48:18.061  8211  8211 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-59337:11-28 20:48:19.083  8211  8211 D AndroidRuntime: Shutting down VM
-59435:11-28 20:48:19.993   519   537 V WindowManager:     info={id=17 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{bf57f2e token=android.os.Binder@c500da9})/@0x8030440 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-59473:11-28 20:48:25.001  8238  8238 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-59474:11-28 20:48:25.003  8238  8238 I AndroidRuntime: Using default boot image
-59475:11-28 20:48:25.003  8238  8238 I AndroidRuntime: Leaving lock profiling enabled
-59488:11-28 20:48:25.058  8238  8238 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-59542:11-28 20:48:26.078  8238  8238 D AndroidRuntime: Shutting down VM
-59631:11-28 20:48:34.086  8266  8266 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-59632:11-28 20:48:34.088  8266  8266 I AndroidRuntime: Using default boot image
-59633:11-28 20:48:34.088  8266  8266 I AndroidRuntime: Leaving lock profiling enabled
-59646:11-28 20:48:34.143  8266  8266 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-59700:11-28 20:48:35.162  8266  8266 D AndroidRuntime: Shutting down VM
-59775:11-28 20:48:36.070   519  1166 I ImeTracker: net.kravos.vesti:c9c636b1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-59776:11-28 20:48:36.070   519  1166 I ImeTracker: net.kravos.vesti:c9c636b1: onCancelled at PHASE_SERVER_SHOULD_HIDE
-59779:11-28 20:48:36.071  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-59790:11-28 20:48:40.401  5859  8303 I KravosVesti: GET https://vreme.com/feed/ -> 200 (120540 b)
-59800:11-28 20:48:40.404  5859  8300 I KravosVesti: GET https://radar.nova.rs/feed/ -> 200 (98984 b)
-59814:11-28 20:48:40.409  5859  8303 I KravosVesti: GET https://balkaninsight.com/feed/ -> 200 (159681 b)
-59835:11-28 20:48:40.533  5859  8301 I KravosVesti: GET https://insajder.net/feed -> 200 (113421 b)
-59839:11-28 20:48:40.754  5859  8304 I KravosVesti: GET https://www.cins.rs/feed/ -> 200 (13367 b)
-59843:11-28 20:48:40.784  5859  8305 I KravosVesti: GET https://www.krik.rs/feed/ -> 200 (13455 b)
-59847:11-28 20:48:40.825  5859  8319 I KravosVesti: GET https://news.google.com/rss/search?q=when:1d+site:reuters.com&hl=en-US&gl=US&ceid=US:en -> 200 (123258 b)
-59848:11-28 20:48:40.827  5859  8304 I KravosVesti: GET https://www.politico.eu/feed/ -> 200 (123899 b)
-59854:11-28 20:48:40.833  5859  7704 I KravosVesti: GET https://www.danas.rs/feed/ -> 200 (109022 b)
-59862:11-28 20:48:40.877  5859  8314 I KravosVesti: GET https://feeds.bbci.co.uk/news/world/rss.xml -> 200 (20575 b)
-59869:11-28 20:48:40.885  5859  8306 I KravosVesti: GET https://news.google.com/rss/search?q=when:1d+site:apnews.com&hl=en-US&gl=US&ceid=US:en -> 200 (108403 b)
-59877:11-28 20:48:40.933  5859  8305 W KravosVesti: GET https://www.theguardian.com/world/rss -> 403 Forbidden
-59881:11-28 20:48:40.935  5859  5859 W KravosVesti: feed guardian failed: HTTP 403: Forbidden
-59887:11-28 20:48:40.969  5859  8304 I KravosVesti: GET https://www.euronews.com/rss?level=theme&name=news -> 200 (32572 b)
-59888:11-28 20:48:40.970  5859  8314 I KravosVesti: GET https://benchmark.rs/feed/ -> 200 (14182 b)
-59892:11-28 20:48:41.001  5859  8303 I KravosVesti: GET https://www.aljazeera.com/xml/rss/all.xml -> 200 (17220 b)
-59893:11-28 20:48:41.002  5859  8300 I KravosVesti: GET https://startit.rs/feed/ -> 200 (36696 b)
-59897:11-28 20:48:41.045  5859  8299 I KravosVesti: GET https://nova.rs/feed/ -> 200 (66915 b)
-59898:11-28 20:48:41.053  5859  8303 I KravosVesti: GET https://feeds.arstechnica.com/arstechnica/index -> 200 (75814 b)
-59909:11-28 20:48:41.091  5859  5936 I KravosVesti: GET https://n1info.rs/feed/ -> 200 (67737 b)
-59915:11-28 20:48:41.145  5859  8302 I KravosVesti: GET https://www.istinomer.rs/feed/ -> 200 (13313 b)
-59937:11-28 20:48:41.199   519  1856 I ImeTracker: net.kravos.vesti:b1b51f79: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-59938:11-28 20:48:41.200   519  1856 I ImeTracker: net.kravos.vesti:b1b51f79: onCancelled at PHASE_SERVER_SHOULD_HIDE
-59941:11-28 20:48:41.203  1483  1483 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
-59943:11-28 20:48:41.203  5859  8299 I KravosVesti: GET https://www.theverge.com/rss/index.xml -> 200 (190317 b)
-59945:11-28 20:48:41.222  5859  8299 I KravosVesti: GET https://feeds.bbci.co.uk/news/technology/rss.xml -> 200 (15251 b)
-59950:11-28 20:48:41.241  5859  8305 I KravosVesti: GET https://www.technologyreview.com/feed/ -> 200 (117963 b)
-59954:11-28 20:48:41.263  5859  8304 W KravosVesti: GET https://www.theguardian.com/technology/rss -> 403 Forbidden
-59955:11-28 20:48:41.264  5859  5859 W KravosVesti: feed guardiantech failed: HTTP 403: Forbidden
-59959:11-28 20:48:41.288  5859  8303 I KravosVesti: GET https://www.wired.com/feed/rss -> 200 (45522 b)
-59986:11-28 20:48:41.374  5859  8301 I KravosVesti: GET https://rss.dw.com/xml/rss-en-world -> 200 (8031 b)
-59987:11-28 20:48:41.378  5859  8305 I KravosVesti: GET https://www.sciencedaily.com/rss/top/science.xml -> 200 (45248 b)
-59991:11-28 20:48:41.391  5859  8303 I KravosVesti: GET https://www.quantamagazine.org/feed/ -> 200 (11227 b)
-59993:11-28 20:48:41.410  5859  8319 I KravosVesti: GET https://www.telegraf.rs/rss/hi-tech -> 200 (463697 b)
-60002:11-28 20:48:41.430  5859  8384 W KravosVesti: GET https://www.theguardian.com/science/rss -> 403 Forbidden
-60003:11-28 20:48:41.431  5859  5859 W KravosVesti: feed guardiansci failed: HTTP 403: Forbidden
-60007:11-28 20:48:41.439  5859  8300 I KravosVesti: GET https://www.scientificamerican.com/platform/syndication/rss/ -> 200 (28447 b)
-60016:11-28 20:48:41.495  5859  5936 W KravosVesti: GET https://www.newscientist.com/feed/home/ -> 406 
-60017:11-28 20:48:41.496  5859  5859 W KravosVesti: feed newscientist failed: HTTP 406: 
-60031:11-28 20:48:41.531  5859  8306 I KravosVesti: GET https://n1info.rs/magazin/scitech/feed/ -> 200 (28024 b)
-60032:11-28 20:48:41.532  5859  8305 I KravosVesti: GET https://www.bleepingcomputer.com/feed/ -> 200 (12833 b)
-60041:11-28 20:48:41.542  5859  5859 W KravosVesti: feed space failed: CLEARTEXT communication to www.space.com not permitted by network security policy
-60045:11-28 20:48:41.561  5859  8299 I KravosVesti: GET https://feeds.bbci.co.uk/news/science_and_environment/rss.xml -> 200 (30977 b)
-60056:11-28 20:48:41.641  5859  5936 I KravosVesti: GET https://therecord.media/feed -> 200 (5087 b)
-60057:11-28 20:48:41.680  5859  8301 I KravosVesti: GET https://krebsonsecurity.com/feed/ -> 200 (125214 b)
-60069:11-28 20:48:41.804  5859  8303 I KravosVesti: GET https://www.lightreading.com/rss.xml -> 200 (75786 b)
-60078:11-28 20:48:41.892  5859  8300 I KravosVesti: GET https://www.telecoms.com/rss.xml -> 200 (74906 b)
-60079:11-28 20:48:41.894  5859  8303 I KravosVesti: GET https://www.beobuild.rs/feed -> 200 (25797 b)
-60080:11-28 20:48:41.989  5859  8319 I KravosVesti: GET https://n1info.rs/tag/beograd/feed/ -> 200 (28453 b)
-60081:11-28 20:48:42.115  5859  8305 I KravosVesti: GET https://nova.rs/tag/beograd/feed/ -> 200 (28703 b)
-60084:11-28 20:48:42.186  5859  7704 I KravosVesti: GET https://www.b92.net/info/rss/tehnopolis.xml -> 200 (271 b)
-60085:11-28 20:48:42.190  8412  8412 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60086:11-28 20:48:42.192  8412  8412 I AndroidRuntime: Using default boot image
-60087:11-28 20:48:42.192  8412  8412 I AndroidRuntime: Leaving lock profiling enabled
-60090:11-28 20:48:42.230  5859  8319 I KravosVesti: GET https://feeds.bbci.co.uk/news/health/rss.xml -> 200 (41567 b)
-60099:11-28 20:48:42.254  5859  8299 I KravosVesti: GET https://n1info.rs/magazin/zdravlje/feed/ -> 200 (27554 b)
-60111:11-28 20:48:42.266  8412  8412 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60133:11-28 20:48:42.275  5859  8319 W KravosVesti: GET https://www.theguardian.com/society/health/rss -> 403 Forbidden
-60152:11-28 20:48:42.283  5859  5859 W KravosVesti: feed guardianhealth failed: HTTP 403: Forbidden
-60153:11-28 20:48:42.284  5859  8306 I KravosVesti: GET https://www.kurir.rs/rss/vesti/beograd -> 200 (78664 b)
-60156:11-28 20:48:42.288  5859  8300 I KravosVesti: GET https://feeds.npr.org/1128/rss.xml -> 200 (14451 b)
-60157:11-28 20:48:42.289  5859  8300 I KravosVesti: GET https://www.sciencedaily.com/rss/health_medicine.xml -> 200 (45443 b)
-60167:11-28 20:48:42.326  5859  7704 I KravosVesti: GET https://rss.nytimes.com/services/xml/rss/nyt/Health.xml -> 200 (41365 b)
-60168:11-28 20:48:42.334  5859  8299 I KravosVesti: GET https://headliner.rs/feed/ -> 200 (70853 b)
-60172:11-28 20:48:42.373  5859  8305 W KravosVesti: GET https://www.newscientist.com/subject/health/feed/ -> 406 
-60173:11-28 20:48:42.373  5859  5859 W KravosVesti: feed nshealth failed: HTTP 406: 
-60174:11-28 20:48:42.401  5859  8303 I KravosVesti: GET https://www.kurir.rs/rss/zdravlje -> 200 (80324 b)
-60175:11-28 20:48:42.405  5859  8303 I KravosVesti: GET https://sajam.rs/feed/ -> 200 (81643 b)
-60181:11-28 20:48:42.479  5859  8304 I KravosVesti: GET https://www.danas.rs/tag/beograd/feed/ -> 200 (118043 b)
-60190:11-28 20:48:42.550  5859  8314 I KravosVesti: GET https://www.rts.rs/page/magazine/sr/rss/510/nauka.html -> 200 (123020 b)
-60191:11-28 20:48:42.573  5859  8384 I KravosVesti: GET https://www.blic.rs/rss/Vesti/Beograd -> 200 (96202 b)
-60192:11-28 20:48:42.612  5859  5936 I KravosVesti: GET https://nova.rs/magazin/zdravlje/feed/ -> 200 (27530 b)
-60193:11-28 20:48:42.621  5859  8301 I KravosVesti: GET https://n1info.rs/tag/koncert/feed/ -> 200 (26339 b)
-60199:11-28 20:48:42.667  5859  8319 I KravosVesti: GET https://nova.rs/tag/koncert/feed/ -> 200 (27338 b)
-60214:11-28 20:48:42.822  5859  8301 I KravosVesti: GET https://insideevs.com/rss/news/all/ -> 200 (13478 b)
-60218:11-28 20:48:42.865  5859  8299 I KravosVesti: GET https://news.google.com/rss/search?q=Beograd+(koncert+OR+izlo%C5%BEba+OR+festival+OR+predstava+OR+sajam)+when:2d&hl=sr&gl=RS&ceid=RS:sr-Latn -> 200 (35865 b)
-60229:11-28 20:48:42.948  5859  7704 I KravosVesti: GET https://n1info.rs/magazin/auto/feed/ -> 200 (27572 b)
-60230:11-28 20:48:42.967  5859  8304 I KravosVesti: GET https://www.motor1.com/rss/news/all/ -> 200 (13829 b)
-60242:11-28 20:48:43.011  5859  8302 W KravosVesti: GET https://www.theguardian.com/lifeandstyle/pets/rss -> 403 Forbidden
-60245:11-28 20:48:43.014  5859  5859 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
-60247:11-28 20:48:43.021  5859  8319 I KravosVesti: GET https://www.autocar.co.uk/rss -> 200 (321184 b)
-60256:11-28 20:48:43.036  5859  8305 I KravosVesti: GET https://stillinbelgrade.com/feed/ -> 200 (12028 b)
-60277:11-28 20:48:43.097  5859  8306 I KravosVesti: GET https://www.b92.net/info/rss/automobili.xml -> 200 (16615 b)
-60281:11-28 20:48:43.116  5859  8300 I KravosVesti: GET https://www.danubeogradu.rs/feed/ -> 200 (135226 b)
-60285:11-28 20:48:43.130  5859  8314 I KravosVesti: GET https://www.kurir.rs/rss/auto -> 200 (80085 b)
-60299:11-28 20:48:43.217  5859  7704 I KravosVesti: GET https://n1info.rs/tag/ljubimci/feed/ -> 200 (27077 b)
-60380:11-28 20:48:43.298  8412  8412 D AndroidRuntime: Shutting down VM
-60394:11-28 20:48:43.312  5859  7704 I KravosVesti: GET https://feeds.bbci.co.uk/sport/rss.xml -> 200 (45294 b)
-60402:11-28 20:48:43.354  5859  8302 W KravosVesti: GET https://www.theguardian.com/sport/rss -> 403 Forbidden
-60403:11-28 20:48:43.355  5859  5859 W KravosVesti: feed guardiansport failed: HTTP 403: Forbidden
-60412:11-28 20:48:43.535  5859  8319 I KravosVesti: GET https://www.b92.net/rss/sport -> 200 (16321 b)
-60418:11-28 20:48:43.565  5859  8305 I KravosVesti: GET https://www.eurohoops.net/en/feed/ -> 200 (96635 b)
-60421:11-28 20:48:43.641  5859  8304 I KravosVesti: GET https://www.zurnal.rs/rss -> 200 (14369 b)
-60429:11-28 20:48:43.683  5859  8319 W KravosVesti: GET https://www.theguardian.com/world/animals/rss -> 403 Forbidden
-60430:11-28 20:48:43.684  5859  5859 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
-60431:11-28 20:48:43.723  5859  7704 I KravosVesti: GET https://www.motorsport.com/rss/f1/news/ -> 200 (71216 b)
-60436:11-28 20:48:43.841  5859  8301 I KravosVesti: GET https://sportklub.n1info.rs/feed/ -> 200 (69512 b)
-60437:11-28 20:48:43.851  5859  8305 I KravosVesti: GET https://feeds.bbci.co.uk/news/world/europe/rss.xml -> 200 (18093 b)
-60438:11-28 20:48:43.913  5859  8299 I KravosVesti: GET https://meridiansport.rs/feed/ -> 200 (11856 b)
-60439:11-28 20:48:44.013  5859  5936 I KravosVesti: GET https://www.rts.rs/page/sport/ci/rss.html -> 200 (62551 b)
-60440:11-28 20:48:44.018  5859  8306 I KravosVesti: GET https://www.sportske.net/rss -> 200 (32760 b)
-60443:11-28 20:48:44.225  5859  8384 I KravosVesti: GET https://electrek.co/feed/ -> 200 (286910 b)
-60456:11-28 20:48:50.325  8506  8506 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60457:11-28 20:48:50.328  8506  8506 I AndroidRuntime: Using default boot image
-60458:11-28 20:48:50.328  8506  8506 I AndroidRuntime: Leaving lock profiling enabled
-60473:11-28 20:48:50.397  8506  8506 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60517:11-28 20:48:51.410  8506  8506 D AndroidRuntime: Shutting down VM
-60613:11-28 20:49:04.425  8541  8541 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60614:11-28 20:49:04.428  8541  8541 I AndroidRuntime: Using default boot image
-60615:11-28 20:49:04.428  8541  8541 I AndroidRuntime: Leaving lock profiling enabled
-60628:11-28 20:49:04.482  8541  8541 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60673:11-28 20:49:05.505  8541  8541 D AndroidRuntime: Shutting down VM
-60824:11-28 20:49:06.407   519   537 V WindowManager:     info={id=18 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e5b393e Task{20a94a2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x9084907 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fa676a1 Task{dcc7184 #11 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=11)/@0xb61aefa sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{bf57f2e token=android.os.Binder@c500da9})/@0x8030440 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
-60879:11-28 20:49:11.415  8568  8568 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-60880:11-28 20:49:11.417  8568  8568 I AndroidRuntime: Using default boot image
-60881:11-28 20:49:11.417  8568  8568 I AndroidRuntime: Leaving lock profiling enabled
-60894:11-28 20:49:11.474  8568  8568 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-60950:11-28 20:49:12.501  8568  8568 D AndroidRuntime: Shutting down VM
-61023:11-28 20:49:19.515  8594  8594 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61024:11-28 20:49:19.518  8594  8594 I AndroidRuntime: Using default boot image
-61025:11-28 20:49:19.518  8594  8594 I AndroidRuntime: Leaving lock profiling enabled
-61038:11-28 20:49:19.570  8594  8594 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61084:11-28 20:49:20.585  8594  8594 D AndroidRuntime: Shutting down VM
-61201:11-28 20:49:36.620  8653  8653 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61202:11-28 20:49:36.622  8653  8653 I AndroidRuntime: Using default boot image
-61203:11-28 20:49:36.622  8653  8653 I AndroidRuntime: Leaving lock profiling enabled
-61216:11-28 20:49:36.681  8653  8653 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61274:11-28 20:49:37.701  8653  8653 D AndroidRuntime: Shutting down VM
-61418:11-28 20:49:48.269  8698  8698 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61419:11-28 20:49:48.271  8698  8698 I AndroidRuntime: Using default boot image
-61420:11-28 20:49:48.271  8698  8698 I AndroidRuntime: Leaving lock profiling enabled
-61433:11-28 20:49:48.327  8698  8698 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61478:11-28 20:49:49.347  8698  8698 D AndroidRuntime: Shutting down VM
-61571:11-28 20:49:59.787  8728  8728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
-61572:11-28 20:49:59.789  8728  8728 I AndroidRuntime: Using default boot image
-61573:11-28 20:49:59.789  8728  8728 I AndroidRuntime: Leaving lock profiling enabled
-61586:11-28 20:49:59.846  8728  8728 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-61639:11-28 20:50:00.863  8728  8728 D AndroidRuntime: Shutting down VM
-61781:11-28 20:50:02.576  5859  8306 I KravosVesti: GET https://www.danas.rs/vesti/drustvo/otac-vladimira-mandica-tvrdi-da-njegov-sin-nije-u-bekstvu-u-beogradu-je-samo-je-iskljucio-telefon/ -> 200 (275268 b)
+23644:12-21 09:57:33.028  5104  5201 I KravosVesti: GET https://www.sciencedaily.com/rss/top/science.xml -> 200 (43541 b)
+23691:12-21 09:57:33.107  5104  5165 W KravosVesti: GET https://www.newscientist.com/feed/home/ -> 406 
+23692:12-21 09:57:33.108  5104  5104 W KravosVesti: feed newscientist failed: HTTP 406: 
+23706:12-21 09:57:33.125  5104  5201 I KravosVesti: GET https://feeds.bbci.co.uk/news/science_and_environment/rss.xml -> 200 (30843 b)
+23733:12-21 09:57:33.138  5104  5207 I KravosVesti: GET https://www.scientificamerican.com/platform/syndication/rss/ -> 200 (28152 b)
+23737:12-21 09:57:33.146  5104  5173 W KravosVesti: GET https://www.theguardian.com/science/rss -> 403 Forbidden
+23738:12-21 09:57:33.147  5104  5104 W KravosVesti: feed guardiansci failed: HTTP 403: Forbidden
+23759:12-21 09:57:33.159  5104  5197 I KravosVesti: GET https://www.quantamagazine.org/feed/ -> 200 (11133 b)
+23823:12-21 09:57:33.266  5104  5195 I KravosVesti: GET https://www.b92.net/info/rss/tehnopolis.xml -> 200 (16651 b)
+23828:12-21 09:57:33.274  5104  5104 W KravosVesti: feed space failed: CLEARTEXT communication to www.space.com not permitted by network security policy
+23833:12-21 09:57:33.281  5104  5201 I KravosVesti: GET https://krebsonsecurity.com/feed/ -> 200 (131615 b)
+23849:12-21 09:57:33.295  5104  5201 I KravosVesti: GET https://www.blic.rs/rss/Vesti/Beograd -> 200 (101370 b)
+23860:12-21 09:57:33.327  5104  5201 I KravosVesti: GET https://www.kurir.rs/rss/vesti/beograd -> 200 (80496 b)
+23933:12-21 09:57:33.368  5104  5207 I KravosVesti: GET https://therecord.media/feed -> 200 (5367 b)
+24006:12-21 09:57:33.439  5104  5197 I KravosVesti: GET https://www.bleepingcomputer.com/feed/ -> 200 (12852 b)
+24088:12-21 09:57:33.563  5104  5169 I KravosVesti: GET https://www.theverge.com/rss/index.xml -> 200 (135391 b)
+24089:12-21 09:57:33.569  5104  5164 I KravosVesti: GET https://www.rts.rs/page/magazine/sr/rss/510/nauka.html -> 200 (128752 b)
+24096:12-21 09:57:33.586  5104  5201 I KravosVesti: GET https://www.beobuild.rs/feed -> 200 (25355 b)
+24183:12-21 09:57:33.705  5104  5207 I KravosVesti: GET https://www.danas.rs/tag/beograd/feed/ -> 200 (117221 b)
+24184:12-21 09:57:33.712  5104  5173 I KravosVesti: GET https://www.kurir.rs/rss/zdravlje -> 200 (81180 b)
+24199:12-21 09:57:33.820  5104  5165 I KravosVesti: GET https://n1info.rs/tag/beograd/feed/ -> 200 (29975 b)
+24205:12-21 09:57:33.842  5104  5159 I KravosVesti: GET https://www.telecoms.com/rss.xml -> 200 (74868 b)
+24207:12-21 09:57:33.851  5104  5165 I KravosVesti: GET https://rss.nytimes.com/services/xml/rss/nyt/Health.xml -> 200 (43104 b)
+24209:12-21 09:57:33.863  5104  5162 I KravosVesti: GET https://feeds.npr.org/1128/rss.xml -> 200 (13569 b)
+24219:12-21 09:57:33.895  5104  5203 I KravosVesti: GET https://www.lightreading.com/rss.xml -> 200 (75053 b)
+24220:12-21 09:57:33.895  5104  5201 I KravosVesti: GET https://nova.rs/magazin/zdravlje/feed/ -> 200 (28183 b)
+24222:12-21 09:57:33.904  5104  5197 I KravosVesti: GET https://www.sciencedaily.com/rss/health_medicine.xml -> 200 (43382 b)
+24226:12-21 09:57:33.912  5104  5207 W KravosVesti: GET https://www.theguardian.com/society/health/rss -> 403 Forbidden
+24227:12-21 09:57:33.913  5104  5104 W KravosVesti: feed guardianhealth failed: HTTP 403: Forbidden
+24245:12-21 09:57:33.958  5104  5169 I KravosVesti: GET https://n1info.rs/magazin/zdravlje/feed/ -> 200 (27297 b)
+24246:12-21 09:57:33.968  5104  5164 I KravosVesti: GET https://feeds.bbci.co.uk/news/health/rss.xml -> 200 (41167 b)
+24247:12-21 09:57:33.983  5104  5162 I KravosVesti: GET https://sajam.rs/feed/ -> 200 (64845 b)
+24253:12-21 09:57:34.010  5104  5159 W KravosVesti: GET https://www.newscientist.com/subject/health/feed/ -> 406 
+24254:12-21 09:57:34.015  5104  5104 W KravosVesti: feed nshealth failed: HTTP 406: 
+24282:12-21 09:57:34.154  5438  5438 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+24284:12-21 09:57:34.161  5104  5195 I KravosVesti: GET https://nova.rs/tag/beograd/feed/ -> 200 (27945 b)
+24285:12-21 09:57:34.177  5438  5438 I AndroidRuntime: Using default boot image
+24286:12-21 09:57:34.177  5438  5438 I AndroidRuntime: Leaving lock profiling enabled
+24299:12-21 09:57:34.204  5104  5159 I KravosVesti: GET https://news.google.com/rss/search?q=Beograd+(koncert+OR+izlo%C5%BEba+OR+festival+OR+predstava+OR+sajam)+when:2d&hl=sr&gl=RS&ceid=RS:sr-Latn -> 200 (72883 b)
+24308:12-21 09:57:34.215  5104  5195 I KravosVesti: GET https://www.kurir.rs/rss/auto -> 200 (79882 b)
+24328:12-21 09:57:34.246  5104  5201 I KravosVesti: GET https://n1info.rs/tag/koncert/feed/ -> 200 (28095 b)
+24338:12-21 09:57:34.256  5104  5165 I KravosVesti: GET https://headliner.rs/feed/ -> 200 (56614 b)
+24348:12-21 09:57:34.270  5104  5201 I KravosVesti: GET https://electrek.co/feed/ -> 200 (273537 b)
+24386:12-21 09:57:34.324  5104  5207 I KravosVesti: GET https://stillinbelgrade.com/feed/ -> 200 (12516 b)
+24401:12-21 09:57:34.416  5104  5165 I KravosVesti: GET https://insideevs.com/rss/news/all/ -> 200 (13385 b)
+24439:12-21 09:57:34.453  5104  5152 I KravosVesti: GET https://www.telegraf.rs/rss/hi-tech -> 200 (439537 b)
+24491:12-21 09:57:34.550  5104  5162 I KravosVesti: GET https://www.autocar.co.uk/rss -> 200 (325230 b)
+24510:12-21 09:57:34.580  5438  5438 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+24511:12-21 09:57:34.584  5104  5203 I KravosVesti: GET https://nova.rs/tag/koncert/feed/ -> 200 (28330 b)
+24517:12-21 09:57:34.590  5104  5195 I KravosVesti: GET https://n1info.rs/magazin/auto/feed/ -> 200 (27398 b)
+24527:12-21 09:57:34.614  5104  5159 I KravosVesti: GET https://www.motor1.com/rss/news/all/ -> 200 (13313 b)
+24623:12-21 09:57:34.732  5104  5165 W KravosVesti: GET https://www.theguardian.com/lifeandstyle/pets/rss -> 403 Forbidden
+24632:12-21 09:57:34.736  5104  5104 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
+24640:12-21 09:57:34.748  5104  5162 I KravosVesti: GET https://laughingsquid.com/feed/ -> 200 (193085 b)
+24677:12-21 09:57:34.826  5104  5152 W KravosVesti: GET https://www.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw -> 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5re
+24679:12-21 09:57:34.833  5104  5197 I KravosVesti: GET https://www.boredpanda.com/feed/ -> 200 (338558 b)
+24686:12-21 09:57:34.865  5104  5104 W KravosVesti: feed reddit failed: HTTP 403: <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5re
+24693:12-21 09:57:34.884  5104  5173 I KravosVesti: GET https://www.danubeogradu.rs/feed/ -> 200 (141110 b)
+24710:12-21 09:57:34.915  5104  5164 I KravosVesti: GET https://www.b92.net/info/rss/automobili.xml -> 200 (16666 b)
+24744:12-21 09:57:35.020  5104  5207 I KravosVesti: GET https://n1info.rs/tag/ljubimci/feed/ -> 200 (27525 b)
+24745:12-21 09:57:35.021  5104  5152 I KravosVesti: GET https://www.b92.net/rss/sport -> 200 (15801 b)
+24825:12-21 09:57:35.173  5104  5159 I KravosVesti: GET https://sportklub.n1info.rs/feed/ -> 200 (73524 b)
+24872:12-21 09:57:35.281  5104  5162 I KravosVesti: GET https://feeds.bbci.co.uk/sport/rss.xml -> 200 (53831 b)
+24878:12-21 09:57:35.340  5104  5159 W KravosVesti: GET https://www.theguardian.com/sport/rss -> 403 Forbidden
+24879:12-21 09:57:35.342  5104  5104 W KravosVesti: feed guardiansport failed: HTTP 403: Forbidden
+24900:12-21 09:57:35.390  5104  5195 I KravosVesti: GET https://meridiansport.rs/feed/ -> 200 (60364 b)
+24909:12-21 09:57:35.473  5104  5195 W KravosVesti: GET https://www.theguardian.com/world/animals/rss -> 403 Forbidden
+24910:12-21 09:57:35.479  5104  5104 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
+24924:12-21 09:57:35.488  5104  5162 I KravosVesti: GET https://www.motorsport.com/rss/f1/news/ -> 200 (69318 b)
+24937:12-21 09:57:35.549  5104  5207 I KravosVesti: GET https://www.eurohoops.net/en/feed/ -> 200 (95250 b)
+24938:12-21 09:57:35.583  5104  5201 I KravosVesti: GET https://www.telegraf.rs/rss/zanimljivosti -> 200 (611763 b)
+24940:12-21 09:57:35.605  5104  5173 I KravosVesti: GET https://www.zurnal.rs/rss -> 200 (14659 b)
+24941:12-21 09:57:35.610  5104  5195 I KravosVesti: GET https://feeds.bbci.co.uk/news/world/europe/rss.xml -> 200 (17195 b)
+24942:12-21 09:57:35.613  5104  5169 W KravosVesti: GET https://old.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw -> 403 <!doctype html>      <html>   <head>     <title>Blocked</title>     <style>       body {           font: small verdana, arial, helvetica, sans-serif;           width: 600px;           margin: 0 auto; 
+24943:12-21 09:57:35.619  5104  5104 W KravosVesti: feed reddit failed: HTTP 403: <!doctype html>
+24944:12-21 09:57:35.619  5104  5104 W KravosVesti:      <html>
+24945:12-21 09:57:35.619  5104  5104 W KravosVesti:   <head>
+24946:12-21 09:57:35.619  5104  5104 W KravosVesti:     <title>Blocked</title>
+24947:12-21 09:57:35.619  5104  5104 W KravosVesti:     <style>
+24948:12-21 09:57:35.619  5104  5104 W KravosVesti:       body {
+24949:12-21 09:57:35.619  5104  5104 W KravosVesti:           font: small verdana, arial, helvetica, sans-serif;
+24950:12-21 09:57:35.619  5104  5104 W KravosVesti:           width: 600px;
+24951:12-21 09:57:35.619  5104  5104 W KravosVesti:           margin: 0 auto;
+24991:12-21 09:57:35.697  5104  5164 I KravosVesti: GET https://www.sportske.net/rss -> 200 (33398 b)
+25000:12-21 09:57:35.709  5104  5165 I KravosVesti: GET https://www.rts.rs/page/sport/ci/rss.html -> 200 (57058 b)
+25011:12-21 09:57:35.758  5438  5438 D AndroidRuntime: Shutting down VM
+25346:12-21 09:57:36.975  5104  5203 I KravosVesti: GET https://www.telegraf.rs/rss/zabava -> 200 (600703 b)
+31555:12-21 09:57:51.519  6099  6099 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+31558:12-21 09:57:51.525  6099  6099 I AndroidRuntime: Using default boot image
+31559:12-21 09:57:51.525  6099  6099 I AndroidRuntime: Leaving lock profiling enabled
+31640:12-21 09:57:51.737  6099  6099 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+31876:12-21 09:57:52.802  6099  6099 D AndroidRuntime: Shutting down VM
+31954:12-21 09:57:53.934  6160  6160 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+31955:12-21 09:57:53.938  6160  6160 I AndroidRuntime: Using default boot image
+31956:12-21 09:57:53.938  6160  6160 I AndroidRuntime: Leaving lock profiling enabled
+31969:12-21 09:57:54.023  6160  6160 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+32065:12-21 09:57:55.075  6160  6160 D AndroidRuntime: Shutting down VM
+33814:12-21 09:58:06.667  6348  6348 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+33815:12-21 09:58:06.671  6348  6348 I AndroidRuntime: Using default boot image
+33816:12-21 09:58:06.671  6348  6348 I AndroidRuntime: Leaving lock profiling enabled
+33829:12-21 09:58:06.822  6348  6348 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+34076:12-21 09:58:07.887  6348  6348 D AndroidRuntime: Shutting down VM
+34288:12-21 09:58:09.088  6380  6380 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+34289:12-21 09:58:09.095  6380  6380 I AndroidRuntime: Using default boot image
+34290:12-21 09:58:09.095  6380  6380 I AndroidRuntime: Leaving lock profiling enabled
+34305:12-21 09:58:09.212  6380  6380 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+34411:12-21 09:58:10.247  6380  6380 D AndroidRuntime: Shutting down VM
+34543:12-21 09:58:11.571   516   535 V WindowManager:     info={id=8 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+40280:12-21 09:58:16.271  6486  6486 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+40290:12-21 09:58:16.275  6486  6486 I AndroidRuntime: Using default boot image
+40291:12-21 09:58:16.275  6486  6486 I AndroidRuntime: Leaving lock profiling enabled
+40458:12-21 09:58:16.406  6486  6486 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+42389:12-21 09:58:17.464  6486  6486 D AndroidRuntime: Shutting down VM
+47487:12-21 09:58:24.684  6546  6546 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+47488:12-21 09:58:24.689  6546  6546 I AndroidRuntime: Using default boot image
+47489:12-21 09:58:24.689  6546  6546 I AndroidRuntime: Leaving lock profiling enabled
+47502:12-21 09:58:24.830  6546  6546 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+47592:12-21 09:58:25.880  6546  6546 D AndroidRuntime: Shutting down VM
+49841:12-21 09:58:33.065  6597  6597 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+49842:12-21 09:58:33.068  6597  6597 I AndroidRuntime: Using default boot image
+49843:12-21 09:58:33.068  6597  6597 I AndroidRuntime: Leaving lock profiling enabled
+49857:12-21 09:58:33.147  6597  6597 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+49918:12-21 09:58:34.198  6597  6597 D AndroidRuntime: Shutting down VM
+50205:12-21 09:58:42.642  6628  6628 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+50206:12-21 09:58:42.646  6628  6628 I AndroidRuntime: Using default boot image
+50207:12-21 09:58:42.646  6628  6628 I AndroidRuntime: Leaving lock profiling enabled
+50220:12-21 09:58:42.723  6628  6628 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+50328:12-21 09:58:43.774  6628  6628 D AndroidRuntime: Shutting down VM
+51092:12-21 09:58:53.428  6744  6744 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51093:12-21 09:58:53.432  6744  6744 I AndroidRuntime: Using default boot image
+51094:12-21 09:58:53.432  6744  6744 I AndroidRuntime: Leaving lock profiling enabled
+51137:12-21 09:58:53.555  6744  6744 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51287:12-21 09:58:54.607  6744  6744 D AndroidRuntime: Shutting down VM
+51746:12-21 09:59:14.843  6842  6842 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51747:12-21 09:59:14.847  6842  6842 I AndroidRuntime: Using default boot image
+51748:12-21 09:59:14.847  6842  6842 I AndroidRuntime: Leaving lock profiling enabled
+51761:12-21 09:59:14.926  6842  6842 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+51816:12-21 09:59:15.959  6842  6842 D AndroidRuntime: Shutting down VM
+51935:12-21 09:59:26.148  6887  6887 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+51936:12-21 09:59:26.151  6887  6887 I AndroidRuntime: Using default boot image
+51937:12-21 09:59:26.151  6887  6887 I AndroidRuntime: Leaving lock profiling enabled
+51951:12-21 09:59:26.231  6887  6887 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52000:12-21 09:59:27.268  6887  6887 D AndroidRuntime: Shutting down VM
+52156:12-21 09:59:28.232   516   535 V WindowManager:     info={id=9 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+52205:12-21 09:59:34.382  6921  6921 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52206:12-21 09:59:34.385  6921  6921 I AndroidRuntime: Using default boot image
+52207:12-21 09:59:34.385  6921  6921 I AndroidRuntime: Leaving lock profiling enabled
+52220:12-21 09:59:34.468  6921  6921 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52282:12-21 09:59:35.508  6921  6921 D AndroidRuntime: Shutting down VM
+52400:12-21 09:59:42.605  6947  6947 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52401:12-21 09:59:42.610  6947  6947 I AndroidRuntime: Using default boot image
+52402:12-21 09:59:42.610  6947  6947 I AndroidRuntime: Leaving lock profiling enabled
+52415:12-21 09:59:42.691  6947  6947 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52471:12-21 09:59:43.731  6947  6947 D AndroidRuntime: Shutting down VM
+52539:12-21 09:59:44.879  5104  6970 I KravosVesti: GET https://nova.rs/vesti/politika/sta-poslanicki-imunitet-znaci-u-slucaju-hapsenja-vucevica/ -> 200 (472200 b)
+52721:12-21 10:00:00.893  7012  7012 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52722:12-21 10:00:00.897  7012  7012 I AndroidRuntime: Using default boot image
+52723:12-21 10:00:00.897  7012  7012 I AndroidRuntime: Leaving lock profiling enabled
+52736:12-21 10:00:00.976  7012  7012 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52806:12-21 10:00:02.019  7012  7012 D AndroidRuntime: Shutting down VM
+52873:12-21 10:00:07.972  7039  7039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+52874:12-21 10:00:07.975  7039  7039 I AndroidRuntime: Using default boot image
+52875:12-21 10:00:07.975  7039  7039 I AndroidRuntime: Leaving lock profiling enabled
+52888:12-21 10:00:08.053  7039  7039 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+52937:12-21 10:00:09.089  7039  7039 D AndroidRuntime: Shutting down VM
+53021:12-21 10:00:10.149   516  1975 I ImeTracker: net.kravos.vesti:cbbfa23: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+53022:12-21 10:00:10.149   516  1975 I ImeTracker: net.kravos.vesti:cbbfa23: onCancelled at PHASE_SERVER_SHOULD_HIDE
+53025:12-21 10:00:10.151  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+53065:12-21 10:00:15.183  7080  7080 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53066:12-21 10:00:15.187  7080  7080 I AndroidRuntime: Using default boot image
+53067:12-21 10:00:15.187  7080  7080 I AndroidRuntime: Leaving lock profiling enabled
+53080:12-21 10:00:15.268  7080  7080 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53156:12-21 10:00:16.299  7080  7080 D AndroidRuntime: Shutting down VM
+53233:12-21 10:00:17.245   516   588 I ImeTracker: net.kravos.vesti:e2a7a6ef: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+53234:12-21 10:00:17.245   516   588 I ImeTracker: net.kravos.vesti:e2a7a6ef: onCancelled at PHASE_SERVER_SHOULD_HIDE
+53237:12-21 10:00:17.247  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+53291:12-21 10:00:23.400  7108  7108 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53292:12-21 10:00:23.403  7108  7108 I AndroidRuntime: Using default boot image
+53293:12-21 10:00:23.403  7108  7108 I AndroidRuntime: Leaving lock profiling enabled
+53306:12-21 10:00:23.486  7108  7108 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53366:12-21 10:00:24.523  7108  7108 D AndroidRuntime: Shutting down VM
+53434:12-21 10:00:25.464   516   588 I ImeTracker: net.kravos.vesti:d61dbf34: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+53435:12-21 10:00:25.464   516   588 I ImeTracker: net.kravos.vesti:d61dbf34: onCancelled at PHASE_SERVER_SHOULD_HIDE
+53438:12-21 10:00:25.466  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+53444:12-21 10:00:30.484  7132  7132 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53445:12-21 10:00:30.488  7132  7132 I AndroidRuntime: Using default boot image
+53446:12-21 10:00:30.488  7132  7132 I AndroidRuntime: Leaving lock profiling enabled
+53459:12-21 10:00:30.569  7132  7132 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53522:12-21 10:00:31.624  7132  7132 D AndroidRuntime: Shutting down VM
+53587:12-21 10:00:32.581   516  1975 I ImeTracker: net.kravos.vesti:28254531: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+53588:12-21 10:00:32.581   516  1975 I ImeTracker: net.kravos.vesti:28254531: onCancelled at PHASE_SERVER_SHOULD_HIDE
+53591:12-21 10:00:32.584  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+53595:12-21 10:00:37.595  7153  7153 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53596:12-21 10:00:37.599  7153  7153 I AndroidRuntime: Using default boot image
+53597:12-21 10:00:37.599  7153  7153 I AndroidRuntime: Leaving lock profiling enabled
+53610:12-21 10:00:37.677  7153  7153 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53712:12-21 10:00:38.718  7153  7153 D AndroidRuntime: Shutting down VM
+53770:12-21 10:00:48.373  7203  7203 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+53771:12-21 10:00:48.377  7203  7203 I AndroidRuntime: Using default boot image
+53772:12-21 10:00:48.377  7203  7203 I AndroidRuntime: Leaving lock profiling enabled
+53785:12-21 10:00:48.461  7203  7203 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+53833:12-21 10:00:49.488  7203  7203 D AndroidRuntime: Shutting down VM
+54078:12-21 10:00:55.425  7225  7225 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54079:12-21 10:00:55.429  7225  7225 I AndroidRuntime: Using default boot image
+54080:12-21 10:00:55.429  7225  7225 I AndroidRuntime: Leaving lock profiling enabled
+54093:12-21 10:00:55.516  7225  7225 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54152:12-21 10:00:56.548  7225  7225 D AndroidRuntime: Shutting down VM
+54295:12-21 10:01:03.644  7265  7265 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54296:12-21 10:01:03.648  7265  7265 I AndroidRuntime: Using default boot image
+54297:12-21 10:01:03.648  7265  7265 I AndroidRuntime: Leaving lock profiling enabled
+54310:12-21 10:01:03.734  7265  7265 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54359:12-21 10:01:04.767  7265  7265 D AndroidRuntime: Shutting down VM
+54484:12-21 10:01:05.741   516   535 V WindowManager:     info={id=10 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+54548:12-21 10:01:14.290  7314  7314 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54549:12-21 10:01:14.293  7314  7314 I AndroidRuntime: Using default boot image
+54550:12-21 10:01:14.293  7314  7314 I AndroidRuntime: Leaving lock profiling enabled
+54563:12-21 10:01:14.379  7314  7314 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54623:12-21 10:01:15.409  7314  7314 D AndroidRuntime: Shutting down VM
+54732:12-21 10:01:25.941  7347  7347 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+54733:12-21 10:01:25.945  7347  7347 I AndroidRuntime: Using default boot image
+54734:12-21 10:01:25.945  7347  7347 I AndroidRuntime: Leaving lock profiling enabled
+54747:12-21 10:01:26.025  7347  7347 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+54859:12-21 10:01:27.070  7347  7347 D AndroidRuntime: Shutting down VM
+55010:12-21 10:01:28.443   516   535 V WindowManager:     info={id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6d8e4ad Task{5b3a2a5 #10 type=standard A=10149:com.android.chrome}}} m=OPEN f=NONE leash=Surface(name=Task=10)/@0xa8f856 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+55373:12-21 10:01:44.709   516   535 V WindowManager:     info={id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_FRONT f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{6d8e4ad Task{5b3a2a5 #10 type=standard A=10149:com.android.chrome}}} m=CLOSE f=NONE leash=Surface(name=Task=10)/@0xa8f856 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+55384:12-21 10:01:44.731   516  1992 I ImeTracker: net.kravos.vesti:781310cb: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+55385:12-21 10:01:44.731   516  1992 I ImeTracker: net.kravos.vesti:781310cb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+55389:12-21 10:01:44.732  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+55412:12-21 10:01:48.802  7590  7590 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+55413:12-21 10:01:48.806  7590  7590 I AndroidRuntime: Using default boot image
+55414:12-21 10:01:48.806  7590  7590 I AndroidRuntime: Leaving lock profiling enabled
+55427:12-21 10:01:48.887  7590  7590 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+55726:12-21 10:01:49.932  7590  7590 D AndroidRuntime: Shutting down VM
+56591:12-21 10:01:56.982  7631  7631 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56592:12-21 10:01:56.985  7631  7631 I AndroidRuntime: Using default boot image
+56593:12-21 10:01:56.985  7631  7631 I AndroidRuntime: Leaving lock profiling enabled
+56606:12-21 10:01:57.064  7631  7631 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56657:12-21 10:01:58.096  7631  7631 D AndroidRuntime: Shutting down VM
+56767:12-21 10:02:17.770  7673  7673 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+56768:12-21 10:02:17.773  7673  7673 I AndroidRuntime: Using default boot image
+56769:12-21 10:02:17.773  7673  7673 I AndroidRuntime: Leaving lock profiling enabled
+56782:12-21 10:02:17.848  7673  7673 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+56832:12-21 10:02:18.884  7673  7673 D AndroidRuntime: Shutting down VM
+56992:12-21 10:02:19.859   516   535 V WindowManager:     info={id=13 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+57143:12-21 10:02:28.540  7740  7740 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57144:12-21 10:02:28.543  7740  7740 I AndroidRuntime: Using default boot image
+57145:12-21 10:02:28.543  7740  7740 I AndroidRuntime: Leaving lock profiling enabled
+57158:12-21 10:02:28.619  7740  7740 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57214:12-21 10:02:29.654  7740  7740 D AndroidRuntime: Shutting down VM
+57356:12-21 10:02:30.600   516   535 V WindowManager:     info={id=14 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+57406:12-21 10:02:35.630  7768  7768 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+57407:12-21 10:02:35.634  7768  7768 I AndroidRuntime: Using default boot image
+57408:12-21 10:02:35.634  7768  7768 I AndroidRuntime: Leaving lock profiling enabled
+57421:12-21 10:02:35.713  7768  7768 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+57481:12-21 10:02:36.741  7768  7768 D AndroidRuntime: Shutting down VM
+57550:12-21 10:02:37.681   516   895 I ImeTracker: net.kravos.vesti:dcc5dc9f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+57551:12-21 10:02:37.681   516   895 I ImeTracker: net.kravos.vesti:dcc5dc9f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+57554:12-21 10:02:37.684  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+57559:12-21 10:02:39.756  5104  7794 I KravosVesti: GET https://radar.nova.rs/feed/ -> 200 (99512 b)
+57623:12-21 10:02:39.876  5104  7735 I KravosVesti: GET https://insajder.net/feed -> 200 (112755 b)
+57624:12-21 10:02:39.883  5104  7801 I KravosVesti: GET https://balkaninsight.com/feed/ -> 200 (157164 b)
+57633:12-21 10:02:39.961  5104  7734 I KravosVesti: GET https://vreme.com/feed/ -> 200 (87827 b)
+57634:12-21 10:02:40.043  5104  7732 I KravosVesti: GET https://www.cins.rs/feed/ -> 200 (15076 b)
+57643:12-21 10:02:40.073  5104  7793 I KravosVesti: GET https://www.krik.rs/feed/ -> 200 (13261 b)
+57649:12-21 10:02:40.112  5104  7734 I KravosVesti: GET https://feeds.bbci.co.uk/news/world/rss.xml -> 200 (19664 b)
+57650:12-21 10:02:40.118  5104  7793 I KravosVesti: GET https://www.politico.eu/feed/ -> 200 (181433 b)
+57657:12-21 10:02:40.141  5104  7795 W KravosVesti: GET https://www.theguardian.com/world/rss -> 403 Forbidden
+57658:12-21 10:02:40.142  5104  5104 W KravosVesti: feed guardian failed: HTTP 403: Forbidden
+57672:12-21 10:02:40.255  5104  7732 I KravosVesti: GET https://www.euronews.com/rss?level=theme&name=news -> 200 (32022 b)
+57678:12-21 10:02:40.287  5104  7795 I KravosVesti: GET https://www.aljazeera.com/xml/rss/all.xml -> 200 (17162 b)
+57679:12-21 10:02:40.296  5104  7733 I KravosVesti: GET https://n1info.rs/feed/ -> 200 (69093 b)
+57688:12-21 10:02:40.371  5104  7794 I KravosVesti: GET https://www.istinomer.rs/feed/ -> 200 (13256 b)
+57697:12-21 10:02:40.394  5104  7792 I KravosVesti: GET https://news.google.com/rss/search?q=when:1d+site:reuters.com&hl=en-US&gl=US&ceid=US:en -> 200 (126879 b)
+57701:12-21 10:02:40.412  5104  7802 I KravosVesti: GET https://news.google.com/rss/search?q=when:1d+site:apnews.com&hl=en-US&gl=US&ceid=US:en -> 200 (111002 b)
+57702:12-21 10:02:40.416  5104  7732 I KravosVesti: GET https://startit.rs/feed/ -> 200 (74354 b)
+57706:12-21 10:02:40.524  5104  6970 I KravosVesti: GET https://nova.rs/feed/ -> 200 (65121 b)
+57707:12-21 10:02:40.528  5104  7794 I KravosVesti: GET https://feeds.arstechnica.com/arstechnica/index -> 200 (76181 b)
+57719:12-21 10:02:40.592  5104  7801 I KravosVesti: GET https://rss.dw.com/xml/rss-en-world -> 200 (8272 b)
+57725:12-21 10:02:40.602  5104  7794 I KravosVesti: GET https://www.theverge.com/rss/index.xml -> 200 (135391 b)
+57739:12-21 10:02:40.629  5104  7793 I KravosVesti: GET https://n1info.rs/magazin/scitech/feed/ -> 200 (28437 b)
+57741:12-21 10:02:40.652  5104  7801 I KravosVesti: GET https://www.technologyreview.com/feed/ -> 200 (127389 b)
+57742:12-21 10:02:40.652  5104  6970 I KravosVesti: GET https://www.wired.com/feed/rss -> 200 (46753 b)
+57751:12-21 10:02:40.693  5104  7793 W KravosVesti: GET https://www.theguardian.com/technology/rss -> 403 Forbidden
+57752:12-21 10:02:40.695  5104  5104 W KravosVesti: feed guardiantech failed: HTTP 403: Forbidden
+57759:12-21 10:02:40.707  5104  7735 I KravosVesti: GET https://feeds.bbci.co.uk/news/technology/rss.xml -> 200 (15243 b)
+57773:12-21 10:02:40.750  5104  7733 I KravosVesti: GET https://benchmark.rs/feed/ -> 200 (14922 b)
+57774:12-21 10:02:40.765  5104  7793 I KravosVesti: GET https://www.sciencedaily.com/rss/top/science.xml -> 200 (43541 b)
+57775:12-21 10:02:40.776  5104  7802 I KravosVesti: GET https://www.scientificamerican.com/platform/syndication/rss/ -> 200 (28152 b)
+57780:12-21 10:02:40.791  5104  7734 I KravosVesti: GET https://www.telegraf.rs/rss/hi-tech -> 200 (439537 b)
+57784:12-21 10:02:40.806  5104  6970 I KravosVesti: GET https://feeds.bbci.co.uk/news/science_and_environment/rss.xml -> 200 (30843 b)
+57785:12-21 10:02:40.806  5104  7735 W KravosVesti: GET https://www.theguardian.com/science/rss -> 403 Forbidden
+57786:12-21 10:02:40.808  5104  5104 W KravosVesti: feed guardiansci failed: HTTP 403: Forbidden
+57789:12-21 10:02:40.811  5104  7801 I KravosVesti: GET https://www.quantamagazine.org/feed/ -> 200 (11133 b)
+57818:12-21 10:02:40.883  5104  7792 W KravosVesti: GET https://www.newscientist.com/feed/home/ -> 406 
+57819:12-21 10:02:40.884  5104  5104 W KravosVesti: feed newscientist failed: HTTP 406: 
+57825:12-21 10:02:40.903  5104  7802 I KravosVesti: GET https://therecord.media/feed -> 200 (5367 b)
+57840:12-21 10:02:40.960  5104  7801 I KravosVesti: GET https://krebsonsecurity.com/feed/ -> 200 (131591 b)
+57844:12-21 10:02:40.969  5104  7734 I KravosVesti: GET https://www.bleepingcomputer.com/feed/ -> 200 (12852 b)
+57848:12-21 10:02:40.981  5104  5104 W KravosVesti: feed space failed: CLEARTEXT communication to www.space.com not permitted by network security policy
+57864:12-21 10:02:41.401  5104  6970 I KravosVesti: GET https://www.lightreading.com/rss.xml -> 200 (75053 b)
+57873:12-21 10:02:41.471  5104  5168 I KravosVesti: GET https://www.danas.rs/feed/ -> 200 (114469 b)
+57877:12-21 10:02:41.500  5104  7735 I KravosVesti: GET https://www.telecoms.com/rss.xml -> 200 (74868 b)
+57878:12-21 10:02:41.508  5104  7792 I KravosVesti: GET https://www.beobuild.rs/feed -> 200 (25355 b)
+57879:12-21 10:02:41.530  5104  7795 I KravosVesti: GET https://www.b92.net/info/rss/tehnopolis.xml -> 200 (271 b)
+57880:12-21 10:02:41.545  5104  7802 I KravosVesti: GET https://n1info.rs/tag/beograd/feed/ -> 200 (29975 b)
+57881:12-21 10:02:41.556  5104  7794 I KravosVesti: GET https://www.kurir.rs/rss/vesti/beograd -> 200 (80496 b)
+57890:12-21 10:02:41.669  5104  7732 I KravosVesti: GET https://www.rts.rs/page/magazine/sr/rss/510/nauka.html -> 200 (128752 b)
+57892:12-21 10:02:41.683  5104  7801 I KravosVesti: GET https://www.kurir.rs/rss/zdravlje -> 200 (81180 b)
+57898:12-21 10:02:41.696  5104  7802 W KravosVesti: GET https://www.theguardian.com/society/health/rss -> 403 Forbidden
+57899:12-21 10:02:41.697  5104  5104 W KravosVesti: feed guardianhealth failed: HTTP 403: Forbidden
+57901:12-21 10:02:41.700  5104  7793 I KravosVesti: GET https://www.blic.rs/rss/Vesti/Beograd -> 200 (101370 b)
+57905:12-21 10:02:41.725  5104  7801 W KravosVesti: GET https://www.newscientist.com/subject/health/feed/ -> 406 
+57906:12-21 10:02:41.727  5104  5104 W KravosVesti: feed nshealth failed: HTTP 406: 
+57907:12-21 10:02:41.734  5104  7793 I KravosVesti: GET https://www.sciencedaily.com/rss/health_medicine.xml -> 200 (43382 b)
+57908:12-21 10:02:41.736  5104  7734 I KravosVesti: GET https://feeds.bbci.co.uk/news/health/rss.xml -> 200 (41167 b)
+57924:12-21 10:02:41.824  5104  7733 I KravosVesti: GET https://nova.rs/tag/beograd/feed/ -> 200 (27945 b)
+57928:12-21 10:02:41.847  5104  7795 I KravosVesti: GET https://nova.rs/magazin/zdravlje/feed/ -> 200 (28183 b)
+57935:12-21 10:02:41.956  5104  7794 I KravosVesti: GET https://feeds.npr.org/1128/rss.xml -> 200 (13569 b)
+57936:12-21 10:02:41.959  5104  7802 I KravosVesti: GET https://sajam.rs/feed/ -> 200 (64845 b)
+57942:12-21 10:02:41.969  5104  7792 I KravosVesti: GET https://rss.nytimes.com/services/xml/rss/nyt/Health.xml -> 200 (43104 b)
+57951:12-21 10:02:42.072  5104  7735 I KravosVesti: GET https://n1info.rs/magazin/zdravlje/feed/ -> 200 (27297 b)
+57960:12-21 10:02:42.127  5104  5168 I KravosVesti: GET https://n1info.rs/tag/koncert/feed/ -> 200 (28095 b)
+57961:12-21 10:02:42.141  5104  7795 I KravosVesti: GET https://nova.rs/tag/koncert/feed/ -> 200 (28330 b)
+57962:12-21 10:02:42.144  5104  6970 I KravosVesti: GET https://www.danas.rs/tag/beograd/feed/ -> 200 (117221 b)
+57971:12-21 10:02:42.164  5104  7732 I KravosVesti: GET https://headliner.rs/feed/ -> 200 (56614 b)
+57975:12-21 10:02:42.191  5104  7793 I KravosVesti: GET https://electrek.co/feed/ -> 200 (273537 b)
+57984:12-21 10:02:42.249  5104  7795 I KravosVesti: GET https://insideevs.com/rss/news/all/ -> 200 (13385 b)
+57993:12-21 10:02:42.265  5104  7735 I KravosVesti: GET https://www.kurir.rs/rss/auto -> 200 (79882 b)
+58002:12-21 10:02:42.334  5104  6970 I KravosVesti: GET https://www.autocar.co.uk/rss -> 200 (325230 b)
+58011:12-21 10:02:42.344  5104  7732 I KravosVesti: GET https://www.motor1.com/rss/news/all/ -> 200 (13314 b)
+58020:12-21 10:02:42.382  5104  7735 W KravosVesti: GET https://www.theguardian.com/lifeandstyle/pets/rss -> 403 Forbidden
+58021:12-21 10:02:42.385  5104  5104 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
+58025:12-21 10:02:42.405  5104  7792 I KravosVesti: GET https://news.google.com/rss/search?q=Beograd+(koncert+OR+izlo%C5%BEba+OR+festival+OR+predstava+OR+sajam)+when:2d&hl=sr&gl=RS&ceid=RS:sr-Latn -> 200 (70458 b)
+58034:12-21 10:02:42.422  5104  5168 W KravosVesti: GET https://www.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw -> 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5re
+58035:12-21 10:02:42.423  5104  5104 W KravosVesti: feed reddit failed: HTTP 403: <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5re
+58037:12-21 10:02:42.450  5104  7734 I KravosVesti: GET https://n1info.rs/magazin/auto/feed/ -> 200 (27398 b)
+58051:12-21 10:02:42.512  5104  7735 I KravosVesti: GET https://www.telegraf.rs/rss/zabava -> 200 (600703 b)
+58052:12-21 10:02:42.513  5104  7793 I KravosVesti: GET https://www.telegraf.rs/rss/zanimljivosti -> 200 (611763 b)
+58054:12-21 10:02:42.531  5104  7733 I KravosVesti: GET https://stillinbelgrade.com/feed/ -> 200 (12516 b)
+58070:12-21 10:02:42.569  5104  5168 I KravosVesti: GET https://laughingsquid.com/feed/ -> 200 (193085 b)
+58071:12-21 10:02:42.575  5104  7732 I KravosVesti: GET https://www.boredpanda.com/feed/ -> 200 (338558 b)
+58096:12-21 10:02:42.658  5104  7801 I KravosVesti: GET https://www.danubeogradu.rs/feed/ -> 200 (141110 b)
+58118:12-21 10:02:42.758  5104  7795 I KravosVesti: GET https://n1info.rs/tag/ljubimci/feed/ -> 200 (27525 b)
+58127:12-21 10:02:42.843  5104  7801 I KravosVesti: GET https://feeds.bbci.co.uk/sport/rss.xml -> 200 (53831 b)
+58129:12-21 10:02:42.889  5104  7795 W KravosVesti: GET https://www.theguardian.com/sport/rss -> 403 Forbidden
+58130:12-21 10:02:42.891  5104  5104 W KravosVesti: feed guardiansport failed: HTTP 403: Forbidden
+58134:12-21 10:02:42.911  7984  7984 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58135:12-21 10:02:42.911  5104  7734 I KravosVesti: GET https://www.zurnal.rs/rss -> 200 (14501 b)
+58136:12-21 10:02:42.914  5104  7802 I KravosVesti: GET https://www.b92.net/info/rss/automobili.xml -> 200 (16666 b)
+58137:12-21 10:02:42.917  7984  7984 I AndroidRuntime: Using default boot image
+58138:12-21 10:02:42.917  7984  7984 I AndroidRuntime: Leaving lock profiling enabled
+58146:12-21 10:02:42.933  5104  7955 I KravosVesti: GET https://feeds.bbci.co.uk/news/world/europe/rss.xml -> 200 (17195 b)
+58153:12-21 10:02:42.966  5104  7735 I KravosVesti: GET https://sportklub.n1info.rs/feed/ -> 200 (73524 b)
+58157:12-21 10:02:42.971  5104  7795 W KravosVesti: GET https://www.theguardian.com/world/animals/rss -> 403 Forbidden
+58158:12-21 10:02:42.971  5104  5104 W KravosVesti: feed guardianpets failed: HTTP 403: Forbidden
+58159:12-21 10:02:42.976  5104  7793 I KravosVesti: GET https://www.b92.net/rss/sport -> 200 (15801 b)
+58163:12-21 10:02:42.997  5104  5168 I KravosVesti: GET https://meridiansport.rs/feed/ -> 200 (60364 b)
+58164:12-21 10:02:43.002  5104  7732 I KravosVesti: GET https://www.motorsport.com/rss/f1/news/ -> 200 (69318 b)
+58170:12-21 10:02:43.021  5104  7801 I KravosVesti: GET https://www.eurohoops.net/en/feed/ -> 200 (95250 b)
+58178:12-21 10:02:43.066  5104  7734 W KravosVesti: GET https://old.reddit.com/r/funny+MadeMeSmile+BeAmazed+interestingasfuck+Unexpected+nextfuckinglevel+oddlysatisfying+AnimalsBeingDerps/top.json?t=day&limit=100&raw -> 403 <!doctype html>      <html>   <head>     <title>Blocked</title>     <style>       body {           font: small verdana, arial, helvetica, sans-serif;           width: 600px;           margin: 0 auto; 
+58179:12-21 10:02:43.066  5104  5104 W KravosVesti: feed reddit failed: HTTP 403: <!doctype html>
+58180:12-21 10:02:43.066  5104  5104 W KravosVesti:      <html>
+58181:12-21 10:02:43.066  5104  5104 W KravosVesti:   <head>
+58182:12-21 10:02:43.066  5104  5104 W KravosVesti:     <title>Blocked</title>
+58183:12-21 10:02:43.066  5104  5104 W KravosVesti:     <style>
+58184:12-21 10:02:43.066  5104  5104 W KravosVesti:       body {
+58185:12-21 10:02:43.066  5104  5104 W KravosVesti:           font: small verdana, arial, helvetica, sans-serif;
+58186:12-21 10:02:43.066  5104  5104 W KravosVesti:           width: 600px;
+58187:12-21 10:02:43.066  5104  5104 W KravosVesti:           margin: 0 auto;
+58191:12-21 10:02:43.073  7984  7984 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58241:12-21 10:02:43.269  5104  7733 I KravosVesti: GET https://www.rts.rs/page/sport/ci/rss.html -> 200 (57058 b)
+58242:12-21 10:02:43.399  5104  6970 I KravosVesti: GET https://www.sportske.net/rss -> 200 (33295 b)
+58255:12-21 10:02:44.145  7984  7984 D AndroidRuntime: Shutting down VM
+58339:12-21 10:02:45.096   516   747 I ImeTracker: net.kravos.vesti:a833b7fd: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+58340:12-21 10:02:45.096   516   747 I ImeTracker: net.kravos.vesti:a833b7fd: onCancelled at PHASE_SERVER_SHOULD_HIDE
+58343:12-21 10:02:45.098  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+58357:12-21 10:02:51.254  8028  8028 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58358:12-21 10:02:51.259  8028  8028 I AndroidRuntime: Using default boot image
+58359:12-21 10:02:51.259  8028  8028 I AndroidRuntime: Leaving lock profiling enabled
+58372:12-21 10:02:51.385  8028  8028 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58430:12-21 10:02:52.412  8028  8028 D AndroidRuntime: Shutting down VM
+58523:12-21 10:03:09.549  8063  8063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+58524:12-21 10:03:09.553  8063  8063 I AndroidRuntime: Using default boot image
+58525:12-21 10:03:09.553  8063  8063 I AndroidRuntime: Leaving lock profiling enabled
+58539:12-21 10:03:09.635  8063  8063 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+58601:12-21 10:03:10.670  8063  8063 D AndroidRuntime: Shutting down VM
+58748:12-21 10:03:11.620   516   535 V WindowManager:     info={id=15 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+60824:12-21 10:03:17.757  8301  8301 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+60825:12-21 10:03:17.760  8301  8301 I AndroidRuntime: Using default boot image
+60826:12-21 10:03:17.760  8301  8301 I AndroidRuntime: Leaving lock profiling enabled
+60839:12-21 10:03:17.839  8301  8301 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+60958:12-21 10:03:18.885  8301  8301 D AndroidRuntime: Shutting down VM
+61272:12-21 10:03:26.994  8492  8492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61273:12-21 10:03:26.997  8492  8492 I AndroidRuntime: Using default boot image
+61274:12-21 10:03:26.997  8492  8492 I AndroidRuntime: Leaving lock profiling enabled
+61287:12-21 10:03:27.076  8492  8492 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61362:12-21 10:03:28.105  8492  8492 D AndroidRuntime: Shutting down VM
+61428:12-21 10:03:29.033   516   896 I ImeTracker: net.kravos.vesti:214d32e1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+61429:12-21 10:03:29.033   516   896 I ImeTracker: net.kravos.vesti:214d32e1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+61432:12-21 10:03:29.035  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+61452:12-21 10:03:34.196   516  1993 I ImeTracker: net.kravos.vesti:437f44c3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+61453:12-21 10:03:34.196   516  1993 I ImeTracker: net.kravos.vesti:437f44c3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+61456:12-21 10:03:34.198  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+61459:12-21 10:03:35.205  8537  8537 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61460:12-21 10:03:35.208  8537  8537 I AndroidRuntime: Using default boot image
+61461:12-21 10:03:35.208  8537  8537 I AndroidRuntime: Leaving lock profiling enabled
+61474:12-21 10:03:35.292  8537  8537 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61522:12-21 10:03:36.321  8537  8537 D AndroidRuntime: Shutting down VM
+61608:12-21 10:03:37.772  5104  7733 I KravosVesti: GET https://www.motor1.com/news/819523/porsche-911-commercial-william/ -> 200 (806043 b)
+61627:12-21 10:03:53.475  8574  8574 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61628:12-21 10:03:53.480  8574  8574 I AndroidRuntime: Using default boot image
+61629:12-21 10:03:53.481  8574  8574 I AndroidRuntime: Leaving lock profiling enabled
+61645:12-21 10:03:53.567  8574  8574 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61701:12-21 10:03:54.600  8574  8574 D AndroidRuntime: Shutting down VM
+61841:12-21 10:03:56.325  5104  7733 I KravosVesti: GET https://headliner.rs/psi-su-ponovo-ponovo-na-bini-povratnicki-koncert-posle-pet-godina-pauze/ -> 200 (65688 b)
+61858:12-21 10:04:02.685  8612  8612 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+61859:12-21 10:04:02.688  8612  8612 I AndroidRuntime: Using default boot image
+61860:12-21 10:04:02.688  8612  8612 I AndroidRuntime: Leaving lock profiling enabled
+61873:12-21 10:04:02.768  8612  8612 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+61930:12-21 10:04:03.800  8612  8612 D AndroidRuntime: Shutting down VM
+62022:12-21 10:04:04.744   516   535 V WindowManager:     info={id=16 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+62072:12-21 10:04:09.765  8640  8640 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62073:12-21 10:04:09.768  8640  8640 I AndroidRuntime: Using default boot image
+62074:12-21 10:04:09.768  8640  8640 I AndroidRuntime: Leaving lock profiling enabled
+62087:12-21 10:04:09.846  8640  8640 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62156:12-21 10:04:10.880  8640  8640 D AndroidRuntime: Shutting down VM
+62224:12-21 10:04:18.969  8665  8665 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62225:12-21 10:04:18.972  8665  8665 I AndroidRuntime: Using default boot image
+62226:12-21 10:04:18.972  8665  8665 I AndroidRuntime: Leaving lock profiling enabled
+62239:12-21 10:04:19.053  8665  8665 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62297:12-21 10:04:20.092  8665  8665 D AndroidRuntime: Shutting down VM
+62368:12-21 10:04:21.047   516  1999 I ImeTracker: net.kravos.vesti:c7b2d213: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+62369:12-21 10:04:21.047   516  1999 I ImeTracker: net.kravos.vesti:c7b2d213: onCancelled at PHASE_SERVER_SHOULD_HIDE
+62372:12-21 10:04:21.050  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+62388:12-21 10:04:26.195   516   588 I ImeTracker: net.kravos.vesti:e7263dd1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+62389:12-21 10:04:26.195   516   588 I ImeTracker: net.kravos.vesti:e7263dd1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+62392:12-21 10:04:26.197  1504  1504 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=net.kravos.vesti fieldId=0 fieldName=null extras=null}, false)
+62395:12-21 10:04:27.212  8699  8699 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62396:12-21 10:04:27.215  8699  8699 I AndroidRuntime: Using default boot image
+62397:12-21 10:04:27.215  8699  8699 I AndroidRuntime: Leaving lock profiling enabled
+62410:12-21 10:04:27.295  8699  8699 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62469:12-21 10:04:28.326  8699  8699 D AndroidRuntime: Shutting down VM
+62567:12-21 10:04:29.296   516   535 V WindowManager:     info={id=17 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+62644:12-21 10:04:34.296  8728  8728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62645:12-21 10:04:34.299  8728  8728 I AndroidRuntime: Using default boot image
+62646:12-21 10:04:34.299  8728  8728 I AndroidRuntime: Leaving lock profiling enabled
+62659:12-21 10:04:34.376  8728  8728 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62719:12-21 10:04:35.403  8728  8728 D AndroidRuntime: Shutting down VM
+62801:12-21 10:04:47.005  8758  8758 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+62802:12-21 10:04:47.009  8758  8758 I AndroidRuntime: Using default boot image
+62803:12-21 10:04:47.009  8758  8758 I AndroidRuntime: Leaving lock profiling enabled
+62816:12-21 10:04:47.091  8758  8758 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+62877:12-21 10:04:48.130  8758  8758 D AndroidRuntime: Shutting down VM
+63001:12-21 10:04:55.197  8784  8784 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+63002:12-21 10:04:55.200  8784  8784 I AndroidRuntime: Using default boot image
+63003:12-21 10:04:55.200  8784  8784 I AndroidRuntime: Leaving lock profiling enabled
+63016:12-21 10:04:55.283  8784  8784 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+63073:12-21 10:04:56.315  8784  8784 D AndroidRuntime: Shutting down VM
+63152:12-21 10:05:03.370  8805  8805 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+63153:12-21 10:05:03.374  8805  8805 I AndroidRuntime: Using default boot image
+63154:12-21 10:05:03.374  8805  8805 I AndroidRuntime: Leaving lock profiling enabled
+63167:12-21 10:05:03.455  8805  8805 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+63224:12-21 10:05:04.483  8805  8805 D AndroidRuntime: Shutting down VM
+63302:12-21 10:05:11.542  8828  8828 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+63303:12-21 10:05:11.546  8828  8828 I AndroidRuntime: Using default boot image
+63304:12-21 10:05:11.546  8828  8828 I AndroidRuntime: Leaving lock profiling enabled
+63317:12-21 10:05:11.626  8828  8828 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+63367:12-21 10:05:12.646  8828  8828 D AndroidRuntime: Shutting down VM
+63552:12-21 10:05:25.772  8883  8883 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+63553:12-21 10:05:25.776  8883  8883 I AndroidRuntime: Using default boot image
+63554:12-21 10:05:25.776  8883  8883 I AndroidRuntime: Leaving lock profiling enabled
+63567:12-21 10:05:25.856  8883  8883 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+63672:12-21 10:05:26.901  8883  8883 D AndroidRuntime: Shutting down VM
+63711:12-21 10:05:27.856   516   535 V WindowManager:     info={id=18 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73feac Task{d9fe8e3 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xc8c4b47 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{597c8f Task{6524bb7 #9 type=standard A=10192:net.kravos.vesti}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0xf4fdba2 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{9f7fe64 token=android.os.Binder@18cff7})/@0xe0abd45 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+63763:12-21 10:05:32.884  8912  8912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+63764:12-21 10:05:32.888  8912  8912 I AndroidRuntime: Using default boot image
+63765:12-21 10:05:32.888  8912  8912 I AndroidRuntime: Leaving lock profiling enabled
+63778:12-21 10:05:32.982  8912  8912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+63824:12-21 10:05:34.019  8912  8912 D AndroidRuntime: Shutting down VM
+63908:12-21 10:05:41.112  8938  8938 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+63909:12-21 10:05:41.115  8938  8938 I AndroidRuntime: Using default boot image
+63910:12-21 10:05:41.115  8938  8938 I AndroidRuntime: Leaving lock profiling enabled
+63924:12-21 10:05:41.198  8938  8938 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+63993:12-21 10:05:42.230  8938  8938 D AndroidRuntime: Shutting down VM
+64088:12-21 10:05:58.404  8997  8997 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+64089:12-21 10:05:58.408  8997  8997 I AndroidRuntime: Using default boot image
+64090:12-21 10:05:58.408  8997  8997 I AndroidRuntime: Leaving lock profiling enabled
+64103:12-21 10:05:58.487  8997  8997 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+64160:12-21 10:05:59.511  8997  8997 D AndroidRuntime: Shutting down VM
+64253:12-21 10:06:10.203  9040  9040 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+64254:12-21 10:06:10.206  9040  9040 I AndroidRuntime: Using default boot image
+64255:12-21 10:06:10.206  9040  9040 I AndroidRuntime: Leaving lock profiling enabled
+64268:12-21 10:06:10.285  9040  9040 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+64314:12-21 10:06:11.314  9040  9040 D AndroidRuntime: Shutting down VM
+64404:12-21 10:06:21.819  9072  9072 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+64405:12-21 10:06:21.823  9072  9072 I AndroidRuntime: Using default boot image
+64406:12-21 10:06:21.823  9072  9072 I AndroidRuntime: Leaving lock profiling enabled
+64419:12-21 10:06:21.903  9072  9072 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+64475:12-21 10:06:22.940  9072  9072 D AndroidRuntime: Shutting down VM
+64556:12-21 10:06:24.040  5104  7733 I KravosVesti: GET https://nova.rs/vesti/hronika/kako-je-skupstina-na-izborni-dan-napunjena-naoruzanim-vojnicima/ -> 200 (488118 b)
